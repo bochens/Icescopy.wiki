@@ -1,6 +1,6 @@
 # API Class: `GrayscalePlotWidget`
 
-Dock widget that renders grayscale traces, convolution traces, and freeze markers.
+Dock widget that renders grayscale timeseries, convolution timeseries, and freeze markers.
 
 ## Source
 
@@ -14,7 +14,7 @@ Dock widget that renders grayscale traces, convolution traces, and freeze marker
 
 ## Purpose
 
-Dock widget that renders grayscale traces, convolution traces, and freeze markers.
+Dock widget that renders grayscale timeseries, convolution timeseries, and freeze markers.
 
 ## Class Variables
 
@@ -52,8 +52,8 @@ Dock widget that renders grayscale traces, convolution traces, and freeze marker
 | `plot_widget` | `__init__` | 84 | Qt widget reference for plot widget. |
 | `stack` | `__init__` | 107 | Stores stack. |
 | `tail_extend_points` | `__init__` | 57 | Stores tail extend points. |
-| `trace_line_width` | `__init__` | 61 | Geometry value for trace line width. |
-| `trace_palette` | `__init__` | 60 | Stores trace palette. |
+| `timeseries_line_width` | `__init__` | 61 | Geometry value for timeseries line width. |
+| `timeseries_palette` | `__init__` | 60 | Stores timeseries palette. |
 
 ## Methods
 
@@ -72,7 +72,7 @@ Dock widget that renders grayscale traces, convolution traces, and freeze marker
 | `minimumSizeHint()` | 115 | Implements minimum size hint. |
 | `set_current_image_index(current_image_index)` | 198 | Sets current image index. |
 | `_palette_colors()` | 205 | Implements palette colors. |
-| `_trace_pen(series_index)` | 208 | Implements trace pen. |
+| `_timeseries_pen(series_index)` | 208 | Implements timeseries pen. |
 | `_convolution_pen(series_index)` | 213 | Implements convolution pen. |
 | `_freeze_pen()` | 218 | Implements freeze pen. |
 | `_current_frame_pen()` | 221 | Implements current frame pen. |
@@ -91,7 +91,7 @@ Dock widget that renders grayscale traces, convolution traces, and freeze marker
 | Method | Line | Explanation |
 | --- | --- | --- |
 | `invalidate_render_cache()` | 118 | Invalidates render cache. |
-| `update_plot_data(grayscale_headers, grayscale_rows, freeze_rows, cell_ids, current_image_index=None, tail_extend_points=0, convolution_half_window_points=0, convolution_ramp_points=0, trace_palette='bright', trace_line_width=2.0, convolution_line_width=1.0, freeze_line_color=(220, 20, 60, 180), freeze_line_width=1.0, current_frame_color=(255, 204, 0, 220), current_frame_width=2.0)` | 123 | Updates plot data. |
+| `update_plot_data(grayscale_headers, grayscale_rows, freeze_rows, cell_ids, current_image_index=None, tail_extend_points=0, convolution_half_window_points=0, convolution_ramp_points=0, timeseries_palette='bright', timeseries_line_width=2.0, convolution_line_width=1.0, freeze_line_color=(220, 20, 60, 180), freeze_line_width=1.0, current_frame_color=(255, 204, 0, 220), current_frame_width=2.0)` | 123 | Updates plot data. |
 | `_clear_plot()` | 231 | Implements clear plot. |
 | `_invalidate_data_caches()` | 258 | Implements invalidate data caches. |
 | `update_convolution_view_geometry()` | 264 | Updates convolution view geometry. |

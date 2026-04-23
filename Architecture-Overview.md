@@ -55,7 +55,7 @@ These files handle command objects and session bundle persistence.
 - `src/icescopy_freezfinder.py`
 - `src/icescopy_temperature_import.py`
 
-These files handle grayscale measurement, freeze detection support, and temperature-trace integration.
+These files handle grayscale measurement, freeze detection support, and temperature-timeseries integration.
 
 ### Display and image editing
 

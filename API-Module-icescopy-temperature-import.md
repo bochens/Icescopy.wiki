@@ -12,7 +12,7 @@ Temperature import, parsing, reconciliation, and cycle-detection helpers.
 | --- | --- | --- |
 | `TemperatureImportError` | Temperature Import Error class. | [TemperatureImportError](API-Class-TemperatureImportError) |
 | `CSUISDatRow` | CSUISDat Row class. | [CSUISDatRow](API-Class-CSUISDatRow) |
-| `TAMULinkamTrace` | TAMULinkam Trace class. | [TAMULinkamTrace](API-Class-TAMULinkamTrace) |
+| `TAMULinkamTimeseries` | TAMULinkam Timeseries class. | [TAMULinkamTimeseries](API-Class-TAMULinkamTimeseries) |
 
 ## Module Variables
 

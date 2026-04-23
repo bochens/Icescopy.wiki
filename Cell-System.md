@@ -23,7 +23,7 @@ It owns:
 
 - stable cell IDs
 - sample IDs
-- grayscale traces
+- grayscale timeseries
 - freeze event indices
 - freeze rows
 - serialization and deserialization

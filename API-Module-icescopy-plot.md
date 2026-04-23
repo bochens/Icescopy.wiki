@@ -10,7 +10,7 @@ Grayscale plot rendering widget.
 
 | Class | Purpose | Page |
 | --- | --- | --- |
-| `GrayscalePlotWidget` | Dock widget that renders grayscale traces, convolution traces, and freeze markers. | [GrayscalePlotWidget](API-Class-GrayscalePlotWidget) |
+| `GrayscalePlotWidget` | Dock widget that renders grayscale timeseries, convolution timeseries, and freeze markers. | [GrayscalePlotWidget](API-Class-GrayscalePlotWidget) |
 
 ## Module Variables
 

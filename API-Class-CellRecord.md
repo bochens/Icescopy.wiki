@@ -22,7 +22,7 @@ Persistent per-cell metadata and analysis payload.
 | --- | --- | --- |
 | `cell_id` | 18 | Stores cell ID. |
 | `sample_id` | 19 | Stores sample ID. |
-| `grayscale_trace` | 20 | Stores grayscale trace. |
+| `grayscale_timeseries` | 20 | Stores grayscale timeseries. |
 | `freeze_event_indices` | 21 | Collection of indices for freeze event indices. |
 | `freeze_rows` | 22 | Row-oriented data for freeze rows. |
 
@@ -32,7 +32,7 @@ Persistent per-cell metadata and analysis payload.
 | --- | --- | --- | --- |
 | `freeze_event_indices` | `clear_analysis` | 26 | Collection of indices for freeze event indices. |
 | `freeze_rows` | `clear_analysis` | 27 | Row-oriented data for freeze rows. |
-| `grayscale_trace` | `clear_analysis` | 25 | Stores grayscale trace. |
+| `grayscale_timeseries` | `clear_analysis` | 25 | Stores grayscale timeseries. |
 
 ## Methods
 

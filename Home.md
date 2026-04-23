@@ -62,4 +62,4 @@ Icescopy interpolates between keyframes to reduce repetitive manual edits.
 
 ### Temperature sync
 
-Temperature sync combines image-derived freeze counts with external temperature traces, including repeated cooling-warming cycles when supported by the imported format.
+Temperature sync combines image-derived freeze counts with external temperature timeseries, including repeated cooling-warming cycles when supported by the imported format.

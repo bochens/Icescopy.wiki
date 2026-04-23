@@ -42,7 +42,7 @@ The session file stores these as CSV tables inside the `.icescopy` zip bundle.
 
 ## Measurements
 
-The measurements table stores grayscale traces derived from the annotated cells.
+The measurements table stores grayscale timeseries derived from the annotated cells.
 
 Use it when you need:
 
@@ -56,11 +56,11 @@ The freeze-events table stores detected or manually corrected freeze rows.
 Use it when you need:
 
 - the event frame for each cell
-- a compact event-level output instead of full traces
+- a compact event-level output instead of full timeseries
 
 ## Temperature Sync
 
-The temperature-sync table merges image-derived freeze counts with imported external temperature traces.
+The temperature-sync table merges image-derived freeze counts with imported external temperature timeseries.
 
 Use it when you need:
 
@@ -69,12 +69,12 @@ Use it when you need:
 
 ## Grayscale plot
 
-The grayscale plot is the main review surface for trace behavior.
+The grayscale plot is the main review surface for timeseries behavior.
 
 Use it to:
 
 - inspect grayscale change over time
-- compare detected freeze frames against the trace
+- compare detected freeze frames against the timeseries
 - tune freeze-finding settings
 
 ## Freeze finding

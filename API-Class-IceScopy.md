@@ -325,7 +325,7 @@ Main application shell and composition root for the desktop app.
 | `timeseries_freeze_line_color` | `__init__` | 162 | Color setting for timeseries freeze line color. |
 | `timeseries_freeze_line_width` | `__init__` | 163 | Geometry value for timeseries freeze line width. |
 | `timeseries_palette` | `__init__` | 159 | Stores timeseries palette. |
-| `timeseries_trace_line_width` | `__init__` | 160 | Geometry value for timeseries trace line width. |
+| `timeseries_line_width` | `__init__` | 160 | Geometry value for timeseries line width. |
 | `tool_mode` | `initData` | 1119 | Mode value for tool mode. |
 | `tool_name_dict` | `initUI` | 2560 | Mapping used for tool name dict. |
 | `tool_options_dock` | `initUI` | 2714 | Dock widget reference for tool options dock. |
@@ -706,13 +706,13 @@ Main application shell and composition root for the desktop app.
 | `detect_cycle_start_indexes_from_temperatures(temperatures, reset_temperature)` | 5834 | Detects cycle start indexes from temperatures. |
 | `build_cycle_ids_from_start_indexes(total_count, cycle_start_indexes)` | 5841 | Builds cycle ids from start indexes. |
 | `cycle_index_for_position(position_value, cycle_start_positions)` | 5844 | Implements cycle index for position. |
-| `build_tamu_image_timing_context(parsed_trace, reset_temperature=None)` | 5850 | Builds tamu image timing context. |
+| `build_tamu_image_timing_context(parsed_timeseries, reset_temperature=None)` | 5850 | Builds tamu image timing context. |
 | `build_tamu_cycle_reset_image_counts(sample_groups, image_cycle_ids)` | 5889 | Builds tamu cycle reset image counts. |
 | `reconcile_counts_by_cycle(raw_counts, anchor_counts, maximum_count, cycle_ids)` | 5926 | Implements reconcile counts by cycle. |
 | `corrected_temperature_for_cell(measured_temperature, cell_id, calibration_by_well)` | 5934 | Implements corrected temperature for cell. |
 | `corrected_temperature_for_group(measured_temperature, group, calibration_by_well)` | 5953 | Implements corrected temperature for group. |
 | `build_csu_temperature_sync_results(parsed_data, blank_sample_names=None, reset_temperature=None)` | 5969 | Builds csu temperature sync results. |
-| `build_tamu_temperature_sync_results(parsed_trace, calibration_by_well=None, reset_temperature=None)` | 6143 | Builds tamu temperature sync results. |
+| `build_tamu_temperature_sync_results(parsed_timeseries, calibration_by_well=None, reset_temperature=None)` | 6143 | Builds tamu temperature sync results. |
 | `import_csu_is_dat(checked=False)` | 6253 | Imports csu is dat. |
 | `import_tamu_linkam_xlsx(checked=False)` | 6334 | Imports tamu linkam xlsx. |
 | `write_temperature_sync_csv(file_path)` | 6445 | Writes temperature sync CSV. |

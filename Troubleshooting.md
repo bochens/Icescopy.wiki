@@ -56,7 +56,7 @@ Check:
 
 - reset-after-warmed-to threshold
 - hysteresis behavior
-- whether the temperature trace really crossed the threshold in the expected way
+- whether the temperature timeseries really crossed the threshold in the expected way
 
 ## Result tables look stale
 

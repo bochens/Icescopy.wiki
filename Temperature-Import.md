@@ -45,7 +45,7 @@ Use the TAMU importer when you have a TAMU Linkam workbook.
 This workflow uses:
 
 - image timestamps parsed from PNG filenames
-- time interpolation against the workbook trace
+- time interpolation against the workbook timeseries
 - optional calibration CSV by cell ID
 
 ## Reset After Warmed To
@@ -55,7 +55,7 @@ The reset threshold is used to split repeated cooling-warming cycles.
 Use it when:
 
 - the experiment contains repeated cycles
-- counts should restart after the trace warms back above a chosen threshold
+- counts should restart after the timeseries warms back above a chosen threshold
 
 If the threshold is wrong, cycle boundaries will also be wrong.
 

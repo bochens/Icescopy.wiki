@@ -1,6 +1,6 @@
-# API Class: `TAMULinkamTrace`
+# API Class: `TAMULinkamTimeseries`
 
-TAMULinkam Trace class.
+TAMULinkam Timeseries class.
 
 ## Source
 
@@ -14,7 +14,7 @@ TAMULinkam Trace class.
 
 ## Purpose
 
-TAMULinkam Trace class.
+TAMULinkam Timeseries class.
 
 ## Dataclass Fields
 
@@ -23,10 +23,10 @@ TAMULinkam Trace class.
 | `file_path` | 45 | Filesystem path for file path. |
 | `start_timestamp` | 46 | Stores start timestamp. |
 | `start_timestamp_text` | 47 | Stores start timestamp text. |
-| `trace_seconds` | 48 | Stores trace seconds. |
-| `trace_temperatures` | 49 | Stores trace temperatures. |
+| `timeseries_seconds` | 48 | Stores timeseries seconds. |
+| `timeseries_temperatures` | 49 | Stores timeseries temperatures. |
 | `sample_period_seconds` | 50 | Stores sample period seconds. |
-| `trace_row_count` | 51 | Count value for trace row count. |
+| `timeseries_row_count` | 51 | Count value for timeseries row count. |
 
 ## Methods
 
