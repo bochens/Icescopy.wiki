@@ -15,7 +15,7 @@ The analysis pipeline produces:
 
 - grayscale measurements by frame and cell
 - freeze event rows
-- temperature-sync outputs if temperature data is present
+- freeze count timeseries outputs if temperature data is present
 
 ## What invalidates analysis
 
@@ -36,7 +36,7 @@ Icescopy currently works with three main result tables:
 
 - Measurements
 - Freeze Events
-- Temperature Sync
+- Freeze Count Timeseries
 
 The session file stores these as CSV tables inside the `.icescopy` zip bundle.
 
@@ -58,9 +58,9 @@ Use it when you need:
 - the event frame for each cell
 - a compact event-level output instead of full timeseries
 
-## Temperature Sync
+## Freeze Count Timeseries
 
-The temperature-sync table merges image-derived freeze counts with imported external temperature timeseries.
+The freeze count timeseries table merges image-derived freeze counts with imported external temperature timeseries.
 
 Use it when you need:
 

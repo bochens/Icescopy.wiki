@@ -72,4 +72,4 @@ After import, check:
 
 - if image timestamps are wrong, TAMU output will be wrong
 - if sample assignment is wrong, grouped output will be wrong
-- if freeze annotations are stale, temperature sync will also be stale
+- if freeze annotations are stale, freeze count timeseries will also be stale

@@ -72,7 +72,7 @@ The app works with three main result tables:
 
 - grayscale measurements
 - freeze events
-- temperature sync
+- freeze count timeseries
 
 The current `.icescopy` session bundle stores all three as CSV members inside the zip file.
 

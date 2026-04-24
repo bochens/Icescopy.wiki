@@ -56,7 +56,7 @@ The app will populate:
 
 - grayscale measurements
 - freeze events
-- temperature sync results if external temperature data was imported
+- freeze count timeseries results if external temperature data was imported
 
 ## Save early
 

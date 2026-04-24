@@ -16,7 +16,7 @@ The current result bundle members are:
 
 - `grayscale.csv`
 - `freeze.csv`
-- `temperature_sync.csv`
+- `freeze_count_timeseries.csv`
 
 ## Save a session
 
