@@ -1,84 +1,118 @@
 # Installation and Setup
 
-This page describes what you need to run or build Icescopy.
+Install a packaged app to use Icescopy without installing Python. Use a source checkout if you want to develop the application.
 
-## What Icescopy is distributed as
+## Download the app
 
-For most users, Icescopy is distributed as a packaged desktop application.
+Use the release for your platform. All releases and their notes are on [GitHub Releases](https://github.com/bochens/Icescopy/releases).
 
-The repository also contains the Python source code and PyInstaller build specification used to create the packaged app.
+| Computer | Download | Version |
+| --- | --- | --- |
+| Windows 10 version 1809 or later, or Windows 11; 64-bit x64 | [Icescopy-windows-installer.exe](https://github.com/bochens/Icescopy/releases/download/v2.3.8/Icescopy-windows-installer.exe) | 2.3.8 |
+| Mac with Apple Silicon (M-series) | [Icescopy-macos-arm64.zip](https://github.com/bochens/Icescopy/releases/download/v2.3.8/Icescopy-macos-arm64.zip) | 2.3.8 |
 
-## End-user requirements
+These releases do not include an Intel Mac or Linux app. Windows x64 means 64-bit Intel/AMD Windows. The Mac arm64 download targets Apple Silicon. GitHub's **Source code** ZIP/TAR downloads contain program source, not an installer.
 
-You need:
+Both platform downloads are version **2.3.8** and include the plot-marker and toolbar-selection fixes. Check platform-specific assets whenever installing another release; a release need not contain a build for every platform.
 
-- a machine that can run the packaged build for your platform
-- an ordered image sequence from a freezing-array experiment
-- optional external temperature files if you plan to use temperature import
+## Install on Windows
 
-## Repository layout
+1. Download **Icescopy-windows-installer.exe** from the link above.
+2. Save any open work and close an older running copy of Icescopy.
+3. Open the installer and follow its steps. It installs for your Windows account and normally does not require administrator access.
+4. Open **Icescopy** from the Start menu or the desktop shortcut, if selected during installation.
+5. Open **About** and check the installed version.
 
-The main project areas are:
+The default destination is `%LOCALAPPDATA%\Programs\Icescopy`. Keep session files and exports in your own writable analysis folders, outside the application directory.
 
-- `src/`
-  - Python application source
-- `resources/`
-  - icons, preferences, and bundled assets
-- `tests/`
-  - non-GUI unit tests
-- `manual/`
-  - LaTeX source for the user manual
-- `wiki/`
-  - GitHub wiki Markdown source
+For the installation layout and maintainer build steps, see [Windows packaging](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/packaging/windows/README.md). This release does not support 32-bit Windows.
 
-## Running from source
+## Install on macOS
 
-The application is developed against the `Icescopy` conda environment.
+1. Download **Icescopy-macos-arm64.zip**.
+2. Open the ZIP to extract **Icescopy.app**.
+3. Save any open work and close an older running copy.
+4. Copy **Icescopy.app** to **Applications**. Keep a copy of the previous app before replacing it if you need to return to that version.
+5. Open Icescopy from Applications, then check **About Icescopy**.
 
-Typical local run command:
+The Mac build is signed locally for bundle integrity. It does not have an Apple Developer ID signature or Apple notarization. macOS may therefore require extra approval on first launch. If you trust the downloaded copy, try opening it, then use **System Settings → Privacy & Security → Open Anyway** when offered. Follow [Apple's downloaded-app instructions](https://support.apple.com/en-us/102445).
 
-```zsh
-conda activate Icescopy
-python /Users/C832577250/Project/Icescopy/src/Icescopy.py
+Do not use the Apple Silicon app on an Intel Mac. See [macOS release notes](https://github.com/bochens/Icescopy/releases/tag/v2.3.8) and [packaging details](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/packaging/macos/README.md).
+
+## Upgrade without losing earlier analyses
+
+Application files, user Preferences, and analysis files are separate.
+
+1. Save the active session and retain the previous app or installer.
+2. Close the app before replacing or updating it.
+3. Install the new build for your platform.
+4. Open a copy of a saved session and inspect the source frames, cell positions, and result tables.
+5. Use **Save Session As...** for work you continue in the new version.
+
+Installing a new app does not bundle or move your source images/videos. Do not delete original recordings after saving a session. Retain a copy of important Preferences and record the version/settings used for published results; global detector settings are not all stored in the session.
+
+## Optional: check a downloaded file
+
+A checksum is a number calculated from a file's bytes. Matching the release checksum verifies that the download is unchanged; it does not replace trusting the release's source.
+
+Download the matching checksum:
+
+- Windows 2.3.8: [Icescopy-windows-installer.exe.sha256](https://github.com/bochens/Icescopy/releases/download/v2.3.8/Icescopy-windows-installer.exe.sha256).
+- macOS 2.3.8: [Icescopy-macos-arm64.zip.sha256](https://github.com/bochens/Icescopy/releases/download/v2.3.8/Icescopy-macos-arm64.zip.sha256).
+
+On Windows, open PowerShell in the download folder:
+
+```powershell
+Get-FileHash .\Icescopy-windows-installer.exe -Algorithm SHA256
 ```
 
-If the environment is not active, use the interpreter directly:
+Compare the hash with the installer's entry in `Icescopy-windows-installer.exe.sha256`, ignoring letter case.
 
-```zsh
-/Users/C832577250/miniforge3/envs/Icescopy/bin/python /Users/C832577250/Project/Icescopy/src/Icescopy.py
+On macOS, with the ZIP and checksum in the same folder:
+
+```bash
+shasum -a 256 -c Icescopy-macos-arm64.zip.sha256
 ```
 
-## Running tests
+Expected result: `Icescopy-macos-arm64.zip: OK`. If it does not match, download both files from the same release again before installing.
 
-Run the repository test entry point:
+## Start an analysis
 
-```zsh
-/Users/C832577250/miniforge3/envs/Icescopy/bin/python /Users/C832577250/Project/Icescopy/run_tests.py
+1. Choose **File → New Session**.
+2. Enter the session information and load an image sequence or video source.
+3. Confirm the order, draw cells, and follow [Quick Start](Quick-Start).
+
+Temperature input is optional for brightness and freeze-event review. Add it afterward if you need temperature-aligned counts.
+
+Save sessions and exports in a writable folder. If saving fails, keep the session open and use the offered recovery options; see [save troubleshooting](Troubleshooting#cannot-save-a-session-preferences-or-csv).
+
+## Run from source
+
+Python 3.11 or newer is required. The provided conda environment uses Python 3.11. With Git and conda available:
+
+```bash
+git clone https://github.com/bochens/Icescopy.git
+cd Icescopy
+conda env create -f environment.yml
+conda activate icescopy-dev
+icescopy-validate
+icescopy
 ```
 
-## Building the packaged app
+An editable install keeps the installed program connected to the checkout so code edits take effect without reinstalling. Keep the repository's `resources/` directory with the source. See [Developer Guide](Developer-Guide) for an existing Python environment, the source layout, and development practices.
 
-The repository includes a PyInstaller spec:
+## Check a development installation
 
-- `Icescopy.spec`
+Run `icescopy-validate` and `icescopy --check-video-dependencies` in the active environment. They check installation/resources and the video dependency import; they do not validate an experimental result or exercise every GUI operation.
 
-Typical build command:
+See [Developer Guide](Developer-Guide) for automated checks and targeted native-app validation.
 
-```zsh
-/Users/C832577250/miniforge3/envs/Icescopy/bin/python -m PyInstaller --clean --noconfirm /Users/C832577250/Project/Icescopy/Icescopy.spec
-```
+## Build a packaged app
 
-Build outputs appear in:
+Build on the target operating system. Follow [Windows packaging](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/packaging/windows/README.md) or [macOS packaging](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/packaging/macos/README.md), including the final signing and archive checks. Keep new build outputs separate from older releases.
 
-- `dist/`
+## Developer preference isolation
 
-## Notes on packaged builds
+Set `ICESCOPY_CONFIG_DIR` to a separate directory for a test run. This directs the app to test Preferences instead of your normal saved configuration. [Developer Guide](Developer-Guide) provides commands.
 
-- the packaged app does not bundle the repository `README.md`
-- the packaged app does not bundle the PDF manual from the repo root
-- icon assets used by the macOS build come from `resources/app_icons/`
-
-## Preferences and writable data
-
-Users should treat the installed application as read-only.
-Session files, exports, and other user data belong in user-chosen writable folders, not inside the app bundle.
+Related: [Quick Start](Quick-Start) · [Sessions, Export, and Preferences](Sessions-Export-and-Preferences) · [Troubleshooting](Troubleshooting)
