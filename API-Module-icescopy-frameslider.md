@@ -3,7 +3,7 @@
 
 Timeline navigation, zoom, and marker drawing.
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_frameslider.py) · [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frameslider.py) | [API index](API-Reference)
 
 The slider distinguishes keyframes, freeze annotations, and analysis start/end markers. Platform-specific hit testing and painting share the same logical frame indexes. A freeze flag reflects selected-cell events, or all cells when none are selected; it is not a general bookmark.
 
@@ -18,7 +18,7 @@ The slider distinguishes keyframes, freeze annotations, and analysis start/end m
 
 ### `timeline_zoom_factor_from_slider_value`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_frameslider.py#L18)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frameslider.py#L18)
 
 ```python
 def timeline_zoom_factor_from_slider_value(zoom_value, maximum_zoom_value):

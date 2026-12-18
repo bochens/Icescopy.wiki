@@ -3,9 +3,11 @@
 
 Routes scene mouse, wheel, and keyboard events to the active drawing, selection, or image-edit workflow.
 
-[Module](API-Module-icescopy-aux) · [Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_aux.py#L210) · [API index](API-Reference)
+[Module](API-Module-icescopy-aux) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_aux.py#L175) | [API index](API-Reference)
 
-**Bases:** `QGraphicsView`.
+**Bases:** `LinkedGraphicsView`.
+
+This is the current-frame view. It inherits synchronized pan and zoom support from `LinkedGraphicsView`; neighboring panes use `ReferenceGraphicsView` so their mouse events cannot modify current-frame cells.
 
 ## Selected methods
 
@@ -13,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `mousePressEvent`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_aux.py#L274)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_aux.py#L239)
 
 ```python
 def mousePressEvent(self, event):
@@ -21,7 +23,7 @@ def mousePressEvent(self, event):
 
 ### `mouseMoveEvent`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_aux.py#L308)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_aux.py#L273)
 
 ```python
 def mouseMoveEvent(self, event):
@@ -29,7 +31,7 @@ def mouseMoveEvent(self, event):
 
 ### `mouseReleaseEvent`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_aux.py#L340)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_aux.py#L305)
 
 ```python
 def mouseReleaseEvent(self, event):
@@ -37,7 +39,7 @@ def mouseReleaseEvent(self, event):
 
 ### `keyPressEvent`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_aux.py#L377)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_aux.py#L342)
 
 ```python
 def keyPressEvent(self, event):

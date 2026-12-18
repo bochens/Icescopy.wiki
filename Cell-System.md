@@ -26,7 +26,7 @@ Use the numeric cell ID to match geometry to a record or result column. Do not u
 
 `circle_pixel_positions` is the center in original-image coordinates. `circle_positions` is the scene center. `circle_sizes` is the radius. A crop or rotated crop maps original pixels into the displayed/measured image; scene placement adds another offset. Use the window's coordinate conversions instead of subtracting a guessed origin.
 
-[`keyframe_interpolation()`](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/Icescopy.py#L8062) matches endpoint geometry by cell ID. Between two keyframes, matching cells have linearly interpolated centers and radii. A cell present at only one endpoint uses that endpoint's geometry. Outside the keyframe span, the nearest keyframe is used; without keyframes, current geometry is used.
+[`keyframe_interpolation()`](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L8475) matches endpoint geometry by cell ID. Between two keyframes, matching cells have linearly interpolated centers and radii. A cell present at only one endpoint uses that endpoint's geometry. Outside the keyframe span, the nearest keyframe is used; without keyframes, current geometry is used.
 
 Interpolation returns geometry for a frame. It does not rename cells, interpolate sample metadata, or calculate freeze events. The worker uses these positions to measure circular regions.
 
@@ -41,11 +41,13 @@ Single-cell and grid tools share a preview workflow:
 
 Grid settings include rows, columns, spacing, radius, angle, and anchor. Group editing uses selected IDs and a reference layout. [`PreviewAnchorHandle`](API-Class-PreviewAnchorHandle) moves the pinned layout without creating saved records.
 
-The controller's [`apply_grid_add()`](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_cell_controller.py#L1193) demonstrates the commit pattern: capture before-state, allocate IDs, add geometry, synchronize keyframes/registry, refresh views, and push history. Use existing commit methods where possible. Rebuilding the scene alone does not complete a data edit.
+The controller's [`apply_grid_add()`](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell_controller.py#L1167) demonstrates the commit pattern: capture before-state, allocate IDs, add geometry, synchronize keyframes/registry, refresh views, and push history. Use existing commit methods where possible. Rebuilding the scene alone does not complete a data edit.
 
 ## Results and manual freeze annotations
 
 `sync_cell_analysis_from_results()` reconstructs per-cell result fields from grayscale and freeze tables. The matching pruning method removes obsolete columns/event rows after cell deletion. Missing measurements are `nan`, not zero brightness.
+
+A [selected rerun](API-Module-icescopy-cell#merge_selected_results) updates the measurements and event rows for the target cell IDs. A grayscale rerun removes the previous spatial SD columns for those cells. If the completed runs used different settings, `analysis_finder` retains a `by_cell` mapping. [`finder_for_cells()`](API-Module-icescopy-cell#finder_for_cells) resolves the settings for the current selection.
 
 Manual freeze changes go through the window's `apply_manual_freeze_event_indices()` or batch method. They rebuild event rows, update flags/plots, and invalidate temperature/count results as needed. A timeline freeze flag is an event annotation, not an independent bookmark. Freeze-annotation history captures event changes separately from a full geometry edit.
 
@@ -60,4 +62,4 @@ Trace the field through its owner, serialization, history, and editor before cha
 - Geometry changes belong in the controller/current/keyframe path and need a result-invalidation decision.
 - ID changes must update dependent references through `CellStateManager`.
 
-Use [test_cell_controller.py](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/tests/test_cell_controller.py) for preview/commit behavior, [test_roi_mean.py](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/tests/test_roi_mean.py) for measurement, [test_sample_metadata.py](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/tests/test_sample_metadata.py) for catalog fields, and [test_session_io.py](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/tests/test_session_io.py) for persistence/history. Add focused cases for the invariant being changed. For interaction changes, also check selection, Apply, Cancel, undo/redo, navigation, and reopening in the native app.
+Use [test_cell_controller.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tests/test_cell_controller.py) for preview/commit behavior, [test_roi_mean.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tests/test_roi_mean.py) for measurement, [test_sample_metadata.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tests/test_sample_metadata.py) for catalog fields, and [test_session_io.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tests/test_session_io.py) for persistence/history. Add focused cases for the invariant being changed. For interaction changes, also check selection, Apply, Cancel, undo/redo, navigation, and reopening in the native app.

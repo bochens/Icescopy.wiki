@@ -3,7 +3,7 @@
 
 Exposes frame names and tooltips to the image list without eagerly formatting every video frame.
 
-[Module](API-Module-icescopy-session) · [Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_session.py#L197) · [API index](API-Reference)
+[Module](API-Module-icescopy-session) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_session.py#L197) | [API index](API-Reference)
 
 **Bases:** `QAbstractListModel`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `rowCount`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_session.py#L207)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_session.py#L207)
 
 ```python
 def rowCount(self, parent=QModelIndex()):
@@ -23,7 +23,7 @@ def rowCount(self, parent=QModelIndex()):
 
 ### `data`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_session.py#L216)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_session.py#L216)
 
 ```python
 def data(self, index, role=Qt.DisplayRole):
@@ -31,7 +31,7 @@ def data(self, index, role=Qt.DisplayRole):
 
 ### `set_items`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_session.py#L242)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_session.py#L242)
 
 ```python
 def set_items(self, entries, tooltips):
@@ -39,7 +39,7 @@ def set_items(self, entries, tooltips):
 
 ### `update_items`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_session.py#L294)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_session.py#L294)
 
 ```python
 def update_items(self, row_data):

@@ -3,7 +3,7 @@
 
 Render selected-cell grayscale curves, filtered curves, events, and the current frame.
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_plot.py) · [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_plot.py) | [API index](API-Reference)
 
 The plot caches prepared series and limits displayed points while retaining peaks. The current-frame indicator is a widget overlay whose position is recomputed from the plot view mapping; it must remain aligned after resize, axis changes, or data refresh. These display optimizations do not replace stored measurements.
 
@@ -12,4 +12,4 @@ The plot caches prepared series and limits displayed points while retaining peak
 | Class | Role |
 | --- | --- |
 | [`CurrentFrameLineOverlay`](API-Class-CurrentFrameLineOverlay) | Paints the current-frame line over the plot at a supplied widget coordinate. |
-| [`GrayscalePlotWidget`](API-Class-GrayscalePlotWidget) | Displays selected cell measurements and detected/manual freeze events with frame navigation feedback. |
+| [`GrayscalePlotWidget`](API-Class-GrayscalePlotWidget) | Displays selected measurements, the detection signal, recorded marks, proposed marks and the current frame. |

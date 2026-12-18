@@ -3,7 +3,7 @@
 
 A compact geometry snapshot used by history, interpolation, and analysis.
 
-[Module](API-Module-icescopy-cell-items) · [Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_cell_items.py#L10) · [API index](API-Reference)
+[Module](API-Module-icescopy-cell-items) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell_items.py#L10) | [API index](API-Reference)
 
 **Bases:** `object`.
 

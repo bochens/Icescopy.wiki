@@ -3,7 +3,7 @@
 
 The common interface consumed by frame display, navigation, and grayscale analysis.
 
-[Module](API-Module-icescopy-frame-source) · [Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_frame_source.py#L124) · [API index](API-Reference)
+[Module](API-Module-icescopy-frame-source) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frame_source.py#L124) | [API index](API-Reference)
 
 **Bases:** `object`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `frame_count`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_frame_source.py#L127)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frame_source.py#L127)
 
 ```python
 def frame_count(self) -> int:
@@ -23,7 +23,7 @@ def frame_count(self) -> int:
 
 ### `frame_key`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_frame_source.py#L136)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frame_source.py#L136)
 
 ```python
 def frame_key(self, index: int) -> str:
@@ -31,7 +31,7 @@ def frame_key(self, index: int) -> str:
 
 ### `frame_time_seconds`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_frame_source.py#L142)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frame_source.py#L139)
 
 ```python
 def frame_time_seconds(self, index: int) -> float | None:
@@ -39,7 +39,7 @@ def frame_time_seconds(self, index: int) -> float | None:
 
 ### `get_qimage`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_frame_source.py#L145)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frame_source.py#L142)
 
 ```python
 def get_qimage(self, index: int) -> QImage:
@@ -47,7 +47,7 @@ def get_qimage(self, index: int) -> QImage:
 
 ### `get_gray_array`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_frame_source.py#L148)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frame_source.py#L145)
 
 ```python
 def get_gray_array(self, index: int, grayscale_mode=None) -> np.ndarray:
@@ -55,7 +55,7 @@ def get_gray_array(self, index: int, grayscale_mode=None) -> np.ndarray:
 
 ### `iter_gray_arrays`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_frame_source.py#L151)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frame_source.py#L148)
 
 ```python
 def iter_gray_arrays(self, grayscale_mode=None, frame_ranges=None):
@@ -63,7 +63,7 @@ def iter_gray_arrays(self, grayscale_mode=None, frame_ranges=None):
 
 ### `source_paths`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_frame_source.py#L165)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frame_source.py#L162)
 
 ```python
 def source_paths(self) -> list[str]:
@@ -71,7 +71,7 @@ def source_paths(self) -> list[str]:
 
 ### `to_session_payload`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_frame_source.py#L184)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frame_source.py#L181)
 
 ```python
 def to_session_payload(self) -> dict:

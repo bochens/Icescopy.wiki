@@ -2,7 +2,7 @@
 
 Icescopy turns images or videos of freezing experiments into reviewed freeze events and temperature-aligned count tables. Use this documentation to learn the workflow, find a control, understand the output, or contribute to the application.
 
-This guide describes the **2.3.8 source, Windows app, and macOS app**. See [Installation and Setup](Installation-and-Setup) for the download that matches your computer. The [README](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/README.md) provides a short introduction; this wiki supplies the detailed instructions.
+This guide covers **Icescopy 2.7.0** for Windows and macOS. See [Installation and Setup](Installation-and-Setup) for downloads or the [README](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/README.md) for a visual tour.
 
 ## Start here
 
@@ -10,6 +10,8 @@ This guide describes the **2.3.8 source, Windows app, and macOS app**. See [Inst
 | --- | --- |
 | Install the desktop app | [Installation and Setup](Installation-and-Setup) |
 | Complete your first analysis | [Quick Start](Quick-Start) |
+| Compare the two freeze detection methods | [Mean grayscale convolution and frame differencing](Analysis-and-Results#freeze-finding-controls) |
+| Review a proposed frame and rerun selected cells | [Tune Freeze Finding](Analysis-and-Results#review-and-tune-freeze-detection) |
 | Find a button, panel, or keyboard shortcut | [Interface and Shortcuts](Interface-and-Shortcuts) |
 | Understand frames, cells, events, and result dependencies | [Concepts and Data Flow](Concepts-and-Data-Flow) |
 | Fix a problem | [Troubleshooting](Troubleshooting) |
@@ -23,8 +25,9 @@ Follow this order for a new analysis. Each guide explains its controls and check
 2. [Prepare the image](Image-Editing), then [draw and edit cells](Annotation-Workflow). A cell is the circular area measured for one droplet or well.
 3. [Assign samples and enter metadata](Sample-Metadata). A sample groups related cells; metadata describes that sample.
 4. [Set analysis intervals and find freeze events](Analysis-and-Results). Review the detections, tune the settings, rerun, and then make manual corrections.
-5. [Import temperature records](Temperature-Import). Check time matching, sample groups, and any blank correction or repeated cycles.
-6. [Save the session and export results](Sessions-Export-and-Preferences). Use the [Output Reference](Output-Reference) to interpret the tables.
+5. [Import temperature records](Temperature-Import). Check time matching, sample groups (including blanks), and repeated cycles.
+6. Optionally [calculate ice-nucleating particle (INP) concentrations](INP-Analysis) with [INP-toolkit 0.4.6](https://github.com/bochens/inptk/releases/tag/v0.4.6). Group dilutions and assign water blanks before calculating.
+7. [Save the session and export results](Sessions-Export-and-Preferences). Use the [Output Reference](Output-Reference) to interpret the tables.
 
 Keep the original images or videos: a saved session refers to those files rather than containing them. Use **Save Session As...** and a new export folder when comparing alternative analyses.
 
@@ -52,4 +55,4 @@ The API reference describes internal Python code. It is not a promise that every
 
 Report reproducible problems through [GitHub Issues](https://github.com/bochens/Icescopy/issues). Include the application version, operating system, steps, and relevant error text. [Report a problem](Troubleshooting#report-a-problem) explains what to include without sharing private experiment files.
 
-The dated [Windows save-recovery notes](Windows-Save-Recovery) and [Windows Preferences investigation](Windows-Preferences-Investigation) preserve evidence behind earlier fixes. They are historical maintenance records, not installation instructions or a list of current defects.
+The [Windows save-recovery notes](Windows-Save-Recovery) document recovery from earlier Windows save failures.

@@ -3,7 +3,7 @@
 
 Qt model, delegates, and panel actions for editing sample metadata.
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_sample_catalog.py) · [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_catalog.py) | [API index](API-Reference)
 
 The tree model presents sample rows and field rows using the active schema. Edits validate field types and propagate fields marked “same for all” across the catalog. The panel mixin coordinates selection and persistent editors.
 

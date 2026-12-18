@@ -3,7 +3,7 @@
 
 Collects a Linksys32 IML file and PKU import options.
 
-[Module](API-Module-icescopy-dialogs) · [Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_dialogs.py#L698) · [API index](API-Reference)
+[Module](API-Module-icescopy-dialogs) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dialogs.py#L699) | [API index](API-Reference)
 
 **Bases:** `QDialog`.
 
@@ -13,15 +13,15 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_dialogs.py#L699)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dialogs.py#L700)
 
 ```python
-def __init__(self, main_window, initial_path, sample_names, initial_reset_temperature=None, initial_blank_sample_names=None, parent=None):
+def __init__(self, main_window, initial_path, initial_reset_temperature=None, parent=None, initial_row_settings=None):
 ```
 
 ### `accept`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_dialogs.py#L813)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dialogs.py#L769)
 
 ```python
 def accept(self):
@@ -29,7 +29,7 @@ def accept(self):
 
 ### `get_values`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_dialogs.py#L831)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dialogs.py#L787)
 
 ```python
 def get_values(self):

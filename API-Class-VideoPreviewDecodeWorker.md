@@ -3,7 +3,7 @@
 
 Decodes requested preview frames and emits either an image or an error with source identity.
 
-[Module](API-Module-icescopy-video-preview) · [Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_video_preview.py#L8) · [API index](API-Reference)
+[Module](API-Module-icescopy-video-preview) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_video_preview.py#L8) | [API index](API-Reference)
 
 **Bases:** `QObject`.
 
@@ -13,7 +13,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_video_preview.py#L12)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_video_preview.py#L12)
 
 ```python
 def __init__(self, frame_source_payload, preview_cache_dir, source_token, parent=None):
@@ -21,7 +21,7 @@ def __init__(self, frame_source_payload, preview_cache_dir, source_token, parent
 
 ### `decode`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_video_preview.py#L21)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_video_preview.py#L21)
 
 ```python
 def decode(self, index):
@@ -29,7 +29,7 @@ def decode(self, index):
 
 ### `close`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_video_preview.py#L42)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_video_preview.py#L42)
 
 ```python
 def close(self):

@@ -3,7 +3,7 @@
 
 Custom title bar for movable and floating dock panels.
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_dock.py) · [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dock.py) | [API index](API-Reference)
 
 This is presentation code for Qt dock widgets. Keep scientific and session state in their owning modules rather than adding it to title-bar events.
 

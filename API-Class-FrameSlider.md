@@ -3,7 +3,7 @@
 
 Paints frame positions and markers and sends timeline navigation actions to the main window.
 
-[Module](API-Module-icescopy-frameslider) · [Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_frameslider.py#L40) · [API index](API-Reference)
+[Module](API-Module-icescopy-frameslider) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frameslider.py#L40) | [API index](API-Reference)
 
 **Bases:** `QSlider`.
 
@@ -13,7 +13,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `sync_marker_state`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_frameslider.py#L78)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frameslider.py#L78)
 
 ```python
 def sync_marker_state(self, keyframes, flaggedframes, analysis_startframes=None, analysis_endframes=None):
@@ -21,7 +21,7 @@ def sync_marker_state(self, keyframes, flaggedframes, analysis_startframes=None,
 
 ### `set_flag_marker`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_frameslider.py#L85)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frameslider.py#L85)
 
 ```python
 def set_flag_marker(self, frame_index, is_flagged):
@@ -29,7 +29,7 @@ def set_flag_marker(self, frame_index, is_flagged):
 
 ### `set_analysis_marker`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_frameslider.py#L95)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frameslider.py#L95)
 
 ```python
 def set_analysis_marker(self, marker_kind, frame_index, is_marked):
@@ -37,7 +37,7 @@ def set_analysis_marker(self, marker_kind, frame_index, is_marked):
 
 ### `sliderPositionToX`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_frameslider.py#L460)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frameslider.py#L408)
 
 ```python
 def sliderPositionToX(self, position):
@@ -45,7 +45,7 @@ def sliderPositionToX(self, position):
 
 ### `xToSliderPosition`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_frameslider.py#L594)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frameslider.py#L542)
 
 ```python
 def xToSliderPosition(self, x):

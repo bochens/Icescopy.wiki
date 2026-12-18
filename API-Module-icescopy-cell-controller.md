@@ -3,7 +3,7 @@
 
 Cell drawing and editing, pinned previews, and scene synchronization.
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_cell_controller.py) · [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell_controller.py) | [API index](API-Reference)
 
 The controller works with the main window’s geometry and graphics scene. Single-cell and grid previews are transient until Apply commits them. Selection identifies cells by ID; rendering can replace scene items. See [Cell System](Cell-System).
 

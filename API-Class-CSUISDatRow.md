@@ -3,7 +3,7 @@
 
 One parsed CSU row, including recorded timing and cumulative sample counts.
 
-[Module](API-Module-icescopy-temperature-import) · [Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_temperature_import.py#L194) · [API index](API-Reference)
+[Module](API-Module-icescopy-temperature-import) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_temperature_import.py#L192) | [API index](API-Reference)
 
 **Bases:** `object`.
 
@@ -15,7 +15,7 @@ timestamp: datetime | None
 timestamp_text: str
 avg_temp: float | None
 picture_name: str
-sample_counts: dict[str, int]
+sample_counts: dict[str, int | None]
 ```
 
 These are field declarations; follow the source for validation and conversion.

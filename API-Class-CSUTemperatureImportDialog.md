@@ -3,7 +3,7 @@
 
 Collects a CSU Ice Spectrometer input file and import options.
 
-[Module](API-Module-icescopy-dialogs) · [Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_dialogs.py#L221) · [API index](API-Reference)
+[Module](API-Module-icescopy-dialogs) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dialogs.py#L343) | [API index](API-Reference)
 
 **Bases:** `QDialog`.
 
@@ -13,15 +13,15 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_dialogs.py#L222)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dialogs.py#L344)
 
 ```python
-def __init__(self, main_window, initial_path, sample_names, initial_reset_temperature=None, parent=None):
+def __init__(self, main_window, initial_path, initial_reset_temperature=None, parent=None, *, initial_count_source=CSU_COUNT_SOURCE_COMBINED, initial_row_settings=None):
 ```
 
 ### `accept`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_dialogs.py#L333)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dialogs.py#L447)
 
 ```python
 def accept(self):
@@ -29,7 +29,7 @@ def accept(self):
 
 ### `get_values`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_dialogs.py#L351)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dialogs.py#L465)
 
 ```python
 def get_values(self):

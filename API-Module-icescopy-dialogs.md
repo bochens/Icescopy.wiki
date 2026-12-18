@@ -3,7 +3,7 @@
 
 Input dialogs for session metadata, temperature import, and export selection.
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_dialogs.py) · [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dialogs.py) | [API index](API-Reference)
 
 Dialogs gather and validate user choices; parsing and count calculations belong to the temperature and freeze-count modules. `get_values()` results are consumed by the matching main-window import action.
 

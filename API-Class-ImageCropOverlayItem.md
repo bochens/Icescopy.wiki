@@ -3,7 +3,7 @@
 
 Interactive rotated crop outline with move, size, and angle handles.
 
-[Module](API-Module-icescopy-image-edit) · [Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_image_edit.py#L656) · [API index](API-Reference)
+[Module](API-Module-icescopy-image-edit) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_image_edit.py#L658) | [API index](API-Reference)
 
 **Bases:** `QGraphicsObject`.
 
@@ -13,7 +13,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_image_edit.py#L666)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_image_edit.py#L668)
 
 ```python
 def __init__(self, parent=None):
@@ -21,7 +21,7 @@ def __init__(self, parent=None):
 
 ### `sync_from_state`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_image_edit.py#L684)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_image_edit.py#L686)
 
 ```python
 def sync_from_state(self, image_rect, crop_state):
@@ -29,7 +29,7 @@ def sync_from_state(self, image_rect, crop_state):
 
 ### `mousePressEvent`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_image_edit.py#L780)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_image_edit.py#L779)
 
 ```python
 def mousePressEvent(self, event):
@@ -37,7 +37,7 @@ def mousePressEvent(self, event):
 
 ### `mouseMoveEvent`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_image_edit.py#L799)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_image_edit.py#L798)
 
 ```python
 def mouseMoveEvent(self, event):
@@ -45,7 +45,7 @@ def mouseMoveEvent(self, event):
 
 ### `mouseReleaseEvent`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_image_edit.py#L863)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_image_edit.py#L862)
 
 ```python
 def mouseReleaseEvent(self, event):

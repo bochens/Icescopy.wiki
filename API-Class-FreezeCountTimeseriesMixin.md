@@ -3,60 +3,60 @@
 
 Adds temperature/count result construction methods to the main window.
 
-[Module](API-Module-icescopy-freeze-count-timeseries) · [Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_freeze_count_timeseries.py#L29) · [API index](API-Reference)
+[Module](API-Module-icescopy-freeze-count-timeseries) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_freeze_count_timeseries.py#L365) | [API index](API-Reference)
 
 **Bases:** `object`.
 
-The class is used as a mixin: its methods run on `IceScopy` and expect its records, preferences, and frame helpers. Reimport temperature data after changing event annotations when recomputed counts are needed.
+The class is used as a mixin: its methods run on `IceScopy` and expect its records, preferences, and frame helpers. Import builders also retain their actual frame-to-cycle assignments for event review when a reset temperature is configured. `freeze_review_cycle_ids()` returns verified zero-based assignments in frame order, separately from counts. These assignments can survive event corrections; reimport temperature data when recomputed counts are needed.
 
 ## Selected methods
 
 Declarations include `self` or `cls` as written in the source. Qt event handlers follow Qt's calling conventions.
 
+### `freeze_review_cycle_ids`
+
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_freeze_count_timeseries.py#L366)
+
+```python
+def freeze_review_cycle_ids(self):
+```
+
 ### `build_freeze_count_timeseries_sample_groups`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_freeze_count_timeseries.py#L34)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_freeze_count_timeseries.py#L370)
 
 ```python
 def build_freeze_count_timeseries_sample_groups(self, grouping_mode='samples'):
 ```
 
-### `build_freeze_count_timeseries_image_counts`
-
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_freeze_count_timeseries.py#L115)
-
-```python
-def build_freeze_count_timeseries_image_counts(self, sample_groups, count_mode='cumulative'):
-```
-
 ### `build_standard_freeze_count_timeseries_results`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_freeze_count_timeseries.py#L570)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_freeze_count_timeseries.py#L746)
 
 ```python
-def build_standard_freeze_count_timeseries_results(self, parsed_timeseries, blank_sample_names=None, image_timestamp_source=IMAGE_TIMESTAMP_SOURCE_FILENAME, image_timestamp_style=TIMESTAMP_STYLE_AUTO, generated_start_text='', frame_interval_seconds=None, temperature_timestamp_style=TIMESTAMP_STYLE_AUTO, temperature_unit=TEMPERATURE_UNIT_CELSIUS, reset_temperature=None):
+def build_standard_freeze_count_timeseries_results(self, parsed_timeseries, image_timestamp_source=IMAGE_TIMESTAMP_SOURCE_FILENAME, image_timestamp_style=TIMESTAMP_STYLE_AUTO, generated_start_text='', frame_interval_seconds=None, temperature_timestamp_style=TIMESTAMP_STYLE_AUTO, temperature_unit=TEMPERATURE_UNIT_CELSIUS, reset_temperature=None, timing_context=None, stop_at_last_image=True, leave_out_warming=True, warming_tolerance_c=None):
 ```
 
 ### `build_csu_freeze_count_timeseries_results`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_freeze_count_timeseries.py#L734)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_freeze_count_timeseries.py#L847)
 
 ```python
-def build_csu_freeze_count_timeseries_results(self, parsed_data, blank_sample_names=None, reset_temperature=None):
+def build_csu_freeze_count_timeseries_results(self, parsed_data, reset_temperature=None, count_source=CSU_COUNT_SOURCE_COMBINED, stop_at_last_image=True, leave_out_warming=True, warming_tolerance_c=None):
 ```
 
 ### `build_tamu_freeze_count_timeseries_results`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_freeze_count_timeseries.py#L969)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_freeze_count_timeseries.py#L1204)
 
 ```python
-def build_tamu_freeze_count_timeseries_results(self, parsed_timeseries, calibration_by_well=None, blank_sample_names=None, reset_temperature=None):
+def build_tamu_freeze_count_timeseries_results(self, parsed_timeseries, calibration_by_well=None, reset_temperature=None, stop_at_last_image=True, leave_out_warming=True, warming_tolerance_c=None):
 ```
 
 ### `build_pku_linksys32_freeze_count_timeseries_results`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_freeze_count_timeseries.py#L1109)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_freeze_count_timeseries.py#L1282)
 
 ```python
-def build_pku_linksys32_freeze_count_timeseries_results(self, parsed_timeseries, blank_sample_names=None, reset_temperature=None):
+def build_pku_linksys32_freeze_count_timeseries_results(self, parsed_timeseries, reset_temperature=None, stop_at_last_image=True, leave_out_warming=True, warming_tolerance_c=None):
 ```

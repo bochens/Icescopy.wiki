@@ -3,7 +3,7 @@
 
 Provides dock title-bar controls and drag behavior.
 
-[Module](API-Module-icescopy-dock) · [Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_dock.py#L17) · [API index](API-Reference)
+[Module](API-Module-icescopy-dock) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dock.py#L18) | [API index](API-Reference)
 
 **Bases:** `QWidget`.
 
@@ -13,7 +13,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_dock.py#L18)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dock.py#L19)
 
 ```python
 def __init__(self, dock_widget, title, parent=None):
@@ -21,7 +21,7 @@ def __init__(self, dock_widget, title, parent=None):
 
 ### `toggle_floating`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_dock.py#L95)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dock.py#L99)
 
 ```python
 def toggle_floating(self):
@@ -29,7 +29,7 @@ def toggle_floating(self):
 
 ### `refresh_buttons`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_dock.py#L98)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dock.py#L102)
 
 ```python
 def refresh_buttons(self, *args):

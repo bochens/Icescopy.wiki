@@ -3,7 +3,7 @@
 
 Lets the user choose among the result exports currently available.
 
-[Module](API-Module-icescopy-dialogs) · [Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_dialogs.py#L1304) · [API index](API-Reference)
+[Module](API-Module-icescopy-dialogs) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dialogs.py#L1204) | [API index](API-Reference)
 
 **Bases:** `QDialog`.
 
@@ -13,7 +13,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_dialogs.py#L1305)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dialogs.py#L1205)
 
 ```python
 def __init__(self, parent=None, *, include_grayscale=False, include_freeze=False, include_freeze_count_timeseries=False):
@@ -21,7 +21,7 @@ def __init__(self, parent=None, *, include_grayscale=False, include_freeze=False
 
 ### `selected_exports`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_dialogs.py#L1362)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dialogs.py#L1262)
 
 ```python
 def selected_exports(self):
@@ -29,7 +29,7 @@ def selected_exports(self):
 
 ### `sync_select_all_checkbox`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_dialogs.py#L1389)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dialogs.py#L1289)
 
 ```python
 def sync_select_all_checkbox(self):

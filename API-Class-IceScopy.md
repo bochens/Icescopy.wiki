@@ -3,11 +3,11 @@
 
 Owns the active desktop session and coordinates helper modules.
 
-[Module](API-Module-Icescopy) · [Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/Icescopy.py#L234) · [API index](API-Reference)
+[Module](API-Module-Icescopy) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L259) | [API index](API-Reference)
 
 **Bases:** `QMainWindow, FreezeCountTimeseriesMixin, SampleCatalogPanelMixin`.
 
-Prefer focused helper modules for numerical work and parsing. Use the existing capture/restore and command methods for undoable changes; direct mutation can leave records, results, selection, and graphics inconsistent.
+Prefer focused helper modules for numerical work and parsing. Use the existing capture/restore and command methods for undoable changes; direct mutation can leave records, results, selection, and graphics inconsistent. Cells-list navigation optionally opens the event chosen by `FreezeEventSelector`, then centers circle bounds at the displayed frame without changing zoom. Completed list selections, repeated clicks on Cell rows, and user activation of either checkbox apply all enabled options. Explicit Cells event selection works independently of Show freeze frame and honors Auto-center. Timeline event arrows instead choose the nearest earlier or later event relative to the current frame across selected cells, or all cells when none are selected; they preserve the camera and remembered cycle without applying Auto-center. Cursor and permanent Pan mode are supported; unfinished drawing or editing and temporary Space panning block navigation. Image selections and selection refresh signals do not trigger navigation. The Cursor Tool Options button provides manual centering for cells selected in the image or list. Redraws, history restoration, and interaction changes cancel pending navigation so an interrupted gesture cannot move the view later.
 
 ## Selected methods
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `active_frame_source`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/Icescopy.py#L1797)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L1979)
 
 ```python
 def active_frame_source(self):
@@ -23,7 +23,7 @@ def active_frame_source(self):
 
 ### `set_frame_source`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/Icescopy.py#L1908)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L2090)
 
 ```python
 def set_frame_source(self, frame_source, *, reset_frame_ids=True):
@@ -31,23 +31,23 @@ def set_frame_source(self, frame_source, *, reset_frame_ids=True):
 
 ### `outputData`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/Icescopy.py#L10458)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L10889)
 
 ```python
-def outputData(self):
+def outputData(self, *, selected_only=False):
 ```
 
 ### `out_put_interpolation`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/Icescopy.py#L10542)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L10986)
 
 ```python
-def out_put_interpolation(self, analysis_frame_ranges=None):
+def out_put_interpolation(self, analysis_frame_ranges=None, targets=None):
 ```
 
 ### `onThreadFinished`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/Icescopy.py#L10581)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L11034)
 
 ```python
 def onThreadFinished(self):
@@ -55,7 +55,7 @@ def onThreadFinished(self):
 
 ### `apply_manual_freeze_event_indices`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/Icescopy.py#L1110)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L1143)
 
 ```python
 def apply_manual_freeze_event_indices(self, cell_id, freeze_event_indices, refresh_tables=True, refresh_freeze_markers=True, refresh_freeze_count_table=True):
@@ -63,7 +63,7 @@ def apply_manual_freeze_event_indices(self, cell_id, freeze_event_indices, refre
 
 ### `apply_image_edit_state`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/Icescopy.py#L1973)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L2158)
 
 ```python
 def apply_image_edit_state(self, state, *, invalidate_results=False, refresh_display=True, sync_controls=True):
@@ -71,7 +71,7 @@ def apply_image_edit_state(self, state, *, invalidate_results=False, refresh_dis
 
 ### `capture_session_state`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/Icescopy.py#L5424)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L5875)
 
 ```python
 def capture_session_state(self):
@@ -79,15 +79,128 @@ def capture_session_state(self):
 
 ### `restore_session_state`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/Icescopy.py#L6025)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L6491)
 
 ```python
-def restore_session_state(self, state, preserve_active_tool=False):
+def restore_session_state(self, state, preserve_active_tool=False, *, restore_inp_analysis=True):
+```
+
+### `cell_selection_bounds`
+
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L1477)
+
+```python
+def cell_selection_bounds(self):
+```
+
+### `center_on_cell_selection`
+
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L1497)
+
+```python
+def center_on_cell_selection(self):
+```
+
+### `cell_list_navigation_state`
+
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L1505)
+
+```python
+def cell_list_navigation_state(self):
+```
+
+### `cancel_cell_list_navigation`
+
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L1527)
+
+```python
+def cancel_cell_list_navigation(self):
+```
+
+### `apply_cell_list_navigation`
+
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L1601)
+
+```python
+def apply_cell_list_navigation(self):
+```
+
+### `handle_cell_list_navigation_option_clicked`
+
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L1597)
+
+```python
+def handle_cell_list_navigation_option_clicked(self, checked):
+```
+
+### `navigate_after_cell_list_selection`
+
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L1587)
+
+```python
+def navigate_after_cell_list_selection(self, before, *, reapply=False):
+```
+
+### `freeze_event_navigation_context`
+
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L1536)
+
+```python
+def freeze_event_navigation_context(self):
+```
+
+### `freeze_event_navigation_target`
+
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L1546)
+
+```python
+@staticmethod
+def freeze_event_navigation_target(context, direction):
+```
+
+### `update_freeze_event_navigation_controls`
+
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L1555)
+
+```python
+def update_freeze_event_navigation_controls(self):
+```
+
+### `remember_freeze_event_button_context`
+
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L1567)
+
+```python
+def remember_freeze_event_button_context(self, direction):
+```
+
+### `navigate_from_freeze_event_button`
+
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L1570)
+
+```python
+def navigate_from_freeze_event_button(self, direction):
+```
+
+### `navigate_to_freeze_event`
+
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L1577)
+
+```python
+def navigate_to_freeze_event(self, direction):
+```
+
+### `update_freeze_event_button_appearance`
+
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L11270)
+
+```python
+def update_freeze_event_button_appearance(self):
 ```
 
 ### `open_session_file_path`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/Icescopy.py#L8936)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L9374)
 
 ```python
 def open_session_file_path(self, file_path, *, next_action_label='opening another session'):
@@ -95,7 +208,7 @@ def open_session_file_path(self, file_path, *, next_action_label='opening anothe
 
 ### `persist_session_to_path`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/Icescopy.py#L9214)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L9655)
 
 ```python
 def persist_session_to_path(self, file_path, *, show_errors=True):
@@ -103,7 +216,7 @@ def persist_session_to_path(self, file_path, *, show_errors=True):
 
 ### `push_cell_history`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/Icescopy.py#L6620)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L7107)
 
 ```python
 def push_cell_history(self, text, before_state, include_analysis=False):
@@ -111,7 +224,7 @@ def push_cell_history(self, text, before_state, include_analysis=False):
 
 ### `closeEvent`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/Icescopy.py#L10972)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L11453)
 
 ```python
 def closeEvent(self, event):

@@ -1,10 +1,12 @@
 # Image Editing
 
-[User guide](Home) · [Quick start](Quick-Start) · [Annotation workflow](Annotation-Workflow)
+[User guide](Home) | [Quick start](Quick-Start) | [Annotation workflow](Annotation-Workflow)
 
 Use **Edit → Image Edit** to adjust exposure, contrast, cropping, or frame-to-frame brightness. The controls appear in **Tool Options**, with a histogram showing the image's brightness distribution.
 
 **These adjustments affect the images used for analysis as well as the display.** They are stored in the session; the original image and video files are not rewritten. Image zoom, panning, and showing neighboring frames only change the view.
+
+In the two- or three-image view, all panes share the same image-edit settings. Exposure and contrast update every pane; crop and Uniform Exposure control areas can be adjusted in any available pane. Pan and zoom stay synchronized. Each pane shows its own frame’s cell positions and sizes, including any movement defined by keyframes, and keeps the circles aligned after cropping. Use the **Current** pane for cell selection and editing; the histogram also describes the current frame.
 
 ## Before you adjust an image
 
@@ -31,7 +33,7 @@ To adjust the recording:
 
 Both controls apply to the whole recording. Sliders preview while dragged and apply when released. Numeric edits apply directly; there is no separate Apply button for exposure or contrast. Scrolling over these sliders does not change them.
 
-Use **Edit → Undo** to reverse a committed adjustment. If you are also using Uniform Exposure, set the global exposure and contrast first, then calculate that correction.
+Use **Edit → Undo** to reverse a committed adjustment. Uniform Exposure is calculated from original pixels, so you can adjust global exposure and contrast before or after it.
 
 ## Read the histogram
 
@@ -54,8 +56,8 @@ An empty histogram can mean no readable frame is loaded. If the red overlay is a
 
 A crop uses one rectangular area, optionally rotated, throughout the recording. It changes the displayed image and the area available for brightness measurement. It does not remove frames.
 
-1. In Image Edit, click **Crop**. The full image and an adjustable crop box appear.
-2. Drag inside the box to move it. Drag its resize handles to change its size, or its rotation handle to turn it.
+1. In Image Edit, click **Crop**. The full image and an adjustable crop box appear in each available pane.
+2. In any pane, drag inside the box to move it. Drag its resize handles to change its size, or its rotation handle to turn it. The crop boxes move together.
 3. Keep every cell needed for analysis inside the box. Allow for movement later in the recording.
 4. Click **Apply**. With the image viewer focused, Enter also applies the crop.
 5. Inspect the first, middle, and last analyzed frames and check their cell outlines.
@@ -68,24 +70,24 @@ Cell coordinates continue to refer to the source image; Icescopy maps their outl
 
 ## Correct changes in illumination
 
-**Uniform Exposure** uses a stable **control area** to estimate a brightness correction for each frame. It compares the average brightness in that same area with its brightness in the frame selected when you click **Run**. The resulting correction applies to the whole frame.
+**Uniform Exposure** uses a stable **control area** to estimate a brightness correction for each frame. It compares the average original brightness in that same area with its brightness in the frame selected when you click **Run**. The resulting correction applies to the whole frame, before global exposure and contrast. This matches illumination across frames; it does not even out shadows within an image.
 
 Use it for changes shared across the image, such as gradual illumination drift. It cannot distinguish illumination changes from real changes inside the chosen control area.
 
 ### Choose a control area
 
-Choose a region that stays visible and should not change during the recording. Avoid a droplet or well that freezes, moving objects, changing reflections, and regions that become nearly black. Otherwise, the correction can transfer the control area's own changes to every measured cell.
+Choose a region that stays visible and should not change during the recording. Avoid a droplet or well that freezes, moving objects, changing reflections, and regions that become nearly black or saturated white. Otherwise, the correction can transfer the control area's own changes to every measured cell.
 
 Check the area across the full recording, including frames outside your analysis start/end markers. Uniform Exposure reads all frames.
 
 ### Calculate and inspect the correction
 
-1. Set the global **Exposure** and **Contrast**.
-2. Go to a frame whose brightness you want to use as the reference.
+1. Open **Image Edit**.
+2. Go to a frame whose brightness you want to use as the reference. This is the frame shown in the **Current** pane.
 3. Under **Uniform Exposure**, click **Set Area**.
-4. Move and resize the rectangle over the control area.
+4. Move and resize the rectangle over the control area in any available pane. The same area appears in the other panes.
 5. Click **Done**.
-6. Confirm that the displayed frame is still the intended reference, then click **Run**.
+6. Confirm that the **Current** frame is still the intended reference, then click **Run**. Adjusting the area in a neighboring pane does not change the reference frame.
 7. Wait for the calculation. The app visits frames during processing and returns to the reference frame afterward.
 8. Inspect several frames, then run analysis and compare the cell brightness traces with the visible freeze events.
 
@@ -95,7 +97,7 @@ The correction is based on a ratio of control-area brightness values and is limi
 
 - To change the control area, use **Set Area**, adjust it, click **Done**, and **Run** again.
 - To change the reference frame, navigate to the new frame and **Run** again.
-- After changing global exposure or contrast, **Run** again so the correction matches those settings.
+- Changing global exposure or contrast does not require recalculating the correction. If you calculated it with an older app version, click **Run** once to replace the saved correction with the current calculation.
 - To remove the correction and its control area, use **Reset** in the **Uniform Exposure** section.
 
 Changing the area alone does not calculate a new correction. Use the Uniform Exposure Run button, then rerun image analysis. The separate **Analysis → Run Analysis** command measures cells and finds freezing; it does not choose a new illumination reference for you.

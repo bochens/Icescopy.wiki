@@ -3,7 +3,7 @@
 
 Find and atomically save per-user preference files.
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_paths.py) · [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_paths.py) | [API index](API-Reference)
 
 `ICESCOPY_CONFIG_DIR` overrides the configuration directory for isolated runs. Otherwise Qt’s generic configuration location is used, with a home-directory fallback. Reads prefer a user file and fall back to bundled defaults. Writes serialize to a sibling temporary file, parse it, then replace the destination.
 
@@ -11,7 +11,7 @@ Find and atomically save per-user preference files.
 
 ### `user_config_dir`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_paths.py#L13)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_paths.py#L13)
 
 ```python
 def user_config_dir():
@@ -19,7 +19,7 @@ def user_config_dir():
 
 ### `user_preferences_path`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_paths.py#L24)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_paths.py#L24)
 
 ```python
 def user_preferences_path():
@@ -27,7 +27,7 @@ def user_preferences_path():
 
 ### `preferences_read_path`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_paths.py#L28)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_paths.py#L28)
 
 ```python
 def preferences_read_path(resources_dir):
@@ -35,7 +35,7 @@ def preferences_read_path(resources_dir):
 
 ### `write_preferences_tree_atomic`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_paths.py#L35)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_paths.py#L35)
 
 ```python
 def write_preferences_tree_atomic(tree):

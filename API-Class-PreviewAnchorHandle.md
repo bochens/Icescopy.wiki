@@ -3,7 +3,7 @@
 
 A movable scene handle that repositions a pinned cell or grid preview.
 
-[Module](API-Module-icescopy-cell-controller) · [Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_cell_controller.py#L10) · [API index](API-Reference)
+[Module](API-Module-icescopy-cell-controller) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell_controller.py#L10) | [API index](API-Reference)
 
 **Bases:** `QGraphicsEllipseItem`.
 
@@ -13,7 +13,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_cell_controller.py#L18)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell_controller.py#L18)
 
 ```python
 def __init__(self, controller):
@@ -21,7 +21,7 @@ def __init__(self, controller):
 
 ### `itemChange`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_cell_controller.py#L32)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell_controller.py#L32)
 
 ```python
 def itemChange(self, change, value):

@@ -3,7 +3,7 @@
 
 Cell identity, sample assignment, and analysis-record synchronization.
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_cell.py) · [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell.py) | [API index](API-Reference)
 
 `CellRecord` contains identity and results, not geometry. Geometry lives in current and keyframe cell snapshots. `CellStateManager` updates the window-owned registry and related table labels. Read [Cell System](Cell-System) for the invariants.
 
@@ -13,3 +13,21 @@ Cell identity, sample assignment, and analysis-record synchronization.
 | --- | --- |
 | [`CellRecord`](API-Class-CellRecord) | Serializable per-cell identity, sample assignment, grayscale measurements, and freeze events. |
 | [`CellStateManager`](API-Class-CellStateManager) | Keeps cell IDs, saved records, keyframes, and result-table labels consistent. |
+
+## Selected functions
+
+### `finder_for_cells`
+
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell.py#L20)
+
+```python
+def finder_for_cells(finder, cell_ids):
+```
+
+### `merge_selected_results`
+
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell.py#L31)
+
+```python
+def merge_selected_results(worker, previous):
+```

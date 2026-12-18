@@ -3,7 +3,7 @@
 
 Displays application information.
 
-[Module](API-Module-icescopy-aux) · [Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_aux.py#L820) · [API index](API-Reference)
+[Module](API-Module-icescopy-aux) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_aux.py#L856) | [API index](API-Reference)
 
 **Bases:** `QDialog`.
 
@@ -13,7 +13,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_aux.py#L821)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_aux.py#L857)
 
 ```python
 def __init__(self, parent=None):

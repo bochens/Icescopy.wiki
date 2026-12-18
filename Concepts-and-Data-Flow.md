@@ -47,7 +47,7 @@ Changing the displayed frame does not itself mark a keyframe, define an analysis
 
 The brightness series measures the mean value inside a cell circle. Image adjustments, crop, geometry, and the selected grayscale source can affect that measurement. **Grayscale** represents image brightness; video **luma** is a brightness channel provided by the video format when available.
 
-Freeze finding transforms the series into a signal that emphasizes changes, then searches it for peaks. The dashed plot line is a processed detection signal, not another brightness measurement. Peak prominence and width describe this signal; they are not temperature thresholds or universal physical properties of freezing.
+**Mean grayscale convolution** searches for peaks or dips in a filtered brightness signal. **Frame differencing** compares the pixels in a circle with their recent average and measures the spatial standard deviation (SD) of those changes. The dashed plot line shows the signal for the selected method.
 
 A detected frame is a candidate to review against the visible droplet. Motion, lighting changes, and an incorrect circle can also cause brightness changes. Check representative clear, weak, and non-freezing cells when tuning. See [Analysis and Results](Analysis-and-Results).
 
@@ -59,7 +59,7 @@ Manual corrections change events after visual review. A later automatic analysis
 
 ## Temperature and repeated cycles
 
-Temperature import combines reviewed events, sample assignments, timing, and importer-specific choices. Repeated-cycle settings determine when a warming stage resets the count for another cooling cycle. Blank correction changes counts according to the implemented correction rule. Neither replaces reviewing the recording and import summary.
+Temperature import combines reviewed events, sample assignments, timing, and importer-specific choices. Repeated-cycle settings determine when a warming stage resets the count for another cooling cycle. All included samples, including blanks, keep their own total and frozen counts. Apply blank correction in downstream analysis after reviewing the recording and import summary.
 
 Read [Temperature Import](Temperature-Import) for matching and reset rules, and [Output Reference](Output-Reference) for the meaning of exported counts.
 
@@ -75,7 +75,7 @@ This table explains how to produce a consistent new result. It does not mean eve
 | Brightness source or freeze-finding preferences | Rerun and review before reimporting temperatures |
 | A freeze event manually | Reimport temperatures and export again; do not rerun automatic detection if you want to retain the correction |
 | Cells' Sample IDs | Reimport temperatures to rebuild group counts, then export again |
-| Temperature input, timing, calibration, blank group, or cycle options | Reimport temperatures, inspect the table, and export again |
+| Temperature input, timing, calibration, or cycle options | Reimport temperatures, inspect the table, and export again |
 | Sample names or descriptive metadata | Save and export again; brightness measurement need not repeat |
 | Zoom, visible comparison frames, panel layout, annotation colors, or plot styling | No rerun is needed for appearance alone |
 
@@ -100,4 +100,4 @@ Save versions before changing the analysis method, after freeze review, and afte
 | `nan` | Missing value; interpret it according to its column |
 | Session | Saved working state in a `.icescopy` file |
 
-Related: [Quick Start](Quick-Start) · [Analysis and Results](Analysis-and-Results) · [Output Reference](Output-Reference)
+Related: [Quick Start](Quick-Start) | [Analysis and Results](Analysis-and-Results) | [Output Reference](Output-Reference)

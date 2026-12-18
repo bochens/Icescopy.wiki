@@ -3,7 +3,7 @@
 
 Presents supported frame or video-clip ordering choices and returns the selected sort mode.
 
-[Module](API-Module-icescopy-aux) · [Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_aux.py#L2009) · [API index](API-Reference)
+[Module](API-Module-icescopy-aux) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_aux.py#L2228) | [API index](API-Reference)
 
 **Bases:** `QDialog`.
 
@@ -13,7 +13,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_aux.py#L2019)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_aux.py#L2238)
 
 ```python
 def __init__(self, main_window, availability, current_mode, parent=None, source_kind_label='images'):
@@ -21,7 +21,7 @@ def __init__(self, main_window, availability, current_mode, parent=None, source_
 
 ### `selected_mode`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_aux.py#L2083)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_aux.py#L2302)
 
 ```python
 def selected_mode(self):

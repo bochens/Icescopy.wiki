@@ -3,7 +3,7 @@
 
 Maps sample IDs and schema fields into an editable two-column Qt model.
 
-[Module](API-Module-icescopy-sample-catalog) · [Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_sample_catalog.py#L67) · [API index](API-Reference)
+[Module](API-Module-icescopy-sample-catalog) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_catalog.py#L66) | [API index](API-Reference)
 
 **Bases:** `QAbstractItemModel`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_sample_catalog.py#L74)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_catalog.py#L73)
 
 ```python
 def __init__(self, main_window, parent=None):
@@ -23,7 +23,7 @@ def __init__(self, main_window, parent=None):
 
 ### `refresh`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_sample_catalog.py#L85)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_catalog.py#L84)
 
 ```python
 def refresh(self):
@@ -31,7 +31,7 @@ def refresh(self):
 
 ### `sample_record`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_sample_catalog.py#L159)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_catalog.py#L158)
 
 ```python
 def sample_record(self, sample_id):
@@ -39,7 +39,7 @@ def sample_record(self, sample_id):
 
 ### `field_is_relevant`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_sample_catalog.py#L167)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_catalog.py#L166)
 
 ```python
 def field_is_relevant(self, sample_id, field_key):
@@ -47,7 +47,7 @@ def field_is_relevant(self, sample_id, field_key):
 
 ### `data`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_sample_catalog.py#L205)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_catalog.py#L204)
 
 ```python
 def data(self, index, role=Qt.DisplayRole):
@@ -55,7 +55,7 @@ def data(self, index, role=Qt.DisplayRole):
 
 ### `flags`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_sample_catalog.py#L251)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_catalog.py#L251)
 
 ```python
 def flags(self, index):
@@ -63,7 +63,7 @@ def flags(self, index):
 
 ### `setData`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_sample_catalog.py#L260)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_catalog.py#L260)
 
 ```python
 def setData(self, index, value, role=Qt.EditRole):

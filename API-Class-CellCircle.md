@@ -3,11 +3,11 @@
 
 Draws a cell outline and ID, with selection, hover, and edit feedback.
 
-[Module](API-Module-icescopy-cell-items) · [Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_cell_items.py#L20) · [API index](API-Reference)
+[Module](API-Module-icescopy-cell-items) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell_items.py#L20) | [API index](API-Reference)
 
 **Bases:** `QGraphicsEllipseItem`.
 
-Rendered items can be synchronized or rebuilt while navigating. Keep long-lived analysis data in `CellRecord` and use IDs when restoring selections.
+Rendered items can be synchronized or rebuilt while navigating. `read_only=True` draws neighboring-frame circles without mouse, hover, or selection interactions; painting these copies only reads existing cell records. Keep long-lived analysis data in `CellRecord` and use IDs when restoring selections.
 
 ## Selected methods
 
@@ -15,15 +15,15 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_cell_items.py#L28)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell_items.py#L28)
 
 ```python
-def __init__(self, main_window, circle_positions, circle_sizes, circle_pixel_positions, cell_id):
+def __init__(self, main_window, circle_positions, circle_sizes, circle_pixel_positions, cell_id, *, read_only=False):
 ```
 
 ### `sync_from_data`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_cell_items.py#L48)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell_items.py#L51)
 
 ```python
 def sync_from_data(self, circle_positions, circle_sizes, circle_pixel_positions, cell_id, *, edit_chosen=None, hover=False, pressed=False):
@@ -31,7 +31,7 @@ def sync_from_data(self, circle_positions, circle_sizes, circle_pixel_positions,
 
 ### `paint`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_cell_items.py#L84)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell_items.py#L87)
 
 ```python
 def paint(self, painter, option, widget):
@@ -39,7 +39,7 @@ def paint(self, painter, option, widget):
 
 ### `update_selectable_state`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_cell_items.py#L168)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell_items.py#L177)
 
 ```python
 def update_selectable_state(self):

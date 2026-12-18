@@ -3,7 +3,7 @@
 
 Paints the current-frame line over the plot at a supplied widget coordinate.
 
-[Module](API-Module-icescopy-plot) · [Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_plot.py#L9) · [API index](API-Reference)
+[Module](API-Module-icescopy-plot) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_plot.py#L11) | [API index](API-Reference)
 
 **Bases:** `QWidget`.
 
@@ -13,7 +13,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `set_line_style`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_plot.py#L26)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_plot.py#L29)
 
 ```python
 def set_line_style(self, color, width):
@@ -21,15 +21,15 @@ def set_line_style(self, color, width):
 
 ### `set_frame_position`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_plot.py#L35)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_plot.py#L38)
 
 ```python
-def set_frame_position(self, frame_x, pixel_x):
+def set_frame_position(self, frame_x, pixel_x, at_mark=False):
 ```
 
 ### `clear_frame_position`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_plot.py#L47)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_plot.py#L51)
 
 ```python
 def clear_frame_position(self):

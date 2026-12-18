@@ -3,7 +3,7 @@
 
 Undo/redo command for one analysis start/end marker.
 
-[Module](API-Module-icescopy-session) · [Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_session.py#L59) · [API index](API-Reference)
+[Module](API-Module-icescopy-session) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_session.py#L59) | [API index](API-Reference)
 
 **Bases:** `QUndoCommand`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_session.py#L60)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_session.py#L60)
 
 ```python
 def __init__(self, main_window, text, marker_kind, frame_index, before_active, after_active):
@@ -23,7 +23,7 @@ def __init__(self, main_window, text, marker_kind, frame_index, before_active, a
 
 ### `undo`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_session.py#L69)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_session.py#L69)
 
 ```python
 def undo(self):
@@ -31,7 +31,7 @@ def undo(self):
 
 ### `redo`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_session.py#L77)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_session.py#L77)
 
 ```python
 def redo(self):

@@ -9,7 +9,7 @@ A **session** saves working state you can reopen in Icescopy. An **export** is a
 3. To resume, choose **File → Open Session** and select that file.
 4. Check a few frames, cell positions, analysis markers, and result panels before continuing.
 
-The first **Save Session** also asks for a filename if the session has not been saved before. Starting or opening another session can prompt you to save the current work; cancel that action if you still need to preserve it.
+The first **Save Session** also asks for a filename if the session has not been saved before. Starting or opening another session, or closing Icescopy, prompts you to save when the document has changed since its last save or open. Browsing frames, selecting cells, and changing viewing or tool controls do not trigger this prompt. An untouched new session starts without unsaved changes; adding images, annotations, results, or editing its metadata creates changes to save.
 
 Use **File → Edit Session Metadata...** to edit the project, user, institution, and date. These details can appear in exported metadata.
 
@@ -19,13 +19,13 @@ Use **File → Edit Session Metadata...** to edit the project, user, institution
 | --- | --- |
 | Image/video paths, source description, frame order, and current frame | Original images and videos |
 | Cell IDs, geometry, sample assignments, and keyframes | Original temperature and calibration files |
-| Analysis start/end markers and freeze events | Global analysis/detection Preferences used to produce those events |
+| Analysis start/end markers, freeze events and detector settings from completed runs in 2.7.0 | Defaults in Preferences and unapplied tuning changes |
 | Sample values and that session's field definitions | User-interface defaults in your account's Preferences |
 | Image-edit state and cell/grid tool settings | External CSV exports |
 | Available measurement, event, and count tables | External analysis scripts or calculations |
 | Session metadata, remembered import options/paths, and console history | A complete portable copy of every input and dependency |
 
-A session does **not** embed the media or original temperature files. It can retain imported tables without making the input files available for another import. It also does not replace a record of global freeze-finding settings. Retain the application version, those settings, original inputs, and temperature-import choices when documenting an analysis.
+A session does **not** embed the media or original temperature files. It can retain imported tables without making the input files available for another import. Older sessions may lack detection settings. Retain the application version, original inputs, settings and temperature-import choices when documenting an analysis.
 
 ## Preserve alternative analyses
 
@@ -76,7 +76,7 @@ CSV means comma-separated values: a text table. See [Output Reference](Output-Re
 
 Rows beginning with `#` describe the file, session, and samples. The numeric table follows. Sample fields are controlled by the session's field definitions and **Export** settings.
 
-The application exports counts, not a final particle concentration. Fraction frozen can be calculated from a valid, nonzero **number total** and its corresponding **number frozen**. Blank correction can change both counts; use the definitions in [Output Reference](Output-Reference), rather than substituting the number of drawn circles for a corrected total.
+The application exports counts, not a final particle concentration. Fraction frozen can be calculated from a valid, nonzero **number total** and its corresponding **number frozen**. Blank samples retain their own counts. Apply blank correction in downstream analysis. See [Output Reference](Output-Reference) for count definitions and older saved results.
 
 Missing values are not zero. Missing sample information, unmatched temperature, and an unused correction field are different situations.
 
@@ -126,4 +126,4 @@ For maintainers, a `.icescopy` file is a ZIP-format bundle with `session.json` a
 
 Treat these members as implementation details. Use **Output Results** for external tables: the public freeze-count CSV adds metadata rows that the internal table does not contain. See [Architecture Overview](Architecture-Overview) before changing serialization code.
 
-Related: [Output Reference](Output-Reference) · [Sample Metadata](Sample-Metadata) · [Troubleshooting](Troubleshooting)
+Related: [Output Reference](Output-Reference) | [Sample Metadata](Sample-Metadata) | [Troubleshooting](Troubleshooting)

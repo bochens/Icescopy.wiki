@@ -3,7 +3,7 @@
 
 Command-line checks for the installed package, dependencies, and required resources.
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_validate.py) · [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_validate.py) | [API index](API-Reference)
 
 `icescopy-validate` calls `main()` and returns a nonzero exit status for missing dependencies, resources, package installation, or source/package version mismatch. It does not perform GUI interaction or validate scientific results.
 
@@ -11,7 +11,7 @@ Command-line checks for the installed package, dependencies, and required resour
 
 ### `find_resources_dir`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_validate.py#L22)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_validate.py#L22)
 
 ```python
 def find_resources_dir():
@@ -19,7 +19,7 @@ def find_resources_dir():
 
 ### `main`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_validate.py#L31)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_validate.py#L31)
 
 ```python
 def main():

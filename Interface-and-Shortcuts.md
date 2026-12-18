@@ -11,7 +11,7 @@ Menu names below follow the application labels. macOS can place **About** and **
 | **Icescopy / IceScopy** | About and Preferences |
 | **File** | New/open/save session, metadata, outputs, image/video sources, relink, remove/clear, sort |
 | **Edit** | Undo/Redo, drawing and image-edit tools, Sample Catalog Manager |
-| **Analysis** | Run Analysis and Import Temperature Data |
+| **Analysis** | Run Analysis, Freeze Finding, droplet detection, Import Temperature Data and INP Analysis |
 | **Window** | Window size, one/two/three-image views, layout, and panel visibility |
 
 The toolbar provides shortcuts to these actions. Hover over an icon for its tooltip. Tool selection and comparison-view selection are separate: one active editing tool can coexist with one active image-count button.
@@ -28,13 +28,25 @@ Show or hide panels through **Window**. Closing a panel hides it rather than del
 | **Tool Options** | Controls for the current tool; in Cursor mode, selected-cell information, freeze frames, and sample assignment |
 | **Cells** | Find and select cells by their listed identity rather than locating a small circle in the image |
 | **Sample Catalog** | Expand samples and edit their descriptive fields |
-| **Grayscale Plot** | Compare selected-cell brightness, the processed detection signal, events, and the current frame |
+| **Freeze Finding** | Tune the detector, compare recorded and proposed events, and rerun selected cells or all cells |
 | **Results Tables** | Inspect available measurement, freeze-event, and temperature-count tables |
 | **Console** | Read operation messages and errors |
 
 Use **Window → Reset Panel Layout** if a needed panel is hidden, floating off-screen, or too small. Drag panel boundaries to give image review and the plot enough space. **Zoom Window** and **Restore Window** control the main window size.
 
 **Freeze frame only** filters the frame list to marked freeze frames for selected cells. With no selected cells, it uses all cells' recorded events. It does not set analysis limits or remove other frames from the session.
+
+### Freeze Finding controls
+
+Open **Analysis → Freeze Finding…**. Select one circle in the image or **Cells** list to inspect its history.
+
+| To do this | Use |
+| --- | --- |
+| Inspect a frame | Drag the yellow line, click the plot or enter **Frame Number** in the status bar. |
+| Inspect the first proposed mark | **Go to proposed** moves the viewer. **View → Zoom to proposed frame** narrows the plot to the surrounding frames. |
+| See which pixels changed | Choose **Frame differencing (spatial SD)** and enable **View → Frame differences**. Click a thumbnail to move to that frame. |
+| Recover hidden controls | Enable **View → Detection settings**. |
+| Apply a change | Check the count on **Run on selected** or **Run all**. See [how to compare and rerun](Analysis-and-Results#review-and-tune-freeze-detection). |
 
 ## Editing tools
 
@@ -89,14 +101,16 @@ Deletion depends on focus: image-list removal and cell removal are different ope
 
 ## Find settings by purpose
 
-- **Preferences → Drawing:** annotation appearance and placement defaults.
-- **Preferences → Analysis:** brightness source and detection controls.
-- **Preferences → Samples:** sample naming and metadata definitions.
-- **Preferences → Timeseries:** plot appearance.
-- **Preferences → Timeline:** timeline appearance.
-- **Preferences → Viewer:** viewer defaults.
-- **Preferences → General:** general defaults and history settings.
+- **Preferences → Drawing** sets annotation appearance and placement defaults.
+- **Preferences → Analysis** sets the video brightness source and detection defaults. Tune the current run in **Analysis → Freeze Finding…**.
+- **Preferences → Samples** controls sample naming and metadata fields.
+- **Preferences → Timeseries** sets plot appearance.
+- **Preferences → Timeline** sets timeline appearance.
+- **Preferences → Viewer** sets viewer defaults.
+- **Preferences → General** controls general defaults and history.
+- **Preferences → ML** selects the droplet detection model.
+- **Preferences → INP toolkit client** connects to the toolkit and controls the INP tables and plots.
 
 Changing the appearance of circles or a plot is different from changing geometry, image adjustments, or detector settings. See [result dependencies](Concepts-and-Data-Flow#what-to-repeat-after-an-edit).
 
-Related: [Loading and Reviewing Frames](Loading-and-Reviewing-Frames) · [Annotation Workflow](Annotation-Workflow) · [Troubleshooting](Troubleshooting)
+Related: [Loading and Reviewing Frames](Loading-and-Reviewing-Frames) | [Annotation Workflow](Annotation-Workflow) | [Troubleshooting](Troubleshooting)

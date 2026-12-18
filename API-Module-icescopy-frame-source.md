@@ -3,7 +3,7 @@
 
 A shared frame interface for images, video, and ordered video clips.
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_frame_source.py) · [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frame_source.py) | [API index](API-Reference)
 
 Display, analysis, and navigation ask a `FrameSource` for frame names, keys, pixels, and timing. Video uses PyAV and can retain a decoder plus a temporary PNG preview cache. Source payloads reference original media; session files do not embed it. A video sequence maps a global frame index to a clip and local index.
 
@@ -21,7 +21,7 @@ Display, analysis, and navigation ask a `FrameSource` for frame names, keys, pix
 
 ### `normalize_video_grayscale_mode`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_frame_source.py#L29)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frame_source.py#L29)
 
 ```python
 def normalize_video_grayscale_mode(value) -> str:
@@ -29,7 +29,7 @@ def normalize_video_grayscale_mode(value) -> str:
 
 ### `normalize_frame_ranges`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_frame_source.py#L36)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frame_source.py#L36)
 
 ```python
 def normalize_frame_ranges(frame_ranges, frame_count: int) -> list[tuple[int, int]]:
@@ -37,7 +37,7 @@ def normalize_frame_ranges(frame_ranges, frame_count: int) -> list[tuple[int, in
 
 ### `frame_source_from_session_payload`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_frame_source.py#L1034)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frame_source.py#L1028)
 
 ```python
 def frame_source_from_session_payload(payload) -> FrameSource:
@@ -45,7 +45,7 @@ def frame_source_from_session_payload(payload) -> FrameSource:
 
 ### `frame_source_from_preview_payload`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_frame_source.py#L1044)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frame_source.py#L1038)
 
 ```python
 def frame_source_from_preview_payload(payload, *, preview_cache_dir=None) -> FrameSource:

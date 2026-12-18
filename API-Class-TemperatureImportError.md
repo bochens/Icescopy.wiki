@@ -3,6 +3,6 @@
 
 Reports a temperature-file or timestamp validation failure.
 
-[Module](API-Module-icescopy-temperature-import) · [Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_temperature_import.py#L189) · [API index](API-Reference)
+[Module](API-Module-icescopy-temperature-import) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_temperature_import.py#L187) | [API index](API-Reference)
 
 **Bases:** `ValueError`.

@@ -8,12 +8,12 @@ Use the release for your platform. All releases and their notes are on [GitHub R
 
 | Computer | Download | Version |
 | --- | --- | --- |
-| Windows 10 version 1809 or later, or Windows 11; 64-bit x64 | [Icescopy-windows-installer.exe](https://github.com/bochens/Icescopy/releases/download/v2.3.8/Icescopy-windows-installer.exe) | 2.3.8 |
-| Mac with Apple Silicon (M-series) | [Icescopy-macos-arm64.zip](https://github.com/bochens/Icescopy/releases/download/v2.3.8/Icescopy-macos-arm64.zip) | 2.3.8 |
+| Windows 10 version 1809 or later, or Windows 11; 64-bit x64 | [Icescopy-windows-installer.exe](https://github.com/bochens/Icescopy/releases/download/v2.7.0/Icescopy-windows-installer.exe) | 2.7.0 |
+| Mac with Apple Silicon (M-series) | [Icescopy-macos-arm64.zip](https://github.com/bochens/Icescopy/releases/download/v2.7.0/Icescopy-macos-arm64.zip) | 2.7.0 |
 
 These releases do not include an Intel Mac or Linux app. Windows x64 means 64-bit Intel/AMD Windows. The Mac arm64 download targets Apple Silicon. GitHub's **Source code** ZIP/TAR downloads contain program source, not an installer.
 
-Both platform downloads are version **2.3.8** and include the plot-marker and toolbar-selection fixes. Check platform-specific assets whenever installing another release; a release need not contain a build for every platform.
+For [INP analysis](INP-Analysis), install [INP-toolkit 0.4.6](https://github.com/bochens/inptk/releases/tag/v0.4.6) separately. You can mark cells, review freezing and export counts with Icescopy alone.
 
 ## Install on Windows
 
@@ -25,7 +25,7 @@ Both platform downloads are version **2.3.8** and include the plot-marker and to
 
 The default destination is `%LOCALAPPDATA%\Programs\Icescopy`. Keep session files and exports in your own writable analysis folders, outside the application directory.
 
-For the installation layout and maintainer build steps, see [Windows packaging](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/packaging/windows/README.md). This release does not support 32-bit Windows.
+For the installation layout and maintainer build steps, see [Windows packaging](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/packaging/windows/README.md). This release does not support 32-bit Windows.
 
 ## Install on macOS
 
@@ -37,7 +37,7 @@ For the installation layout and maintainer build steps, see [Windows packaging](
 
 The Mac build is signed locally for bundle integrity. It does not have an Apple Developer ID signature or Apple notarization. macOS may therefore require extra approval on first launch. If you trust the downloaded copy, try opening it, then use **System Settings → Privacy & Security → Open Anyway** when offered. Follow [Apple's downloaded-app instructions](https://support.apple.com/en-us/102445).
 
-Do not use the Apple Silicon app on an Intel Mac. See [macOS release notes](https://github.com/bochens/Icescopy/releases/tag/v2.3.8) and [packaging details](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/packaging/macos/README.md).
+Do not use the Apple Silicon app on an Intel Mac. See [macOS release notes](https://github.com/bochens/Icescopy/releases/tag/v2.7.0) and [packaging details](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/packaging/macos/README.md).
 
 ## Upgrade without losing earlier analyses
 
@@ -55,10 +55,7 @@ Installing a new app does not bundle or move your source images/videos. Do not d
 
 A checksum is a number calculated from a file's bytes. Matching the release checksum verifies that the download is unchanged; it does not replace trusting the release's source.
 
-Download the matching checksum:
-
-- Windows 2.3.8: [Icescopy-windows-installer.exe.sha256](https://github.com/bochens/Icescopy/releases/download/v2.3.8/Icescopy-windows-installer.exe.sha256).
-- macOS 2.3.8: [Icescopy-macos-arm64.zip.sha256](https://github.com/bochens/Icescopy/releases/download/v2.3.8/Icescopy-macos-arm64.zip.sha256).
+On the [release page for your download](https://github.com/bochens/Icescopy/releases), expand **Assets** and copy the SHA-256 value beside the file you downloaded. No separate checksum download is needed.
 
 On Windows, open PowerShell in the download folder:
 
@@ -66,15 +63,13 @@ On Windows, open PowerShell in the download folder:
 Get-FileHash .\Icescopy-windows-installer.exe -Algorithm SHA256
 ```
 
-Compare the hash with the installer's entry in `Icescopy-windows-installer.exe.sha256`, ignoring letter case.
-
-On macOS, with the ZIP and checksum in the same folder:
+On macOS, open Terminal in the download folder:
 
 ```bash
-shasum -a 256 -c Icescopy-macos-arm64.zip.sha256
+shasum -a 256 Icescopy-macos-arm64.zip
 ```
 
-Expected result: `Icescopy-macos-arm64.zip: OK`. If it does not match, download both files from the same release again before installing.
+Compare the command's hash with GitHub's value, ignoring letter case and the `sha256:` prefix. If they differ, download the file from that release again before installing.
 
 ## Start an analysis
 
@@ -101,6 +96,8 @@ icescopy
 
 An editable install keeps the installed program connected to the checkout so code edits take effect without reinstalling. Keep the repository's `resources/` directory with the source. See [Developer Guide](Developer-Guide) for an existing Python environment, the source layout, and development practices.
 
+Icescopy includes experimental [droplet detection](Droplet-Detection). The bundled model detects cells in the current image or video frame; selected cells guide its appearance and size.
+
 ## Check a development installation
 
 Run `icescopy-validate` and `icescopy --check-video-dependencies` in the active environment. They check installation/resources and the video dependency import; they do not validate an experimental result or exercise every GUI operation.
@@ -109,10 +106,10 @@ See [Developer Guide](Developer-Guide) for automated checks and targeted native-
 
 ## Build a packaged app
 
-Build on the target operating system. Follow [Windows packaging](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/packaging/windows/README.md) or [macOS packaging](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/packaging/macos/README.md), including the final signing and archive checks. Keep new build outputs separate from older releases.
+Build on the target operating system. Follow [Windows packaging](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/packaging/windows/README.md) or [macOS packaging](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/packaging/macos/README.md), including the final signing and archive checks. Keep new build outputs separate from older releases.
 
 ## Developer preference isolation
 
 Set `ICESCOPY_CONFIG_DIR` to a separate directory for a test run. This directs the app to test Preferences instead of your normal saved configuration. [Developer Guide](Developer-Guide) provides commands.
 
-Related: [Quick Start](Quick-Start) · [Sessions, Export, and Preferences](Sessions-Export-and-Preferences) · [Troubleshooting](Troubleshooting)
+Related: [Quick Start](Quick-Start) | [Sessions, Export, and Preferences](Sessions-Export-and-Preferences) | [Troubleshooting](Troubleshooting)

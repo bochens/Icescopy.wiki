@@ -1,10 +1,10 @@
 # Temperature Import
 
-Temperature import matches the current freeze events to a temperature record and builds **Freeze Count Timeseries**: the number of cells and the number frozen in each sample over time. It does not run freeze detection or calculate particle concentrations.
+Temperature import matches the current freeze events to a temperature record and builds **Freeze Count Timeseries**: the number of cells and the number frozen in each sample over time. CSU imports can also use counts already recorded by the instrument. Importing does not run freeze detection or calculate particle concentrations.
 
 Review frame order, cell placement, freeze events, and sample assignments first. Then choose **Analysis → Import Temperature Data**. Reimport after changing events or sample assignments, or after rerunning analysis.
 
-Use the sections below to [choose an importer](#choose-the-importer), [prepare a standard CSV](#standard-temperature-csv), [handle blanks and cycles](#water-blanks-and-repeated-cycles), and [check the result](#review-and-export). [Output Reference](Output-Reference) describes the emitted columns.
+Use the sections below to [choose an importer](#choose-the-importer), [prepare a standard CSV](#standard-temperature-csv), [handle blanks](#blank-samples) and [repeated cycles](#repeated-cooling-cycles), and [check the result](#review-and-export). [Output Reference](Output-Reference) describes the emitted columns.
 
 ## Choose the importer
 
@@ -13,20 +13,28 @@ Choose by the file's actual format, not just its extension. Load the images or v
 | Menu item | Temperature input | Images | Video | How frames are matched |
 | --- | --- | --- | --- | --- |
 | **Standard CSV import...** | Timestamp and temperature in the first two columns | Yes | Yes | Chosen image timestamp source, or a video start time plus elapsed time/fixed interval. |
-| **CSU IS .dat import...** | Tab-separated CSU instrument records | Yes | No | `Picture` filenames and matching `Sample_...` columns. |
+| **CSU .dat import...** | CSU IS or cold-stage records | Yes | No | `Picture` filenames give exact record times and temperatures. |
 | **TAMU Linkam .xlsx import...** | Linkam workbook with its metadata and table layout | Yes | No | Image filename timestamps relative to the workbook's start time. |
 | **PKU Linksys32 .iml import...** | Original Linksys32 file with image records | Yes | No | Loaded images matched by count and order to embedded image records. |
 | **UTK CSV import...** | Columns named `Time` and `PV(C)1` | Yes | Yes | Image filename timestamps, or the first video filename's start time plus elapsed video time. |
 
-The dialog can select water blank samples and a reset temperature for repeated cooling cycles. TAMU also offers an optional cell-calibration file. The detailed examples below use invented names and values.
+The dialog can set a reset temperature for repeated cooling cycles. TAMU also offers an optional cell-calibration file. The detailed examples below use invented names and values.
 
 ## Before importing
 
-1. Finish automatic detection and manual corrections. Importing temperatures uses the event list as it currently stands, including manual events outside analysis intervals.
+1. Import temperatures before or after finding freeze events. The count table uses the current event list, including manual events outside analysis intervals. If analysis has not run and no events are marked, frozen counts remain blank and the dialog says **Analysis required**.
 2. Assign cells to samples and give each sample a nonempty name. Use distinct names for easier checking; CSU matching requires names it can distinguish.
 3. Check recording order. Sorting the temperature record does not fix an incorrectly ordered image sequence.
 4. Confirm that the frame clock and temperature logger use the same time basis. A successful import does not prove that the clocks agree.
 5. Save the session under a new name if you want to compare imports or retain an earlier result.
+
+## Automatic updates after import
+
+Editing a freeze event, toggling its flag, changing sample assignments, or completing analysis updates the count table automatically. The console reports **Freeze Count Timeseries updated.** Changed values are briefly highlighted when the table layout stays the same. Moving the timeline alone does not recalculate counts. Undo and redo restore the corresponding counts.
+
+Imported temperature records, settings, and calibration are saved inside new `.icescopy` sessions. The original temperature file is not needed for later event edits. Changing cell geometry can still require new image analysis; temperatures are retained and frozen counts remain blank until events are available. If an update fails, the console explains why and stale counts are removed from export.
+
+Reimport when replacing the temperature data, changing import settings, or changing the loaded frames, their paths, or their order. Older sessions without retained import inputs require one new import to enable automatic updates. Previously exported CSV files are never updated automatically.
 
 ## Standard temperature CSV
 
@@ -53,8 +61,9 @@ timestamp,temperature_C
 2. Choose how the app obtains frame timestamps using the sections below.
 3. Set the temperature **Timestamp style**. Clear **Use image style for temperature timestamps** if the frame and temperature formats differ.
 4. Select **Celsius** or **Kelvin**. Kelvin values are converted by subtracting 273.15; output temperatures are in °C.
-5. Select any water blank samples and set **Reset After Warmed To (°C)**, or leave it **Off** for a single cycle.
-6. Import and check the summary: parsed frames, frames within the temperature range, unmatched frames, samples, and cycle count.
+5. Set **Reset After Warmed To (°C)**, or leave it **Off** for a single cycle.
+6. Keep or clear the two **Rows** settings described in [Last image and warming](#last-image-and-warming).
+7. Import and check the summary: parsed frames, frames within the temperature range, unmatched frames, samples, and cycle count.
 
 Temperature at a frame is found by linear interpolation between neighboring temperature readings. In the example above, a frame at 12:00:01 has temperature −5.1 °C. The app does not extrapolate beyond the first or last reading. At least one frame must fall inside the temperature record; otherwise the import fails.
 
@@ -96,36 +105,53 @@ The parser expects date/time text without a time-zone suffix. Convert time-zone-
 
 Ambiguous day/month slash dates can be rejected. Year-first text avoids that ambiguity. Preview recognition does not check camera/logger clock offsets or drift over the experiment.
 
-## CSU IS .dat
+## CSU .dat
 
 ### Required records and matching
 
-Use the original tab-separated CSU export. It must contain `Avg_Temp`, `Picture`, and one or more `Sample_...` columns. The first two columns supply date and time. A simplified layout is:
+Use the original tab-separated CSU IS or cold-stage export. It must contain `Picture`. The first two columns supply date and time, even if the second header is blank. `Sample_...` count columns are optional when using **Icescopy only**.
+
+**Temperature column:** the importer accepts either `Sample_Temp` or `Avg_Temp`, in °C. A simplified cold-stage layout is:
 
 ```text
-Date<TAB>Time<TAB>Avg_Temp<TAB>Picture<TAB>Sample_0
-01/01/26<TAB>12:00:00<TAB>-5.0<TAB>frame_000.png<TAB>0
-01/01/26<TAB>12:00:02<TAB>-5.2<TAB>frame_001.png<TAB>1
+Time<TAB><TAB>Sample_Temp<TAB>Sample_0<TAB>Picture
+01/01/26<TAB>12:00:00:.25<TAB>-5.0<TAB>0<TAB>Image_0.png
+01/01/26<TAB>12:00:10:.75<TAB>-5.2<TAB>1<TAB>Image_1.png
 ```
 
 `<TAB>` above represents a tab character; it is not literal file content. Dates use month/day/two-digit-year and times use hours:minutes:seconds, with supported fractional seconds.
 
-1. Load the corresponding images without changing their filenames.
-2. Name the app's samples to match the `.dat` sample columns, such as `Sample_0`.
-3. Choose **CSU IS .dat import...**, select the file, and choose any blanks and reset temperature.
-4. Check matched picture rows and matched samples. Investigate unmatched app samples, `.dat` sample columns, or selected blanks before exporting.
+1. Load the corresponding images without changing their filenames. Use natural filename order for numbered images, so `Image_2.png` precedes `Image_10.png`.
+2. Draw cells and assign samples. You can import temperatures before or after running analysis.
+3. Choose **CSU .dat import...**, select the file, and choose a **Count source** from the table below. Set a reset temperature only for repeated cooling cycles.
+4. Check the matched pictures, included samples, count source, and warnings before exporting.
 
-Picture matching uses the filename without its folder and ignores letter case. Use unique image filenames: identically named images from different folders cannot be distinguished by this match. Sample-name matching ignores case and repeated whitespace. Duplicate app sample names that match the same instrument column cannot be disambiguated; rename them before import.
+Picture matching uses the filename without its folder and ignores letter case. Each matching row supplies that image's capture time and sample temperature. Image filenames do not need timestamps; filesystem dates and an assumed camera interval are not used. `CP_Sink_Temp` and electrical telemetry are not sample temperatures.
 
-Check the instrument rows before import. The current parser treats an unreadable sample count as 0 and leaves an unreadable temperature unavailable. A successful import does not establish that those source values were valid.
+Use unique image names and keep the loaded images in the same order as the picture records. Duplicate names, ambiguous temperature columns, and invalid matched-picture times or temperatures stop the import. Unmatched loaded images are reported; image-derived counts cannot be imported if a freeze event lies on an unmatched image.
 
-### What the CSU counts represent
+### Choose the count source
 
-CSU output follows the instrument rows, not the image rows. At rows whose `Picture` matches a loaded frame, image-derived counts provide reference values. Between those rows, instrument counts are constrained to agree with the neighboring reference counts, remain nondecreasing within a cycle, and stay within the assigned cell total. With no matching picture reference in a segment, instrument counts supply the cumulative progression.
+Both options use the `.dat` file for image times and temperatures. The choice controls where frozen counts come from.
 
-Unmatched named app samples are not output as ordinary matched samples. Unassigned cells can form an additional group using image-derived reference counts. Review the matched-picture and sample summaries; a table can be produced even when matching is incomplete. Blank correction is applied after this count reconciliation.
+| Count source | Use it when | How counts are built |
+| --- | --- | --- |
+| **Icescopy only** | You want counts from reviewed cell freeze events, including recordings without instrument detections. | All sample groups in Icescopy are included. Counts change at the matching image's `Picture` row and remain at that value until another image or a cycle reset. Instrument counts are ignored. |
+| **Icescopy + .dat** | You want image counts to correct the instrument counts. | Image-derived counts set reference values at matched pictures. Counts from the `.dat` file fill between them, constrained by the neighboring references, the assigned cell total, and nondecreasing counts within each cycle. This remains the default. |
+
+CSU output has one row per instrument record, so many rows can have an empty `picture` field. The import does **not** create or change individual cells' freeze events: instrument sample totals do not identify which droplets froze.
+
+Samples in Icescopy are groups of cells assigned to the same sample. For **Icescopy + .dat**, their names must match the `.dat` columns; matching ignores case and repeated whitespace. Rename duplicate sample names before importing. Unmatched named samples are omitted and reported. Unassigned cells use only Icescopy events and are not counted as matches to `.dat` sample columns. **Icescopy only** includes all cell groups without matching sample names.
+
+Missing or invalid counts stop combined imports for the affected matched samples; choose **Icescopy only** to ignore those columns. All-zero counts do not establish whether the instrument detector was enabled.
+
+Review decreases in recorded counts. They are reported but do not start a new cooling cycle; cycles follow the chosen temperature threshold. If analysis has not run and no events are marked, frozen counts stay blank. After analysis, zero detected events produce zero image counts, which can override positive instrument counts in combined mode. Review the events before exporting.
+
+The import summary reports total and included cell groups, matched `.dat` sample-count columns, and matched loaded images. Details list excluded sample groups and unused `.dat` columns.
 
 ## TAMU Linkam .xlsx
+
+INP Analysis uses the sample-specific corrected temperatures when calibration is supplied. When applying water-blank correction, check that the blank measurements cover the temperature range being analyzed.
 
 ### Workbook and image requirements
 
@@ -169,7 +195,7 @@ Calibration does not move freeze frames or change the raw temperature record use
 
 1. Load the images from the corresponding recording in their original export order.
 2. Choose **PKU Linksys32 .iml import...** and select the original `.iml` file.
-3. Choose blanks and a reset temperature if needed.
+3. Set a reset temperature for repeated cooling cycles if needed.
 4. Check the image-record count, assigned temperatures, samples, and cycles.
 
 The loaded image count must equal the number of embedded image records. Position 0 in the loaded sequence is paired with the first embedded image record, position 1 with the next, and so on. Count agreement does not verify that the pictures themselves are in the correct order.
@@ -193,30 +219,19 @@ The `Time` column also accepts forms such as `2026-01-01 12:00:00`, with no frac
 - **Images:** frame times come from automatically recognized image filename timestamps.
 - **Video:** the first clip's filename supplies the start time. For example, `2026_0101_120000_001.MP4` supplies 2026-01-01 12:00:00. The app then adds elapsed video time; subsequent clip filenames do not establish separate starts.
 
-UTK uses the same interpolation, blank correction, and per-cycle counting as Standard CSV. Check the video timing limitations above. If the first video filename lacks a recognized timestamp, prepare a two-column file and use **Standard CSV import...** to enter the first timestamp yourself.
+UTK uses the same interpolation and per-cycle counting as Standard CSV. Check the video timing limitations above. If the first video filename lacks a recognized timestamp, prepare a two-column file and use **Standard CSV import...** to enter the first timestamp yourself.
 
-## Water blanks and repeated cycles
+## Blank samples
 
-### Water blank correction
+Assign blank controls to their own named samples, just like other samples. Icescopy exports each included sample's **number total** and **number frozen**, including the blanks. There is no blank selector and no blank subtraction during import. CSU sample-name matching still applies when using recorded or combined counts.
 
-Select the control samples to use as water blanks in the import dialog. At each output row, the app sums their frozen counts into `B`, the **water blank correction count**. It removes those selected blank groups from the ordinary sample columns.
+Apply blank correction later in your INP analysis toolkit. Previously saved result tables retain their original values; reimport temperatures to produce an uncorrected table, and save a new session or export to preserve the earlier result.
 
-For each remaining sample with assigned total `N` and frozen count `F`, the exported counts are:
-
-- **number total:** `max(0, N − B)`.
-- **number frozen:** `min(number total, max(0, F − B))`.
-
-The same frozen-blank count is subtracted from both values. The app does not subtract the blank's entire cell total, scale by blank volume, or subtract a blank fraction. Several selected blanks contribute their summed frozen counts, not an average.
-
-For example, a sample with 20 cells and 8 frozen cells, at a row where 2 blank cells are frozen, exports **18 total** and **6 frozen**. If no blanks are selected, counts are unchanged and the correction column contains `nan`. If blanks are selected but none has frozen yet, the correction is **0**.
-
-This correction can change both the numerator and denominator over time. Check that the implemented count correction suits your experiment; further blank treatment or concentration calculations belong in your downstream analysis.
-
-### Repeated cooling cycles
+## Repeated cooling cycles
 
 Leave **Reset After Warmed To (°C)** **Off** for a single cycle. For repeated cycles, select a threshold reached during the warming stage and inspect the resulting cycle boundaries.
 
-The first cycle is numbered **0**. A later cycle begins at a temperature reading that crosses from below the threshold to at least the threshold, provided the warm-up is large enough. The additional **Cycle Warm-Up Hysteresis (°C)** setting is in **Preferences → Analysis → Freeze Finding**, with bundled default **0.02 °C** and allowed range **0.00–10.00 °C**.
+The first cycle is numbered **0** in stored and exported data. The [Cells event selector](Annotation-Workflow#review-a-selected-cells-freeze-events) displays it as **Cycle 1**. A later cycle begins at a temperature reading that crosses from below the threshold to at least the threshold, provided the warm-up is large enough. The additional **Cycle Warm-Up Hysteresis (°C)** setting is in **Preferences → Analysis → Temperature and cycles**, with bundled default **0.02 °C** and allowed range **0.00–10.00 °C**.
 
 The implemented warm-up check compares the crossing temperature with the minimum reached during the preceding below-threshold segment. The rise must be at least the hysteresis value. It does not require reaching `threshold + hysteresis`.
 
@@ -229,22 +244,33 @@ For a 5.0 °C threshold and 0.02 °C hysteresis:
 
 Check the full temperature record, not only these two points. After a crossing is rejected as too small, simply continuing farther above the threshold does not create another crossing; a later below-to-above transition is needed.
 
-For Standard, UTK, TAMU, and PKU imports, each cell contributes at most once per cycle, using its first freeze event in that cycle. A cell needs an event in the next cycle to count there; earlier freezes do not carry forward. CSU reconciles its instrument and image-derived counts separately within each cycle.
+For Standard, UTK, TAMU, PKU, and CSU image counts, each cell contributes at most once per cycle, using its first freeze event in that cycle. A cell needs an event in the next cycle to count there; earlier freezes do not carry forward. CSU combined mode reconciles counts separately within each cycle.
 
 Cycles come from the temperature record. They are independent of the analysis intervals that control automatic freeze finding. Changing the reset threshold or warm-up hysteresis requires temperature reimport, not a new brightness measurement.
+
+## Last image and warming
+
+Every importer has two **Rows** settings. Both are on by default. Their defaults are in **Preferences → Analysis → Temperature and cycles**, and the choice made for an import is kept when its counts are rebuilt later.
+
+- **Stop at the last loaded image** leaves out CSU .dat records logged after the last record that matches a loaded image, such as a picture taken after the stage warmed back up. Standard, UTK, TAMU, and PKU tables have one row per loaded frame, so the box is shown checked and cannot be changed.
+- **Leave out warming** works within each cycle, after cycles are found. Once the cycle has gone below 0 °C, a row is left out when its temperature is more than the **Warming Tolerance (°C)** (default **0.2 °C**) above the coldest reading so far in that cycle. Readings before the cycle goes below 0 °C are kept, and the tolerance keeps sensor jitter during cooling. Frozen counts are cumulative, so a freeze event on a left-out row appears in the next kept row. A warning names any sample whose events fall after a cycle's last kept row.
+
+The import summary and log report how many rows each setting left out, per cycle. Without a reset threshold, a second cooling after a warm-up is left out until it becomes colder than the first; set **Reset After Warmed To (°C)** for repeated cycles.
+
+Rows recorded after warming join the coldest point to the warm end at the final count in the **Number frozen** plot, and can make maximum likelihood (MLE) concentrations empty or infinite. Reimport temperatures in sessions created before Icescopy 2.6.4 to apply these settings.
 
 ## Review and export
 
 Before using the result, check:
 
-1. **Groups and totals:** expected sample names, IDs, cell totals, blank groups, and any **Unassigned cells** group. If no cells have sample assignments, the unassigned group is labeled **All cells**.
+1. **Groups and totals:** expected sample names, IDs, cell totals, blank groups, and any **Unassigned cells** group. The group keeps this name even when no cells have sample assignments.
 2. **Matching:** parsed and in-range frame counts, or CSU picture/sample matches. Investigate omissions rather than treating them as zero freezing.
 3. **Time and temperature:** beginning/end alignment, units, temperature range, and several known freeze frames.
 4. **Cycles:** number and timing of resets, including events near each boundary.
-5. **Corrections:** blank-adjusted totals and frozen counts; TAMU calibration coverage where used.
+5. **Calibration:** TAMU calibration coverage where used.
 
 Choose **File → Output Results**, then **Freeze Count Timeseries CSV**. Save to a new location when preserving an earlier export, and save the session to retain the imported table and remembered import choices. Record **Cycle Warm-Up Hysteresis** separately: the session does not save that global preference.
 
-The count table is not restricted to detected freeze frames or analysis intervals. Standard, UTK, TAMU, and PKU produce one row per loaded frame; CSU produces one row per instrument record. Missing temperatures are empty CSV fields, while `nan` has specific uses in correction and metadata fields. See [Output Reference](Output-Reference) before loading the table into other software.
+The count table is not restricted to detected freeze frames or analysis intervals. Standard, UTK, TAMU, and PKU produce one row per loaded frame; CSU produces one row per instrument record. The **Rows** settings above can leave out some of these rows. Missing temperatures are empty CSV fields, while `nan` denotes missing metadata. See [Output Reference](Output-Reference) before loading the table into other software.
 
 Fraction frozen can be calculated as number frozen divided by a valid, nonzero number total. The app does not provide uncertainty estimates or calculate ice-nucleating-particle concentrations, and successful timestamp matching does not establish the accuracy of a freeze detection or temperature calibration.

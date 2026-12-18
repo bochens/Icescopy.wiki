@@ -10,8 +10,10 @@
 - [Draw, select, and edit cells](Annotation-Workflow)
 - [Edit images](Image-Editing)
 - [Manage samples](Sample-Metadata)
-- [Analyze and tune freezing](Analysis-and-Results)
+- [Run analysis and review results](Analysis-and-Results)
+- [Tune Freeze Finding](Analysis-and-Results#review-and-tune-freeze-detection)
 - [Import temperatures](Temperature-Import)
+- [Calculate INP concentrations](INP-Analysis)
 - [Save and export](Sessions-Export-and-Preferences)
 - [Troubleshoot](Troubleshooting)
 

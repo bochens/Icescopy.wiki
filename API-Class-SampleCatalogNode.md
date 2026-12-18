@@ -3,7 +3,7 @@
 
 Internal tree node for a sample or one of its metadata fields.
 
-[Module](API-Module-icescopy-sample-catalog) · [Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_sample_catalog.py#L53) · [API index](API-Reference)
+[Module](API-Module-icescopy-sample-catalog) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_catalog.py#L52) | [API index](API-Reference)
 
 **Bases:** `object`.
 
@@ -13,7 +13,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_sample_catalog.py#L54)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_catalog.py#L53)
 
 ```python
 def __init__(self, *, kind, parent=None, sample_id=None, field_key=''):
@@ -21,7 +21,7 @@ def __init__(self, *, kind, parent=None, sample_id=None, field_key=''):
 
 ### `row`
 
-[Source](https://github.com/bochens/Icescopy/blob/22d62f0ad0cc1b0b712d9d2f4c68aba08ae297bd/src/icescopy_sample_catalog.py#L61)
+[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_catalog.py#L60)
 
 ```python
 def row(self):

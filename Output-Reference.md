@@ -1,6 +1,6 @@
 # Output Reference
 
-**File → Output Results** exports the result tables currently held in the session. This reference describes the CSV files emitted by v2.3.8: their rows, columns, missing values, and interpretation. For the save/export procedure, see [Sessions, Export, and Preferences](Sessions-Export-and-Preferences).
+**File → Output Results** exports the result tables currently held in the session. This reference covers the rows, columns and missing values in Icescopy 2.7.0 CSV exports. For the save/export procedure, see [Sessions, Export, and Preferences](Sessions-Export-and-Preferences).
 
 ## Choose the table for the question
 
@@ -27,8 +27,9 @@ The first row is the header. There are no comment rows or source-folder line in 
 | `cell_<ID>_circle_x` | Cell-center x coordinate in source-image pixels. |
 | `cell_<ID>_circle_y` | Cell-center y coordinate in source-image pixels. |
 | `cell_<ID>_circle_radius` | Cell radius in source-image pixels. |
+| `cell_<ID>_spatial_sd` | Standard deviation of pixel changes for cells analyzed by frame differencing. |
 
-The four cell columns repeat for every cell represented in the analysis. Read the ID from each column name; do not assume that a cell's numeric ID equals its column position. Geometry describes the cell at that frame, including keyframe changes. Image zoom does not change these coordinates. Crop/rotation can transform the measurement area, but these geometry columns retain the source-image coordinates.
+The four brightness and geometry columns repeat for every cell represented in the analysis. A selected rerun can leave a mix of methods in the same table. Only cells measured with frame differencing have a `cell_<ID>_spatial_sd` column. Read the ID from each column name; do not assume that a cell's numeric ID equals its column position. Geometry describes the cell at that frame, including keyframe changes. Image zoom does not change these coordinates. Crop/rotation can transform the measurement area, but these geometry columns retain the source-image coordinates.
 
 Rows remain in loaded frame order. There is **no separate frame-index column** in this file: the first data row is frame 0, the second frame 1, and so on. Do not renumber after dropping missing rows if you need to join measurements to freeze events.
 
@@ -50,6 +51,7 @@ The last row could be a frame excluded by analysis markers. It is not evidence t
 - A frame is outside the selected analysis intervals: all cell values in that row are `nan`.
 - A cell has no geometry at a particular frame.
 - Its geometry is invalid, its radius is nonpositive, or no image pixels fall in its measurement area.
+- Spatial SD is unavailable while the reference is being built or when fewer than two pixels can be compared. Mean brightness can still be present.
 
 A circle partly outside the image or crop can still be measured from the overlapping pixels. Check placement rather than treating every finite value as proof that the full intended cell area was measured.
 
@@ -72,7 +74,7 @@ cell_0,12,frame_012.png
 | `image_index` | Zero-based frame number in the loaded recording. For multiple video clips, this is the combined sequence's frame number. |
 | `image_name` | The corresponding image filename or generated video-frame name. |
 
-The table contains the current event list: automatic detections with any later manual changes applied. It has no field distinguishing a manual correction from an automatic detection and no confidence score. Save separate sessions if you need to compare those stages.
+This table contains **Recorded** events, including manual changes. **Proposed** frames appear only in the preview until a run applies them. It has no field distinguishing a manual correction from an automatic detection and no confidence score. Save separate sessions if you need to compare those stages.
 
 A cell with no event has no row. Therefore, counting distinct cells in this table does not give the total number of analyzed cells. Multiple rows for one cell can describe repeated cycles, separate changes, or events that still need review. They are not all counted separately within a single temperature cycle.
 
@@ -99,30 +101,29 @@ The first five columns are:
 | `temperature_C` | Temperature in °C, written to three decimal places when available. |
 | `cycle` | Zero-based temperature-cycle number. Cycle 0 is the first cycle. |
 | `image_name` | Frame name for Standard, UTK, TAMU, and PKU. |
-| `water blank correction count` | Sum of the selected blanks' frozen counts at that row, or `nan` when no blank correction is selected. |
 
 **CSU replaces `image_name` with `picture`.** A CSU row can have an empty picture field because the temperature logger can record more often than the camera.
 
-Standard, UTK, and TAMU obtain frame temperatures by interpolation; PKU uses tagged temperatures from embedded image records; CSU uses its `Avg_Temp` values. See [Temperature Import](Temperature-Import) for each input contract.
+Standard, UTK, and TAMU obtain frame temperatures by interpolation; PKU uses tagged temperatures from embedded image records; CSU uses `Avg_Temp` or `Sample_Temp` at its instrument records. See [Temperature Import](Temperature-Import) for each input contract.
 
 ### Columns for each output sample
 
-For each non-blank output group, the table adds:
+For each output group, including blank samples, the table adds:
 
 - `<sample name> number total`
 - `<sample name> number frozen`
 
 TAMU adds `<sample name> corrected temperature_C` immediately before that group's two count columns when the calibration file yields at least one parsed entry. A header-only file or one whose rows are all skipped adds no corrected columns. The value is the mean corrected temperature of the group's cells with usable calibration entries, including cells that have not frozen. It is not the temperature of an individual freezing cell. The leading `temperature_C` remains uncorrected.
 
-A sample with 20 assigned cells may have a smaller **number total** after blank correction. The separate metadata field `cell_number` remains its assigned cell count. See [the correction formula](#blank-corrected-counts).
+The **number total** and metadata field `cell_number` both give the number of cells assigned to that group. They are not reduced when blank cells freeze.
 
 ### Which samples appear
 
 - Cells with sample assignments are grouped by sample ID, not just by name.
-- Samples need nonempty names. Cells assigned to a sample with an empty name can be omitted from normal sample groups; fill in the name and reimport.
-- Unassigned cells form an **Unassigned cells** group when named groups also exist, or **All cells** when no named groups exist.
-- Selected water blank groups contribute to the correction and are omitted from the ordinary sample columns.
-- CSU outputs named groups that match its instrument sample columns, plus any unassigned-cell group. Check the import summary for omissions.
+- Samples need nonempty names. Cells assigned to a sample with an empty name can be omitted from normal sample groups; fill in the name to refresh the counts (reimport for older sessions without retained temperature inputs).
+- Unassigned cells form an **Unassigned cells** group, including when no cells have sample assignments.
+- Blank samples appear with their own total and frozen counts, like other samples.
+- **Icescopy only** includes all cell groups. **Icescopy + .dat** includes named groups matching `.dat` sample columns, plus unassigned cells using Icescopy events. Check the import summary for omissions.
 
 Separate sample IDs can share the same name, producing identical column labels. The metadata identifies the groups, but some CSV readers automatically rename duplicate headers. Distinct sample names are easier to work with; CSU rejects ambiguous duplicate names when matching an instrument column.
 
@@ -130,22 +131,15 @@ Separate sample IDs can share the same name, producing identical column labels. 
 
 For Standard, UTK, TAMU, and PKU, data row 0 corresponds to loaded frame 0, including frames outside automatic-analysis intervals. Counting within a cycle uses each cell's first event in that cycle. Later events for the same cell in that cycle do not add another frozen cell. A later cycle starts its counts again and needs its own events.
 
-CSU rows follow the instrument record. Matched picture rows provide image-derived reference counts, and intervening instrument counts are constrained within the same cycle. Do not join CSU rows to the event table by row number.
+CSU rows follow the instrument record. **Icescopy only** holds each image's count forward from its matching picture row; **Icescopy + .dat** uses image counts as references for the intervening instrument counts. Do not join CSU rows to the event table by row number.
 
 Analysis intervals and temperature cycles serve different purposes. Intervals restrict automatic measurement and detection; cycles reset counts based on the temperature record. Several analysis intervals can lie inside one temperature cycle, and one interval can span several cycles.
 
-### Blank-corrected counts
+### Blank samples and older results
 
-At a row, let `N` be the sample's assigned cell total, `F` its frozen count before blank correction, and `B` the summed frozen count of the selected blanks. The exported values are:
+New imports export counts without blank correction. Blank controls keep their own total and frozen columns, and their freezing does not change another sample's counts. Apply blank correction later in your INP analysis toolkit.
 
-```text
-number total  = max(0, N - B)
-number frozen = min(number total, max(0, F - B))
-```
-
-The app subtracts the same **frozen-blank count** from both values. It does not subtract the blank groups' total cell counts or normalize by their volume. As blank cells freeze, the corrected total and frozen count can change, even though the sample's assigned cell count remains fixed. Corrected frozen counts need not be nondecreasing.
-
-With no selected blanks, the original counts are used and the correction field is `nan`. With selected blanks and no blank freeze yet, the correction is 0. Review this distinction before replacing missing values or calculating ratios.
+Previously saved tables are preserved as stored. Older tables may contain a `water blank correction count` column and corrected counts, with selected blank groups omitted. Loading such a session does not undo that correction. Reimport temperatures to create an uncorrected table, then save to a new file if you need to preserve both versions.
 
 ## Comment metadata
 
@@ -173,7 +167,7 @@ These are three illustrative rows, not a complete file. They describe two sample
 
 Missing metadata is written as `nan`. Field labels shown in the app can differ from their saved keys; custom export keys remain the reference for other software. Fields shared across all samples are still repeated once for each output group.
 
-**v2.3.8 caveat:** an exact numeric reset setting of **0 °C** is also written as `nan` in the preamble. The cycle calculation still uses 0 °C. Keep the session/import setting or a separate run note when distinguishing a zero-degree reset from **Off**; the preamble alone cannot distinguish them.
+A numeric reset setting of **0 °C** also appears as `nan` in the preamble. The cycle calculation still uses 0 °C. Keep the session/import setting or a separate run note when distinguishing a zero-degree reset from **Off**; the preamble alone cannot distinguish them.
 
 ## Missing values and zeroes
 
@@ -186,7 +180,6 @@ For TAMU calibration, check that slopes and intercepts are finite and slopes are
 | Count-table `temperature_C`: empty | No temperature was assigned, such as a frame outside the interpolation range. |
 | Count-table `cycle`: empty | No usable time position from which to assign that frame to a cycle. |
 | TAMU corrected temperature: empty | No raw temperature or no usable calibration entries for that group. |
-| Water blank correction: `nan` | No blank correction selected. |
 | Comment metadata: `nan` | Missing information, with the 0 °C reset caveat above. |
 
 A numeric **0** is a real output value: zero accepted frozen cells, zero correction, or a count clamped to zero. Do not turn all empty fields or `nan` values into zero. A row can have counts while lacking a temperature, so test the temperature field explicitly before constructing a temperature-dependent result.
@@ -210,6 +203,6 @@ events = pd.read_csv("freeze_events.csv")
 
 This keeps the comment text in `metadata_lines` and reads the table into `counts`. Interpret the retained metadata separately when you need sample IDs, assigned cell counts, or custom fields. Also check how your reader handles duplicate sample names and missing values.
 
-To calculate fraction frozen, divide **number frozen** by a valid, nonzero **number total**. Choose whether the corrected or uncorrected counts answer your scientific question; the exported count columns use the selected blank correction. A count table alone does not supply concentration, confidence intervals, detection accuracy, or calibration uncertainty.
+To calculate fraction frozen, divide **number frozen** by a valid, nonzero **number total**. Apply any blank correction in downstream analysis; new imports export counts without blank correction. A count table alone does not supply concentration, confidence intervals, detection accuracy, or calibration uncertainty.
 
-Exports are a snapshot of the current stored results. Changing settings does not update an already written CSV. Recalculate or reimport as needed, then export to a new file or folder. A saved `.icescopy` session retains working state and internal result tables; the external count CSV additionally carries the comment metadata described here.
+Exports are a snapshot of the current stored results. Changing settings does not update an already written CSV. With retained temperature inputs, event and sample edits automatically refresh the in-app count table. Export again to a new file or folder to save those changes. A saved `.icescopy` session retains working state and internal result tables; the external count CSV additionally carries the comment metadata described here.

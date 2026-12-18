@@ -33,12 +33,18 @@ To create an empty catalog entry first, open **Edit → Sample Catalog Manager**
 1. Open **Edit → Sample Catalog Manager**, or show **Window → Sample Catalog**.
 2. Expand a sample to see its fields.
 3. Edit a value, then finish the field by pressing **Tab** or clicking another field.
-4. Set **Sample type** to `air`, `soil`, or `other` as appropriate. This controls which type-specific fields are editable.
+4. Set **Sample type** to `air`, `soil`, `other`, or `water blank` as appropriate. This controls which type-specific fields are editable.
 5. Save the session and inspect the metadata rows in a fresh freeze-count export.
+
+![Six color-coded sample groups and an expanded Sample Catalog entry](https://raw.githubusercontent.com/bochens/Icescopy/628b9684c31135de15de4c135197e2e4dec6927f/resources/readme/2026-10-01-workflow/sample-assignment.png)
+
+*Colorado State University Ice Spectrometer. The cell labels identify sample groups. The sample metadata shown here is illustrative.*
+
+Each sample can have its own type when **Sample type [all]** is off. Water blanks retain their total and frozen counts in the freeze-count table. They need a well volume for INP analysis; dilution and air/soil conversion fields are grayed out and omitted from their exported metadata values.
 
 Dates use `YYYY-MM-DD HH:MM:SS`, such as `2026-01-15 09:30:00`. Numeric fields take the number alone; their labels specify units. A blank field remains missing information. Do not enter zero merely to avoid a blank.
 
-Entering air volume, dilution, or dry mass does **not** make Icescopy calculate a concentration. See [Output Reference](Output-Reference) for what it actually exports.
+To calculate concentrations from counts and sample metadata, use [INP Analysis](INP-Analysis). See [Output Reference](Output-Reference) for the fields included in the count export.
 
 ## Built-in fields
 
@@ -51,7 +57,7 @@ These are the default definitions. A saved session can carry customized definiti
 | Sampling site | `sampling_site` | User-supplied site description |
 | Collection start | `collection_start` | Start date and time |
 | Collection end | `collection_end` | End date and time |
-| Sample type | `sample_type` | `air`, `soil`, or `other` |
+| Sample type | `sample_type` | `air`, `soil`, `other`, or `water blank` |
 | Well volume (uL) | `well_volume_uL` | Microliters per well; shared by default |
 | Dilution factor | `dilution` | Dilution information; available for all three sample types |
 | Air volume (L) | `air_volume_L` | Liters; available for air samples |
@@ -114,4 +120,4 @@ Select its catalog entry and click **Delete**. A sample assigned to cells cannot
 | Change exported fields | Check exported metadata and any downstream reader |
 | Change geometry or freeze events | Follow the [result dependency guide](Concepts-and-Data-Flow#what-to-repeat-after-an-edit) |
 
-Related: [Annotation Workflow](Annotation-Workflow) · [Temperature Import](Temperature-Import) · [Sessions, Export, and Preferences](Sessions-Export-and-Preferences)
+Related: [Annotation Workflow](Annotation-Workflow) | [Temperature Import](Temperature-Import) | [Sessions, Export, and Preferences](Sessions-Export-and-Preferences)
