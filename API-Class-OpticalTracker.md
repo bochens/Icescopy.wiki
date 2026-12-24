@@ -3,7 +3,7 @@
 
 Maintains the preceding patches for one circle and measures the next frame. A frame gap clears the reference history.
 
-[Module](API-Module-icescopy-optical-onset) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_optical_onset.py#L74) | [API index](API-Reference)
+[Module](API-Module-icescopy-optical-onset) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_optical_onset.py#L74) | [API index](API-Reference)
 
 **Bases:** `object`.
 
@@ -13,7 +13,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `measure`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_optical_onset.py#L83)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_optical_onset.py#L83)
 
 ```python
 def measure(self, frame, image, x, y, radius, descriptor):

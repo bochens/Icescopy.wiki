@@ -3,6 +3,6 @@
 
 The version value used by the application and Python package.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_version.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_version.py) | [API index](API-Reference)
 
 `__version__` supplies Python package metadata and macOS bundle metadata. The Windows installer receives its version as a separate build parameter. Keep those values aligned deliberately when preparing a release.

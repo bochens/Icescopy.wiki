@@ -7,7 +7,7 @@ Follow this tutorial to turn a recording into reviewed freeze events and exporte
 ## Before you start
 
 - [Install Icescopy](Installation-and-Setup) and open the app.
-- Have your own image sequence or video clips ready. Choose a recording where you can recognize freezing by eye. The [example recording and frame numbers](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/resources/readme/2026-12-18-freeze-finding/README.md) for the freeze review below are also available.
+- Have your own image sequence or video clips ready. Choose a recording where you can recognize freezing by eye. The [example recording and frame numbers](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/resources/readme/2026-12-18-freeze-finding/README.md) for the freeze review below are also available.
 - Know which droplets or wells belong to each sample.
 - Create an output folder for this analysis. Keep the original recording available: a saved session refers to its source files.
 - Have a temperature record ready if you want temperature-based counts. You can complete brightness analysis and freeze review without one.
@@ -77,9 +77,9 @@ The solid line shows average brightness. The dashed line shows the detection sig
 
 Start with **Mean grayscale convolution** if the whole droplet darkens or brightens. If different parts of the droplet change in opposite directions, try **Frame differencing (spatial SD)**. This method measures how much the pixel changes vary across the circle. Click a thumbnail to inspect that frame.
 
-![Linked views of frames 26 to 28 with Cell 36 selected and frame 27 highlighted in yellow](https://raw.githubusercontent.com/bochens/Icescopy/628b9684c31135de15de4c135197e2e4dec6927f/resources/readme/2026-12-18-freeze-finding/linked-frames.png)
+![Linked views of frames 26 to 28 with Cell 36 selected and frame 27 highlighted in yellow](https://raw.githubusercontent.com/bochens/Icescopy/f62347e537c79f96da3c4cd4f4591243f64e2efb/resources/readme/2026-12-18-freeze-finding/linked-frames.png)
 
-*In this [NC State example](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/resources/readme/2026-12-18-freeze-finding/README.md), frame differencing proposes 27. The previous grayscale run still shows 28. Blue thumbnail areas darkened and red areas brightened relative to the preceding six frames.*
+*In this [NC State example](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/resources/readme/2026-12-18-freeze-finding/README.md), frame differencing proposes 27. The previous grayscale run still shows 28. Blue thumbnail areas darkened and red areas brightened relative to the preceding six frames.*
 
 To try the change on just this cell, confirm the button reads **Run on selected (1)** and click it. Check the new recorded mark before deciding whether to use **Run all**. See the [full tuning guide](Analysis-and-Results#review-and-tune-freeze-detection).
 

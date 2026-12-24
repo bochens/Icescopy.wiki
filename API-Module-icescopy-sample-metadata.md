@@ -3,7 +3,7 @@
 
 Sample-field definitions, validation, serialization, and schema migration.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_metadata.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_sample_metadata.py) | [API index](API-Reference)
 
 A schema is an ordered list of field definitions: key, label, type, export choice, shared-value choice, and relevant sample types. Fixed identity fields cannot be removed or have their keys renamed. Custom keys are validated; values are normalized to strings in catalog records. XML stores preference defaults, while session JSON stores the active schema.
 
@@ -17,7 +17,7 @@ A schema is an ordered list of field definitions: key, label, type, export choic
 
 ### `default_sample_metadata_schema`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_metadata.py#L142)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_sample_metadata.py#L142)
 
 ```python
 def default_sample_metadata_schema():
@@ -25,7 +25,7 @@ def default_sample_metadata_schema():
 
 ### `normalize_sample_metadata_schema`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_metadata.py#L216)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_sample_metadata.py#L216)
 
 ```python
 def normalize_sample_metadata_schema(schema=None):
@@ -33,7 +33,7 @@ def normalize_sample_metadata_schema(schema=None):
 
 ### `validate_sample_metadata_key`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_metadata.py#L166)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_sample_metadata.py#L166)
 
 ```python
 def validate_sample_metadata_key(key):
@@ -41,7 +41,7 @@ def validate_sample_metadata_key(key):
 
 ### `sample_metadata_schema_to_payload`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_metadata.py#L247)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_sample_metadata.py#L247)
 
 ```python
 def sample_metadata_schema_to_payload(schema=None):
@@ -49,7 +49,7 @@ def sample_metadata_schema_to_payload(schema=None):
 
 ### `sample_metadata_schema_from_payload`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_metadata.py#L251)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_sample_metadata.py#L251)
 
 ```python
 def sample_metadata_schema_from_payload(payload):
@@ -57,7 +57,7 @@ def sample_metadata_schema_from_payload(payload):
 
 ### `normalize_sample_catalog_record`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_metadata.py#L352)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_sample_metadata.py#L352)
 
 ```python
 def normalize_sample_catalog_record(value, schema=None):
@@ -65,7 +65,7 @@ def normalize_sample_catalog_record(value, schema=None):
 
 ### `migrate_sample_catalog_for_schema`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_metadata.py#L385)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_sample_metadata.py#L385)
 
 ```python
 def migrate_sample_catalog_for_schema(catalog, old_schema, new_schema, rename_map=None):
@@ -73,7 +73,7 @@ def migrate_sample_catalog_for_schema(catalog, old_schema, new_schema, rename_ma
 
 ### `dropped_sample_metadata_keys`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_metadata.py#L413)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_sample_metadata.py#L413)
 
 ```python
 def dropped_sample_metadata_keys(old_schema, new_schema, rename_map=None):
@@ -81,7 +81,7 @@ def dropped_sample_metadata_keys(old_schema, new_schema, rename_map=None):
 
 ### `export_sample_metadata_field_keys`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_metadata.py#L296)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_sample_metadata.py#L296)
 
 ```python
 def export_sample_metadata_field_keys(schema=None):
@@ -89,7 +89,7 @@ def export_sample_metadata_field_keys(schema=None):
 
 ### `same_for_all_sample_metadata_values`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_metadata.py#L370)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_sample_metadata.py#L370)
 
 ```python
 def same_for_all_sample_metadata_values(catalog, schema=None):

@@ -3,7 +3,7 @@
 
 Connects the current settings, cell selection, plot and run buttons.
 
-[Module](API-Module-icescopy-finder-panel) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_finder_panel.py#L266) | [API index](API-Reference)
+[Module](API-Module-icescopy-finder-panel) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_finder_panel.py#L304) | [API index](API-Reference)
 
 **Bases:** `QWidget, FinderFields`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `refresh_context`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_finder_panel.py#L479)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_finder_panel.py#L521)
 
 ```python
 def refresh_context(self):
@@ -23,7 +23,7 @@ def refresh_context(self):
 
 ### `prepare_previews`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_finder_panel.py#L561)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_finder_panel.py#L603)
 
 ```python
 def prepare_previews(self):
@@ -31,7 +31,7 @@ def prepare_previews(self):
 
 ### `finish_previews`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_finder_panel.py#L591)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_finder_panel.py#L633)
 
 ```python
 def finish_previews(self):
@@ -39,7 +39,7 @@ def finish_previews(self):
 
 ### `cancel_previews`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_finder_panel.py#L540)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_finder_panel.py#L582)
 
 ```python
 def cancel_previews(self):

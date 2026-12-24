@@ -3,7 +3,7 @@
 
 Loads ONNX droplet models and runs CPU inference with optional guidance circles.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_neural_detection.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_neural_detection.py) | [API index](API-Reference)
 
 Validates the model metadata and network files before loading them with OpenCV. Averages descriptors from the supplied guidance circles, or uses the model reference when none are given. Predicts circles over overlapping image tiles and removes duplicates and protected objects.
 
@@ -19,7 +19,7 @@ Validates the model metadata and network files before loading them with OpenCV. 
 
 ### `load_model`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_neural_detection.py#L186)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_neural_detection.py#L186)
 
 ```python
 def load_model(path=None):
@@ -27,7 +27,7 @@ def load_model(path=None):
 
 ### `validate_model`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_neural_detection.py#L344)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_neural_detection.py#L344)
 
 ```python
 def validate_model(config):
@@ -35,7 +35,7 @@ def validate_model(config):
 
 ### `same_object`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_neural_detection.py#L58)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_neural_detection.py#L58)
 
 ```python
 def same_object(a, b):

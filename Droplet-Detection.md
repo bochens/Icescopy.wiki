@@ -14,7 +14,7 @@ When detection finishes, a dialog reports the model name and version, the number
 
 Detections become ordinary editable cells. Existing cells are protected from duplicate selection, and one **Undo** removes the whole detection batch. Review the circles, delete unwanted ones and add any missed cells before running freeze analysis. Adding cells requires rerunning analysis.
 
-![Two selected examples and fourteen added cells on the Texas A&M droplet stage](https://raw.githubusercontent.com/bochens/Icescopy/628b9684c31135de15de4c135197e2e4dec6927f/resources/readme/2026-10-01-workflow/droplet-selection.png)
+![Two selected examples and fourteen added cells on the Texas A&M droplet stage](https://raw.githubusercontent.com/bochens/Icescopy/f62347e537c79f96da3c4cd4f4591243f64e2efb/resources/readme/2026-10-01-workflow/droplet-selection.png)
 
 *Texas A&M University droplet stage. The two blue circles guided detection of the fourteen red circles. (Blue indicates selection for both manually drawn and automatically detected cells.)*
 
@@ -26,6 +26,6 @@ Open **Preferences → ML**. Use **Bundled model** for the included **General dr
 
 Model versions are independent of Icescopy versions. A compatible replacement can be loaded without reinstalling the app. Keep the selected file in its location; if it is moved, select it again. An unreadable or incompatible custom model produces an error instead of silently switching to the bundled model.
 
-Model files contain the networks and their version information. They do not contain the training program. Developers can train or fine-tune a model outside Icescopy, export a compatible `.icescopy-model` file, and distribute it separately. See [developer training and export](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/auto_cell_ml/README.md#use-and-distribute-a-new-model). The application itself does not need PyTorch.
+Model files contain the networks and their version information. They do not contain the training program. Developers can train or fine-tune a model outside Icescopy, export a compatible `.icescopy-model` file, and distribute it separately. See [developer training and export](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/auto_cell_ml/README.md#use-and-distribute-a-new-model). The application itself does not need PyTorch.
 
 Developers: see the [droplet tools](API-Module-icescopy-droplet-tools) and [neural detection](API-Module-icescopy-neural-detection) API pages.

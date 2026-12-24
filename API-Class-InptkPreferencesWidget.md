@@ -3,7 +3,7 @@
 
 Lets users choose and test a separately installed toolkit executable.
 
-[Module](API-Module-icescopy-inptk-panel) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_panel.py#L76) | [API index](API-Reference)
+[Module](API-Module-icescopy-inptk-panel) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_panel.py#L76) | [API index](API-Reference)
 
 **Bases:** `QWidget`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `browse`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_panel.py#L100)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_panel.py#L100)
 
 ```python
 def browse(self):
@@ -23,7 +23,7 @@ def browse(self):
 
 ### `connected`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_panel.py#L107)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_panel.py#L107)
 
 ```python
 def connected(self, reply):

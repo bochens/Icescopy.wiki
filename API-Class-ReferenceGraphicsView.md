@@ -3,7 +3,7 @@
 
 Handles pan, zoom, and image-edit controls in a neighboring-frame pane.
 
-[Module](API-Module-icescopy-viewer) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L213) | [API index](API-Reference)
+[Module](API-Module-icescopy-viewer) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L213) | [API index](API-Reference)
 
 **Bases:** `LinkedGraphicsView`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L216)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L216)
 
 ```python
 def __init__(self, scene, main_window):
@@ -23,7 +23,7 @@ def __init__(self, scene, main_window):
 
 ### `wheelEvent`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L229)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L229)
 
 ```python
 def wheelEvent(self, event):
@@ -31,7 +31,7 @@ def wheelEvent(self, event):
 
 ### `keyPressEvent`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L244)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L244)
 
 ```python
 def keyPressEvent(self, event):
@@ -39,7 +39,7 @@ def keyPressEvent(self, event):
 
 ### `keyReleaseEvent`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L270)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L270)
 
 ```python
 def keyReleaseEvent(self, event):

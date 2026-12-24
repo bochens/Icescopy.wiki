@@ -3,7 +3,7 @@
 
 Stores compact signed pixel changes for the blue and red thumbnails. Detection uses the original scores.
 
-[Module](API-Module-icescopy-finder-preview) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_finder_preview.py#L18) | [API index](API-Reference)
+[Module](API-Module-icescopy-finder-preview) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_finder_preview.py#L18) | [API index](API-Reference)
 
 **Bases:** `object`.
 
@@ -13,7 +13,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `add`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_finder_preview.py#L26)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_finder_preview.py#L26)
 
 ```python
 def add(self, frame, change, valid):
@@ -21,7 +21,7 @@ def add(self, frame, change, valid):
 
 ### `pixmap`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_finder_preview.py#L42)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_finder_preview.py#L42)
 
 ```python
 def pixmap(self, frame):

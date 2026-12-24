@@ -3,7 +3,7 @@
 
 Serializable per-cell identity, sample assignment, grayscale measurements, and freeze events.
 
-[Module](API-Module-icescopy-cell) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell.py#L90) | [API index](API-Reference)
+[Module](API-Module-icescopy-cell) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_cell.py#L94) | [API index](API-Reference)
 
 **Bases:** `object`.
 
@@ -27,7 +27,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `clear_analysis`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell.py#L102)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_cell.py#L106)
 
 ```python
 def clear_analysis(self):
@@ -35,7 +35,7 @@ def clear_analysis(self):
 
 ### `to_dict`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell.py#L107)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_cell.py#L111)
 
 ```python
 def to_dict(self):
@@ -43,7 +43,7 @@ def to_dict(self):
 
 ### `from_dict`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell.py#L117)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_cell.py#L121)
 
 ```python
 @classmethod

@@ -3,7 +3,7 @@
 
 Converts in-memory freeze counts and sample metadata into toolkit input records.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_data.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_data.py) | [API index](API-Reference)
 
 Validates paired total/frozen columns, count values, and sample metadata. Uses each sample's corrected temperature when present, otherwise the shared temperature, and records rows skipped for missing temperature or cycle. Upload helpers select group members and assigned water blanks, omitting dilution and air/soil fields for blanks.
 
@@ -11,7 +11,7 @@ Validates paired total/frozen columns, count values, and sample metadata. Uses e
 
 ### `prepare_source`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_data.py#L21)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_data.py#L21)
 
 ```python
 def prepare_source(headers, rows, metadata):
@@ -19,7 +19,7 @@ def prepare_source(headers, rows, metadata):
 
 ### `upload_scope`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_data.py#L112)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_data.py#L112)
 
 ```python
 def upload_scope(settings, *, selected=None):
@@ -27,7 +27,7 @@ def upload_scope(settings, *, selected=None):
 
 ### `upload_choices`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_data.py#L122)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_data.py#L122)
 
 ```python
 def upload_choices(source, settings, *, selected=None):

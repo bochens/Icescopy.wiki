@@ -3,7 +3,7 @@
 
 Collects project, user, institution, and date metadata for a session.
 
-[Module](API-Module-icescopy-dialogs) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dialogs.py#L274) | [API index](API-Reference)
+[Module](API-Module-icescopy-dialogs) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_dialogs.py#L274) | [API index](API-Reference)
 
 **Bases:** `QDialog`.
 
@@ -13,7 +13,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dialogs.py#L275)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_dialogs.py#L275)
 
 ```python
 def __init__(self, parent=None, metadata=None, *, window_title='New Session'):
@@ -21,7 +21,7 @@ def __init__(self, parent=None, metadata=None, *, window_title='New Session'):
 
 ### `get_metadata`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dialogs.py#L334)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_dialogs.py#L334)
 
 ```python
 def get_metadata(self):

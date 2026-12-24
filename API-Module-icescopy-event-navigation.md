@@ -3,7 +3,7 @@
 
 Provide shared freeze-event buttons and a Cells selector that retains the chosen cooling cycle.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_event_navigation.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_event_navigation.py) | [API index](API-Reference)
 
 `FreezeEventButton` gives the Cells selector and timeline matching arrow-and-dot icons and button styling. The selector below the Cells checkboxes provides previous/next arrows and a dropdown. Its explicit actions navigate even when Show freeze frame is off, and Auto-center independently controls centering at the destination. Controls refresh without navigating. Known cooling cycles come from imported frame assignments; unknown cycles use event-order labels without inferring cycle identity. Timeline event targets and camera-preserving navigation are coordinated by the main window.
 

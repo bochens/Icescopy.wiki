@@ -6,7 +6,7 @@ This page explains where state lives and how a recording becomes results. Use th
 
 [`IceScopy`](API-Class-IceScopy) is a Qt `QMainWindow`. It owns the active session: the frame source, current frame, cell geometry and records, sample catalog, image adjustments, result tables, and undo stack. Helper modules perform focused work, but controllers and mixins still read or update window attributes. A **mixin** supplies methods through inheritance; it is not an independent service.
 
-[`IcescopyApplication`](API-Class-IcescopyApplication) handles operating-system file-open events and queues session paths until a window is available. [`main()`](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py) constructs the application and window. Package entry points are declared in [pyproject.toml](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/pyproject.toml).
+[`IcescopyApplication`](API-Class-IcescopyApplication) handles operating-system file-open events and queues session paths until a window is available. [`main()`](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/Icescopy.py) constructs the application and window. Package entry points are declared in [pyproject.toml](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/pyproject.toml).
 
 | Responsibility | Main code | State boundary |
 | --- | --- | --- |
@@ -49,7 +49,7 @@ Use the source/window helpers. `imagePaths` is an image-sequence compatibility f
 
 Preserve both index mappings when changing navigation: a filtered frame-list row can refer to a different source index, and a video sequence has global and clip-local indexes. Its `source_kind()` reports `video` to the UI, while its saved payload uses `video_sequence` to reconstruct the clips.
 
-Video timing is not always obtained by decoding every timestamp. The [container-metadata path](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frame_source.py#L342) can infer regular spacing from duration or average rate; the fallback [decode pass](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frame_source.py#L398) reads frame timestamps. Do not claim exact timing for every variable-frame-rate file without checking the relevant path. Relative video time is also distinct from a wall-clock capture date.
+Video timing is not always obtained by decoding every timestamp. The [container-metadata path](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_frame_source.py#L342) can infer regular spacing from duration or average rate; the fallback [decode pass](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_frame_source.py#L398) reads frame timestamps. Do not claim exact timing for every variable-frame-rate file without checking the relevant path. Relative video time is also distinct from a wall-clock capture date.
 
 ### Geometry and image adjustments
 
@@ -59,7 +59,7 @@ Committed image-edit state includes exposure, contrast, a reference area and per
 
 Cell image coordinates refer to the original frame. Display maps them through the crop transform and scene placement; the worker maps them into the cropped measurement array. Preserve the forward/inverse coordinate conversions when changing drawing behavior. A display-only fix must not silently move the measured region.
 
-`apply_image_edit_state(..., invalidate_results=True)` can clear analysis after a committed change. The [invalidation methods](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L5813) also clear dependent temperature/count results and ask for reanalysis or reimport. Restore paths deliberately use different options so restoring saved results does not erase them.
+`apply_image_edit_state(..., invalidate_results=True)` can clear analysis after a committed change. The [invalidation methods](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/Icescopy.py#L5813) also clear dependent temperature/count results and ask for reanalysis or reimport. Restore paths deliberately use different options so restoring saved results does not erase them.
 
 ### Analysis and results
 
@@ -75,7 +75,7 @@ Temperature parsing is separate from detection. Import-specific builders combine
 
 ## Saved state and undo history
 
-The [bundle writer](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_session_io.py#L470) writes a ZIP containing `session.json` and populated result-table CSV members. JSON stores source references, geometry, sample schema/catalog, edit settings, markers, and related session state. Original media are not embedded. Image links can be relinked; that workflow does not cover video.
+The [bundle writer](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_session_io.py#L470) writes a ZIP containing `session.json` and populated result-table CSV members. JSON stores source references, geometry, sample schema/catalog, edit settings, markers, and related session state. Original media are not embedded. Image links can be relinked; that workflow does not cover video.
 
 Loading reads the archive, migrates/prepares restore state, then applies it to the window. `migrate_session_payload()` supplies legacy defaults and rejects a newer unsupported schema. `open_session_file_path()` captures prior state and attempts rollback if restoration fails. Opening a session clears the undo stack; commands are not serialized into the bundle.
 
@@ -89,6 +89,6 @@ Video preview runs in a separate Qt thread. Its worker creates a source from a p
 
 The window caches raw/adjusted images and display pixmaps. Analysis caches circular-region descriptors and masks; plots cache prepared series. Video also uses a temporary PNG preview directory. Caching is therefore not entirely memory-only. Cache ownership and invalidation must follow source identity and committed edits.
 
-[`set_frame_source()`](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L2090) and [`closeEvent()`](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L11453) explicitly stop preview decoding and close the old source. Audit other reset paths: `clear_session()` currently calls `initData()`, which directly resets source/decoder references. It should not be assumed to have the same cleanup sequence. Preview `close(timeout_ms=1000)` also performs a blocking worker call before its timed thread wait, so this is not a hard total shutdown deadline.
+[`set_frame_source()`](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/Icescopy.py#L2090) and [`closeEvent()`](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/Icescopy.py#L11453) explicitly stop preview decoding and close the old source. Audit other reset paths: `clear_session()` currently calls `initData()`, which directly resets source/decoder references. It should not be assumed to have the same cleanup sequence. Preview `close(timeout_ms=1000)` also performs a blocking worker call before its timed thread wait, so this is not a hard total shutdown deadline.
 
 These are implementation boundaries to verify during related changes, not claims of complete lifecycle or timing coverage by the unit suite.

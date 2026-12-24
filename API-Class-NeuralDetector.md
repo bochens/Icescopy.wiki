@@ -3,7 +3,7 @@
 
 Uses reference and detector networks to predict new droplet circles.
 
-[Module](API-Module-icescopy-neural-detection) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_neural_detection.py#L265) | [API index](API-Reference)
+[Module](API-Module-icescopy-neural-detection) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_neural_detection.py#L265) | [API index](API-Reference)
 
 **Bases:** `object`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_neural_detection.py#L267)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_neural_detection.py#L267)
 
 ```python
 def __init__(self, config):
@@ -23,7 +23,7 @@ def __init__(self, config):
 
 ### `predict`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_neural_detection.py#L274)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_neural_detection.py#L274)
 
 ```python
 def predict(self, rgb, *, examples=(), protected=(), cancelled=None):

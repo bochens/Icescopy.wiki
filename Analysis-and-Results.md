@@ -92,24 +92,26 @@ Choose **Mean grayscale convolution** when the droplet changes brightness as a w
 
 ### Mean grayscale convolution
 
-The filter first finds a peak or dip that passes the width and prominence checks. **Onset refinement** then determines which frame to mark. Adjust refinement when the correct transition is detected but the frame seems early or late.
+The filter first finds a peak or dip that passes the width and prominence checks. **Timing** determines which image to mark.
 
-| Onset refinement | How Icescopy chooses the frame |
+| Timing | How Icescopy chooses the frame |
 | --- | --- |
-| **Automatic** (default) | Groups one-frame changes in the chosen direction into small and large changes, then marks the first large one near the peak. |
-| **% of max change** | Marks the first change reaching **Minimum change** as a percentage of the largest one-frame change in that direction near the peak. For a largest drop of 4 gray levels, 25% accepts a drop of at least 1. |
-| **Off (peak)** | Uses the filtered peak or dip directly. A peak between frames is assigned to the later frame. |
+| **Peak** | Marks the filtered peak or dip. A peak between frames is assigned to the later image. |
+| **% of total brightness change** | Marks the first image that crosses the chosen level and stays across it in the next image. |
 
-![Mean grayscale convolution with Minimum change set to 25 percent. The proposed dot is at 27 and the recorded line at 28.](https://raw.githubusercontent.com/bochens/Icescopy/628b9684c31135de15de4c135197e2e4dec6927f/resources/readme/2026-12-18-freeze-finding/mean-grayscale.png)
+Both choices use the convolution peak. For the percentage option, **Baseline (frames)** sets how far from the peak to measure the cell’s raw mean brightness. With the default range of 15–25 and a peak at frame 100, Icescopy takes the median of frames 75–85 for the liquid level and 115–125 for the frozen level. Choose ranges where the brightness is steady on both sides of the transition.
 
-*Cell 36 in the [NC State example](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/resources/readme/2026-12-18-freeze-finding/README.md). Automatic refinement recorded 28. At 25%, the smaller first drop at 27 qualifies. The percentage is relative to the largest single-frame drop.*
+At 25%, a drop from 180 to 140 crosses at 170. A rise from 140 to 180 crosses at 150. Icescopy searches from the earliest to the latest baseline frame. The previous image must be on the liquid side of the threshold. The crossing image and the next image must both reach or pass it. The mark goes on the first confirmed crossing. Timestamps are optional for detection and are used to match temperatures when available.
 
-Lowering **Minimum change** can pick up an earlier step or a noise fluctuation. Compare the images around both marks. **Show advanced** reveals **Ramp**, **Extend start** and **Extend end**.
+Select one cell to compare the two levels, threshold, peak and proposed mark with **Recorded**. Changing the percentage or baseline range updates the preview. Only **Run** replaces marks. Older sessions keep their original settings and manual marks. For the older **Automatic** and **% of max change** rules, the panel stages **Peak** for a new run.
+
+At a gap, cycle boundary or end of the series, Icescopy uses the available frames inside each range and flags a partial baseline. If either side has no frames or the crossing is unconfirmed, only the peak remains visible for review. Check images flagged for clipping, sudden brightness reversals or competing changes. **Show advanced** reveals **Ramp**, **Extend start** and **Extend end**.
 
 | Control | Bundled default | Allowed input | Meaning |
 | --- | --- | --- | --- |
 | **Brightness change** | Darker | Darker or Brighter | Choose the direction of the brightness change. |
-| **Minimum change** | 50% | 1–100% | Used only with **% of max change**. |
+| **Total change** | 25% | 1–100% | Visible only with **% of total brightness change**. |
+| **Baseline (frames)** | 15–25 | 1–9,999 frames | Nearest and farthest frame offsets on each side of the peak, inclusive. Visible only with **% of total brightness change**. |
 | **Peak prominence** | 60.0 | 0.1–1,000,000.0 | Minimum height of an accepted peak or dip relative to its surroundings in the processed signal. |
 | **Peak width** | 5.0 | 0.1–100,000.0 frames | Minimum width of the processed peak or dip, measured at half its prominence. Fractional widths are allowed. |
 | **Half window** | 10 | 0–100,000 frames | Number of frames on each side of the change. **Whole series** (0) uses the full processed stretch, including endpoint extension. |
@@ -125,9 +127,9 @@ The half-window is limited internally to the length of the processed stretch. If
 
 Icescopy smooths the area around each circle and compares each pixel with its average over the preceding frames. The comparison follows the circle center between keyframes and uses pixels present in all the compared circles. The **spatial standard deviation (SD)** measures how much these pixel changes vary across the circle. A nearly uniform brightness shift can change the mean while leaving this score low.
 
-![Frame differencing with the current frame 27 in yellow, a solid proposed outline at 27 and a dashed recorded outline at 28](https://raw.githubusercontent.com/bochens/Icescopy/628b9684c31135de15de4c135197e2e4dec6927f/resources/readme/2026-12-18-freeze-finding/frame-differences.png)
+![Frame differencing with the current frame 27 in yellow, a solid proposed outline at 27 and a dashed recorded outline at 28](https://raw.githubusercontent.com/bochens/Icescopy/f62347e537c79f96da3c4cd4f4591243f64e2efb/resources/readme/2026-12-18-freeze-finding/frame-differences.png)
 
-*The same [Cell 36](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/resources/readme/2026-12-18-freeze-finding/README.md), now using frame differencing. The score rises from 0.54 at frame 26 to 32.64 at frame 27. Frames 27, 28 and 29 all exceed 0.80, so the proposal is 27. Frame 29 confirms the run of three.*
+*The same [Cell 36](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/resources/readme/2026-12-18-freeze-finding/README.md), now using frame differencing. The score rises from 0.54 at frame 26 to 32.64 at frame 27. Frames 27, 28 and 29 all exceed 0.80, so the proposal is 27. Frame 29 confirms the run of three.*
 
 Blue means darker than the reference average and red means brighter. The yellow number identifies the current frame. A solid teal outline marks a proposal and a dashed outline marks a recorded event. If both marks coincide, the proposal outline takes priority. Hover over a thumbnail for its score. The colors saturate at a change of six gray levels in either direction, so use **Spatial SD** for numerical comparisons.
 
@@ -171,7 +173,7 @@ For mean grayscale convolution, use the following checks.
 | A slow transition gives a poor response | Try a longer positive half-window or more ramp points, one at a time. | The response matches the visible change; recheck width and prominence. |
 | Events cluster near a setup, movement, or warming segment | Fix cell placement or use analysis markers to exclude the unwanted segment. | Retained intervals still include the full transitions of interest. |
 | A recorded event near an interval boundary is missed | Retain more neighboring frames if available; inspect front or tail extension. | A real before-and-after change is present; padding alone has not been mistaken for evidence. |
-| Event frame differs from the dashed peak center | Compare **Automatic** with **Off (peak)** and inspect the solid line. | Check which frame best matches the first visible change. |
+| Event frame differs from the dashed peak center | Compare **Peak** with **% of total brightness change** and inspect the solid line. | Check the previous, crossing and confirming images. |
 
 ## Make final manual corrections
 

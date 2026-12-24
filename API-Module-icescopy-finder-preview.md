@@ -3,7 +3,7 @@
 
 Recorded and proposed events, linked frame navigation and difference thumbnails.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_finder_preview.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_finder_preview.py) | [API index](API-Reference)
 
 A batch can supply measurements for all cells. The plot displays proposals for the current selection. A single selected circle is required for the difference strip.
 
@@ -20,7 +20,7 @@ A batch can supply measurements for all cells. The plot displays proposals for t
 
 ### `preview_context`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_finder_preview.py#L55)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_finder_preview.py#L55)
 
 ```python
 def preview_context(window):

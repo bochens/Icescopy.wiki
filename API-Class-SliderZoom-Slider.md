@@ -3,7 +3,7 @@
 
 A slider used to adjust timeline zoom.
 
-[Module](API-Module-icescopy-frameslider) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frameslider.py#L587) | [API index](API-Reference)
+[Module](API-Module-icescopy-frameslider) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_frameslider.py#L587) | [API index](API-Reference)
 
 **Bases:** `QSlider`.
 
@@ -13,7 +13,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frameslider.py#L588)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_frameslider.py#L588)
 
 ```python
 def __init__(self, orientation=Qt.Horizontal, main_window=None, parent=None):
@@ -21,7 +21,7 @@ def __init__(self, orientation=Qt.Horizontal, main_window=None, parent=None):
 
 ### `mousePressEvent`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_frameslider.py#L610)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_frameslider.py#L610)
 
 ```python
 def mousePressEvent(self, event):

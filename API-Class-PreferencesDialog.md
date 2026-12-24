@@ -3,7 +3,7 @@
 
 Edits application preferences and the default sample metadata schema.
 
-[Module](API-Module-icescopy-aux) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_aux.py#L933) | [API index](API-Reference)
+[Module](API-Module-icescopy-aux) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_aux.py#L951) | [API index](API-Reference)
 
 **Bases:** `QDialog, FinderFields`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_aux.py#L943)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_aux.py#L961)
 
 ```python
 def __init__(self, main_window, parent=None):
@@ -23,7 +23,7 @@ def __init__(self, main_window, parent=None):
 
 ### `collect_sample_metadata_schema`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_aux.py#L1959)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_aux.py#L1979)
 
 ```python
 def collect_sample_metadata_schema(self, *, skip_validation=False):
@@ -31,7 +31,7 @@ def collect_sample_metadata_schema(self, *, skip_validation=False):
 
 ### `save_preferences`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_aux.py#L2055)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_aux.py#L2075)
 
 ```python
 def save_preferences(self):
@@ -39,7 +39,7 @@ def save_preferences(self):
 
 ### `restore_visual_defaults`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_aux.py#L2213)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_aux.py#L2235)
 
 ```python
 def restore_visual_defaults(self):

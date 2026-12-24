@@ -3,7 +3,7 @@
 
 Stores analysis choices and translates them into toolkit command arguments.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_state.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_state.py) | [API index](API-Reference)
 
 Defines defaults, reconciles choices with the sample catalogue, validates group membership, and assigns selected water blanks. Builds commands for calculation and range suggestions. Direct individual comparisons use separate Average choices without combination limits. An absent manual boundary is left for the toolkit to resolve.
 
@@ -11,7 +11,7 @@ Defines defaults, reconciles choices with the sample catalogue, validates group 
 
 ### `new_settings`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_state.py#L27)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_state.py#L27)
 
 ```python
 def new_settings():
@@ -19,7 +19,7 @@ def new_settings():
 
 ### `copy_choices`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_state.py#L41)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_state.py#L41)
 
 ```python
 def copy_choices(settings):
@@ -27,7 +27,7 @@ def copy_choices(settings):
 
 ### `reconcile_inputs`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_state.py#L96)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_state.py#L96)
 
 ```python
 def reconcile_inputs(settings, preview):
@@ -35,7 +35,7 @@ def reconcile_inputs(settings, preview):
 
 ### `automatic_blank_assignments`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_state.py#L72)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_state.py#L72)
 
 ```python
 def automatic_blank_assignments(settings):
@@ -43,7 +43,7 @@ def automatic_blank_assignments(settings):
 
 ### `available_concentration_bases`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_state.py#L81)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_state.py#L81)
 
 ```python
 def available_concentration_bases(settings, metadata):
@@ -51,7 +51,7 @@ def available_concentration_bases(settings, metadata):
 
 ### `set_group_inputs`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_state.py#L266)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_state.py#L266)
 
 ```python
 def set_group_inputs(settings, index, members):
@@ -59,7 +59,7 @@ def set_group_inputs(settings, index, members):
 
 ### `curve_specs`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_state.py#L136)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_state.py#L136)
 
 ```python
 def curve_specs(settings, *, selected=None):
@@ -67,7 +67,7 @@ def curve_specs(settings, *, selected=None):
 
 ### `individual_choices`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_state.py#L52)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_state.py#L52)
 
 ```python
 def individual_choices(settings):
@@ -75,7 +75,7 @@ def individual_choices(settings):
 
 ### `temperature_range`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_state.py#L190)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_state.py#L190)
 
 ```python
 def temperature_range(settings, key):
@@ -83,7 +83,7 @@ def temperature_range(settings, key):
 
 ### `cli_choices`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_state.py#L195)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_state.py#L195)
 
 ```python
 def cli_choices(settings, *, suggest=False, selected=None, include_individual=False, saved=False):

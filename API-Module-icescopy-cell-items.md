@@ -3,7 +3,7 @@
 
 Geometry snapshots and interactive graphics items for cell circles.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell_items.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_cell_items.py) | [API index](API-Reference)
 
 `CellSnapshot` is lightweight geometry/state that can be copied without owning a Qt scene object. `CellCircle` paints and handles interaction in the scene. Neither replaces `CellRecord` for sample assignment or analysis values.
 

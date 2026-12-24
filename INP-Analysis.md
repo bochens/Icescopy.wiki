@@ -4,7 +4,7 @@ Icescopy sends its Freeze Count Timeseries to a separately installed **INP toolk
 
 ## Open the analysis
 
-Install [INP-toolkit 0.4.6](https://github.com/bochens/inptk/releases/tag/v0.4.6) for Icescopy 2.7.0.
+Install [INP-toolkit 0.4.6](https://github.com/bochens/inptk/releases/tag/v0.4.6) for Icescopy 2.7.1.
 
 In **Preferences → INP toolkit client**, browse to the executable, choose **Test connection**, then save. The client requires CLI protocol **2**, saved format **4**, and support for in-memory import and result references. Update INP toolkit if the connection test reports missing capabilities.
 
@@ -69,9 +69,9 @@ Use the quantity control above the plot to switch between:
 - **Fraction frozen:** original fractions on a 0–1 scale, with a small margin for endpoint symbols.
 - **Concentration:** calculated values on a logarithmic axis by default, with the concentration unit on the axis. A solid black line shows the combined group; colored dashed lines show its individual samples, labeled with their dilution factors. Turn on **Uncertainty** to show the group's confidence limits and gray shading; the axes expand to include them.
 
-![INP Analysis with five dilutions, one water blank and a combined MLE concentration curve](https://raw.githubusercontent.com/bochens/Icescopy/628b9684c31135de15de4c135197e2e4dec6927f/resources/readme/2026-12-18-inp/m1-mle-air-concentration.png)
+![INP Analysis with five dilutions, one water blank and a combined MLE concentration curve](https://raw.githubusercontent.com/bochens/Icescopy/f62347e537c79f96da3c4cd4f4591243f64e2efb/resources/readme/2026-12-18-inp/m1-mle-air-concentration.png)
 
-*In this [M1 example](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/resources/readme/2026-12-18-inp/README.md), the black curve combines all five dilutions. Sample_0 is selected in the table. The green tags below the plot show its cold and warm limits, −14.0 and −7.5 °C.*
+*In this [M1 example](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/resources/readme/2026-12-18-inp/README.md), the black curve combines all five dilutions. Sample_0 is selected in the table. The green tags below the plot show its cold and warm limits, −14.0 and −7.5 °C.*
 
 Every catalog **water blank** appears in the counts and fraction plots as a dotted line labeled **water blank**, including while correction is switched off. Blanks follow the included samples' cycles; when no sample uses a blank, its own cycle choice is shown. These plots show measured values before correction. The Show checkbox changes visibility only; the water blank’s Use checkbox determines correction.
 

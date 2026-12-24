@@ -3,7 +3,7 @@
 
 Evaluates validated decision trees and converts predicted regions into circles.
 
-[Module](API-Module-icescopy-droplet-detection) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_detection.py#L412) | [API index](API-Reference)
+[Module](API-Module-icescopy-droplet-detection) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_detection.py#L412) | [API index](API-Reference)
 
 **Bases:** `object`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_detection.py#L413)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_detection.py#L413)
 
 ```python
 def __init__(self, model):
@@ -23,7 +23,7 @@ def __init__(self, model):
 
 ### `predict_scores`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_detection.py#L417)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_detection.py#L417)
 
 ```python
 def predict_scores(self, features, cancelled=None):
@@ -31,7 +31,7 @@ def predict_scores(self, features, cancelled=None):
 
 ### `predict_field`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_detection.py#L432)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_detection.py#L432)
 
 ```python
 def predict_field(self, image, examples=(), cancelled=None):
@@ -39,7 +39,7 @@ def predict_field(self, image, examples=(), cancelled=None):
 
 ### `predict`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_detection.py#L442)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_detection.py#L442)
 
 ```python
 def predict(self, image, examples=(), protected=(), cancelled=None):

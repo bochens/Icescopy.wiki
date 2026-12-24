@@ -3,7 +3,7 @@
 
 Reports changes to image position and zoom so the other panes can follow them.
 
-[Module](API-Module-icescopy-viewer) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L87) | [API index](API-Reference)
+[Module](API-Module-icescopy-viewer) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L87) | [API index](API-Reference)
 
 **Bases:** `QGraphicsView`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L99)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L99)
 
 ```python
 def __init__(self, scene, parent=None):
@@ -23,7 +23,7 @@ def __init__(self, scene, parent=None):
 
 ### `scene_center`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L115)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L115)
 
 ```python
 def scene_center(self):
@@ -31,7 +31,7 @@ def scene_center(self):
 
 ### `setSceneRect`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L156)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L156)
 
 ```python
 def setSceneRect(self, *args):
@@ -39,7 +39,7 @@ def setSceneRect(self, *args):
 
 ### `setTransform`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L164)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L164)
 
 ```python
 def setTransform(self, matrix, combine=False):
@@ -47,7 +47,7 @@ def setTransform(self, matrix, combine=False):
 
 ### `centerOn`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L179)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L179)
 
 ```python
 def centerOn(self, *args):
@@ -55,7 +55,7 @@ def centerOn(self, *args):
 
 ### `fitInView`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L187)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L187)
 
 ```python
 def fitInView(self, *args):

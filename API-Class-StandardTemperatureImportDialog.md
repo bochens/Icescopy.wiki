@@ -3,7 +3,7 @@
 
 Collects standard CSV import choices and previews image timestamp parsing.
 
-[Module](API-Module-icescopy-dialogs) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dialogs.py#L796) | [API index](API-Reference)
+[Module](API-Module-icescopy-dialogs) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_dialogs.py#L796) | [API index](API-Reference)
 
 **Bases:** `QDialog`.
 
@@ -13,7 +13,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dialogs.py#L797)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_dialogs.py#L797)
 
 ```python
 def __init__(self, main_window, initial_path, initial_reset_temperature=None, initial_image_timestamp_source=IMAGE_TIMESTAMP_SOURCE_FILENAME, initial_image_timestamp_style=TIMESTAMP_STYLE_AUTO, initial_temperature_timestamp_style=TIMESTAMP_STYLE_AUTO, initial_use_image_timestamp_style=True, initial_generated_start_text='', initial_frame_interval_seconds=1.0, initial_temperature_unit=TEMPERATURE_UNIT_CELSIUS, video_mode=False, parent=None, initial_row_settings=None):
@@ -21,7 +21,7 @@ def __init__(self, main_window, initial_path, initial_reset_temperature=None, in
 
 ### `evaluate_image_timestamp_test`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dialogs.py#L1090)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_dialogs.py#L1090)
 
 ```python
 def evaluate_image_timestamp_test(self):
@@ -29,7 +29,7 @@ def evaluate_image_timestamp_test(self):
 
 ### `accept`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dialogs.py#L1141)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_dialogs.py#L1141)
 
 ```python
 def accept(self):
@@ -37,7 +37,7 @@ def accept(self):
 
 ### `get_values`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_dialogs.py#L1188)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_dialogs.py#L1188)
 
 ```python
 def get_values(self):

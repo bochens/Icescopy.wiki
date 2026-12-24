@@ -3,7 +3,7 @@
 
 Frame differencing and event detection from the spatial standard deviation of pixel changes.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_optical_onset.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_optical_onset.py) | [API index](API-Reference)
 
 Each tracked circle has its own reference history. The score uses pixels shared with all reference frames, aligned by their offsets from the circle center. The first crossing is reported once enough consecutive scores exceed the threshold.
 
@@ -19,7 +19,7 @@ Each tracked circle has its own reference history. The score uses pixels shared 
 
 ### `optical_event_indexes`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_optical_onset.py#L101)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_optical_onset.py#L101)
 
 ```python
 def optical_event_indexes(scores, settings):

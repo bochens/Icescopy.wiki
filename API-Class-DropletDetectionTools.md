@@ -3,7 +3,7 @@
 
 Owns the detection action, model configuration, worker, and result insertion.
 
-[Module](API-Module-icescopy-droplet-tools) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_tools.py#L84) | [API index](API-Reference)
+[Module](API-Module-icescopy-droplet-tools) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_tools.py#L84) | [API index](API-Reference)
 
 **Bases:** `QObject`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `install_menu`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_tools.py#L97)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_tools.py#L97)
 
 ```python
 def install_menu(self, analysis_menu):
@@ -23,7 +23,7 @@ def install_menu(self, analysis_menu):
 
 ### `snapshot_current_frame`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_tools.py#L145)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_tools.py#L145)
 
 ```python
 def snapshot_current_frame(self):
@@ -31,7 +31,7 @@ def snapshot_current_frame(self):
 
 ### `start_detection`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_tools.py#L170)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_tools.py#L170)
 
 ```python
 def start_detection(self):
@@ -39,7 +39,7 @@ def start_detection(self):
 
 ### `cancel_detection`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_tools.py#L208)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_tools.py#L208)
 
 ```python
 def cancel_detection(self):
@@ -47,7 +47,7 @@ def cancel_detection(self):
 
 ### `add_results`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_tools.py#L258)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_tools.py#L258)
 
 ```python
 def add_results(self, snapshot, results):

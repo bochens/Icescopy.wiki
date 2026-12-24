@@ -3,7 +3,7 @@
 
 Tracks the chosen freeze event and cooling cycle and performs explicit event navigation.
 
-[Module](API-Module-icescopy-event-navigation) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_event_navigation.py#L78) | [API index](API-Reference)
+[Module](API-Module-icescopy-event-navigation) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_event_navigation.py#L78) | [API index](API-Reference)
 
 **Bases:** `QWidget`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_event_navigation.py#L81)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_event_navigation.py#L81)
 
 ```python
 def __init__(self, main_window, parent=None):
@@ -23,7 +23,7 @@ def __init__(self, main_window, parent=None):
 
 ### `refresh`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_event_navigation.py#L124)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_event_navigation.py#L124)
 
 ```python
 def refresh(self):
@@ -31,7 +31,7 @@ def refresh(self):
 
 ### `selected_frame`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_event_navigation.py#L208)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_event_navigation.py#L208)
 
 ```python
 def selected_frame(self):
@@ -39,7 +39,7 @@ def selected_frame(self):
 
 ### `remember_target`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_event_navigation.py#L212)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_event_navigation.py#L212)
 
 ```python
 def remember_target(self):
@@ -47,7 +47,7 @@ def remember_target(self):
 
 ### `action_context`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_event_navigation.py#L219)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_event_navigation.py#L219)
 
 ```python
 def action_context(self):
@@ -55,7 +55,7 @@ def action_context(self):
 
 ### `step_from_button`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_event_navigation.py#L231)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_event_navigation.py#L231)
 
 ```python
 def step_from_button(self, direction):
@@ -63,7 +63,7 @@ def step_from_button(self, direction):
 
 ### `activate_from_combo`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_event_navigation.py#L236)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_event_navigation.py#L236)
 
 ```python
 def activate_from_combo(self, index):
@@ -71,7 +71,7 @@ def activate_from_combo(self, index):
 
 ### `activate_event`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_event_navigation.py#L243)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_event_navigation.py#L243)
 
 ```python
 def activate_event(self, index):
@@ -79,7 +79,7 @@ def activate_event(self, index):
 
 ### `step_event`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_event_navigation.py#L251)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_event_navigation.py#L251)
 
 ```python
 def step_event(self, direction):
@@ -87,7 +87,7 @@ def step_event(self, direction):
 
 ### `navigate`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_event_navigation.py#L255)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_event_navigation.py#L255)
 
 ```python
 def navigate(self, frame):

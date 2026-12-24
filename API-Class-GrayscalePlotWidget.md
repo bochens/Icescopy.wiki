@@ -3,7 +3,7 @@
 
 Displays selected measurements, the detection signal, recorded marks, proposed marks and the current frame.
 
-[Module](API-Module-icescopy-plot) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_plot.py#L85) | [API index](API-Reference)
+[Module](API-Module-icescopy-plot) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_plot.py#L85) | [API index](API-Reference)
 
 **Bases:** `QWidget`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `update_plot_data`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_plot.py#L231)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_plot.py#L231)
 
 ```python
 def update_plot_data(self, grayscale_headers, grayscale_rows, freeze_rows, cell_ids, current_image_index=None, head_extend_points=0, tail_extend_points=0, convolution_half_window_points=0, convolution_ramp_points=0, timeseries_palette='bright', timeseries_line_width=2.0, convolution_line_width=1.0, freeze_line_color=(220, 20, 60, 180), freeze_line_width=1.0, current_frame_color=(255, 204, 0, 170), current_frame_width=1.5, current_image_name=None, analysis_finder=None, batch=None):
@@ -23,7 +23,7 @@ def update_plot_data(self, grayscale_headers, grayscale_rows, freeze_rows, cell_
 
 ### `set_current_image_index`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_plot.py#L364)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_plot.py#L364)
 
 ```python
 def set_current_image_index(self, current_image_index, current_image_name=None, force=False):
@@ -31,7 +31,7 @@ def set_current_image_index(self, current_image_index, current_image_name=None, 
 
 ### `set_proposed_marks`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_plot.py#L939)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_plot.py#L955)
 
 ```python
 def set_proposed_marks(self, proposals, color):
@@ -39,7 +39,7 @@ def set_proposed_marks(self, proposals, color):
 
 ### `update_freeze_rows`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_plot.py#L915)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_plot.py#L916)
 
 ```python
 def update_freeze_rows(self, freeze_rows):
@@ -47,7 +47,7 @@ def update_freeze_rows(self, freeze_rows):
 
 ### `invalidate_render_cache`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_plot.py#L226)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_plot.py#L226)
 
 ```python
 def invalidate_render_cache(self):
@@ -55,7 +55,7 @@ def invalidate_render_cache(self):
 
 ### `refresh_plot`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_plot.py#L957)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_plot.py#L973)
 
 ```python
 def refresh_plot(self, *, preserve_x=False):

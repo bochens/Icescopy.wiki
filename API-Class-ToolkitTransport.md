@@ -3,7 +3,7 @@
 
 Runs the toolkit process and exchanges newline-delimited JSON on a worker thread.
 
-[Module](API-Module-icescopy-inptk-client) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_client.py#L12) | [API index](API-Reference)
+[Module](API-Module-icescopy-inptk-client) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_client.py#L12) | [API index](API-Reference)
 
 **Bases:** `QObject`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `start`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_client.py#L28)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_client.py#L28)
 
 ```python
 def start(self, epoch, path):
@@ -23,7 +23,7 @@ def start(self, epoch, path):
 
 ### `send`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_client.py#L58)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_client.py#L58)
 
 ```python
 def send(self, epoch, body):
@@ -31,7 +31,7 @@ def send(self, epoch, body):
 
 ### `feed`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_client.py#L67)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_client.py#L67)
 
 ```python
 def feed(self, data):
@@ -39,7 +39,7 @@ def feed(self, data):
 
 ### `compute`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_client.py#L89)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_client.py#L89)
 
 ```python
 def compute(self, epoch, ident, function):
@@ -47,7 +47,7 @@ def compute(self, epoch, ident, function):
 
 ### `close`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_client.py#L97)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_client.py#L97)
 
 ```python
 def close(self):

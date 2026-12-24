@@ -3,7 +3,7 @@
 
 Freeze Finding controls and background preview scheduling.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_finder_panel.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_finder_panel.py) | [API index](API-Reference)
 
 The dock and Preferences share the same method names, field ranges and units. The dock prepares a preview for the current recording and requests a selected-cell or full run only when the user applies the settings.
 
@@ -13,5 +13,5 @@ The dock and Preferences share the same method names, field ranges and units. Th
 | --- | --- |
 | [`FinderScrollArea`](API-Class-FinderScrollArea) | Rearranges the settings and plot as the dock width changes. |
 | [`FinderMethodPicker`](API-Class-FinderMethodPicker) | Maps the method menu to the keys used in sessions and preferences. |
-| [`FinderFields`](API-Class-FinderFields) | Builds the shared method and onset refinement fields. |
+| [`FinderFields`](API-Class-FinderFields) | Builds the shared detection method and timing controls. |
 | [`FreezeFindingPanel`](API-Class-FreezeFindingPanel) | Connects the current settings, cell selection, plot and run buttons. |

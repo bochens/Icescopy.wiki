@@ -3,7 +3,7 @@
 
 Displays intensity histogram bins supplied by the image-edit workflow.
 
-[Module](API-Module-icescopy-image-edit) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_image_edit.py#L389) | [API index](API-Reference)
+[Module](API-Module-icescopy-image-edit) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_image_edit.py#L389) | [API index](API-Reference)
 
 **Bases:** `QWidget`.
 
@@ -13,7 +13,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `clear_histogram`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_image_edit.py#L399)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_image_edit.py#L399)
 
 ```python
 def clear_histogram(self):
@@ -21,7 +21,7 @@ def clear_histogram(self):
 
 ### `set_histogram`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_image_edit.py#L406)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_image_edit.py#L406)
 
 ```python
 def set_histogram(self, histogram, *, overlay_histogram=None, scale_max=None, overlay_scale_max=None):

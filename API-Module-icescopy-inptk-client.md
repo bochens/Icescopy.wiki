@@ -3,7 +3,7 @@
 
 Communicates with a separately installed INP toolkit process through queued requests.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_client.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_client.py) | [API index](API-Reference)
 
 Starts the executable in serve mode and checks its advertised capabilities. Process I/O and JSON serialization run on a worker thread; callbacks return to the client thread. Request identifiers and connection generations keep replies associated with the operation that submitted them. Calculation code remains in the external toolkit.
 
@@ -18,7 +18,7 @@ Starts the executable in serve mode and checks its advertised capabilities. Proc
 
 ### `close_transport`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_client.py#L106)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_client.py#L106)
 
 ```python
 def close_transport(worker, thread):

@@ -3,7 +3,7 @@
 
 Recognize save-access failures and present retry/save-copy recovery choices.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_save_access.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_save_access.py) | [API index](API-Reference)
 
 The helper reports relevant operating-system errors to the caller; the caller still owns serialization, retry logic, and destination selection. Platform recovery text is tested separately from window-title rendering.
 
@@ -11,7 +11,7 @@ The helper reports relevant operating-system errors to the caller; the caller st
 
 ### `is_save_access_error`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_save_access.py#L19)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_save_access.py#L19)
 
 ```python
 def is_save_access_error(error):
@@ -19,7 +19,7 @@ def is_save_access_error(error):
 
 ### `prompt_save_access`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_save_access.py#L29)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_save_access.py#L29)
 
 ```python
 def prompt_save_access(parent, path, error, *, allow_save_as=False):

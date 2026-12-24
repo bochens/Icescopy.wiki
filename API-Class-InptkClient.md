@@ -3,7 +3,7 @@
 
 Queues toolkit requests and delivers results to the analysis window.
 
-[Module](API-Module-icescopy-inptk-client) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_client.py#L112) | [API index](API-Reference)
+[Module](API-Module-icescopy-inptk-client) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_client.py#L112) | [API index](API-Reference)
 
 **Bases:** `QObject`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `connect_executable`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_client.py#L163)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_client.py#L163)
 
 ```python
 def connect_executable(self, path):
@@ -23,7 +23,7 @@ def connect_executable(self, path):
 
 ### `supports_option`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_client.py#L156)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_client.py#L156)
 
 ```python
 def supports_option(self, command, flag):
@@ -31,7 +31,7 @@ def supports_option(self, command, flag):
 
 ### `request`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_client.py#L196)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_client.py#L196)
 
 ```python
 def request(self, args, callback, error=None):
@@ -39,7 +39,7 @@ def request(self, args, callback, error=None):
 
 ### `request_body`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_client.py#L199)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_client.py#L199)
 
 ```python
 def request_body(self, body, callback, error=None):
@@ -47,7 +47,7 @@ def request_body(self, body, callback, error=None):
 
 ### `compute`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_client.py#L214)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_client.py#L214)
 
 ```python
 def compute(self, function, callback, error=None):
@@ -55,7 +55,7 @@ def compute(self, function, callback, error=None):
 
 ### `request_wait`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_client.py#L274)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_client.py#L274)
 
 ```python
 def request_wait(self, args):
@@ -63,7 +63,7 @@ def request_wait(self, args):
 
 ### `compute_wait`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_client.py#L296)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_client.py#L296)
 
 ```python
 def compute_wait(self, function):
@@ -71,7 +71,7 @@ def compute_wait(self, function):
 
 ### `stop`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_client.py#L260)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_client.py#L260)
 
 ```python
 def stop(self):
@@ -79,7 +79,7 @@ def stop(self):
 
 ### `shutdown`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_client.py#L269)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_client.py#L269)
 
 ```python
 def shutdown(self):

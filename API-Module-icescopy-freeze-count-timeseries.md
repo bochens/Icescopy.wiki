@@ -3,7 +3,7 @@
 
 Build sample-group freeze counts matched to temperature records.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_freeze_count_timeseries.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_freeze_count_timeseries.py) | [API index](API-Reference)
 
 The mixin joins the window’s cell events and sample catalog with parsed temperature data. Import-specific builders share grouping, cycle, and temperature-calibration helpers. Counts are exported without blank correction, including each blank sample as an ordinary output group. Group identity is the sample ID, not the editable sample name. These builders are coupled to window state; the parsing module contains the independent file parsers.
 

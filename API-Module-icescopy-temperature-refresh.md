@@ -3,7 +3,7 @@
 
 Retains temperature-import inputs so freeze counts can be rebuilt after session edits.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_temperature_refresh.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_temperature_refresh.py) | [API index](API-Reference)
 
 Encodes parsed input records, arrays, and timestamps into session-compatible values. A refresh context records the importer, options, and frame identity. Rebuilding checks that the same frames remain in the same order, then calls the matching standard, .dat, TAMU, or PKU count builder.
 
@@ -11,7 +11,7 @@ Encodes parsed input records, arrays, and timestamps into session-compatible val
 
 ### `encode_temperature_input`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_temperature_refresh.py#L12)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_temperature_refresh.py#L12)
 
 ```python
 def encode_temperature_input(value):
@@ -19,7 +19,7 @@ def encode_temperature_input(value):
 
 ### `decode_temperature_input`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_temperature_refresh.py#L29)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_temperature_refresh.py#L29)
 
 ```python
 def decode_temperature_input(value):
@@ -27,7 +27,7 @@ def decode_temperature_input(value):
 
 ### `make_temperature_refresh_context`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_temperature_refresh.py#L42)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_temperature_refresh.py#L42)
 
 ```python
 def make_temperature_refresh_context(window, kind, parsed, options):
@@ -35,7 +35,7 @@ def make_temperature_refresh_context(window, kind, parsed, options):
 
 ### `rebuild_temperature_counts`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_temperature_refresh.py#L53)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_temperature_refresh.py#L53)
 
 ```python
 def rebuild_temperature_counts(window, context):

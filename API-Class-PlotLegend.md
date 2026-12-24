@@ -3,7 +3,7 @@
 
 Places a compact, scrollable legend at the top right of the plot viewport.
 
-[Module](API-Module-icescopy-inptk-plot) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_plot.py#L14) | [API index](API-Reference)
+[Module](API-Module-icescopy-inptk-plot) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_plot.py#L14) | [API index](API-Reference)
 
 **Bases:** `QGraphicsView`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `schedule`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_plot.py#L35)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_plot.py#L35)
 
 ```python
 def schedule(self):
@@ -23,7 +23,7 @@ def schedule(self):
 
 ### `place`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_plot.py#L50)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_plot.py#L50)
 
 ```python
 def place(self):

@@ -3,7 +3,7 @@
 
 Viewer input handling, analysis worker, and preference dialogs.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_aux.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_aux.py) | [API index](API-Reference)
 
 `Image_analysis_thread` measures circular regions and runs freeze detection. It emits progress and retains completed results for the window to install after the thread finishes. `PreferencesDialog` also edits the default sample-field schema. These responsibilities share a file for historical reasons.
 

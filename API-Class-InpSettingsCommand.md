@@ -3,7 +3,7 @@
 
 Restores before/after analysis choices through the panel's undo stack.
 
-[Module](API-Module-icescopy-inptk-panel) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_panel.py#L41) | [API index](API-Reference)
+[Module](API-Module-icescopy-inptk-panel) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_panel.py#L41) | [API index](API-Reference)
 
 **Bases:** `QUndoCommand`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `undo`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_panel.py#L47)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_panel.py#L47)
 
 ```python
 def undo(self):
@@ -23,7 +23,7 @@ def undo(self):
 
 ### `redo`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_panel.py#L50)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_panel.py#L50)
 
 ```python
 def redo(self):

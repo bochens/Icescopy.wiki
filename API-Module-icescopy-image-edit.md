@@ -3,7 +3,7 @@
 
 Shared image adjustments, rotated-crop geometry, and editing overlays.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_image_edit.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_image_edit.py) | [API index](API-Reference)
 
 The array adjustment path applies crop, exposure, then contrast. Display and measurement reuse these helpers so committed edits affect both. Transient crop previews and history are coordinated by the window. Original-image cell coordinates must be mapped through the crop transform for display and measurement; preserve the inverse mapping when translating pointer positions back to the source image.
 
@@ -19,7 +19,7 @@ The array adjustment path applies crop, exposure, then contrast. Display and mea
 
 ### `exposure_gain`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_image_edit.py#L18)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_image_edit.py#L18)
 
 ```python
 def exposure_gain(exposure_stops):
@@ -27,7 +27,7 @@ def exposure_gain(exposure_stops):
 
 ### `contrast_gain`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_image_edit.py#L22)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_image_edit.py#L22)
 
 ```python
 def contrast_gain(contrast_percent):
@@ -35,7 +35,7 @@ def contrast_gain(contrast_percent):
 
 ### `normalize_rotated_crop_state`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_image_edit.py#L131)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_image_edit.py#L131)
 
 ```python
 def normalize_rotated_crop_state(image_width, image_height, crop_state=None):
@@ -43,7 +43,7 @@ def normalize_rotated_crop_state(image_width, image_height, crop_state=None):
 
 ### `build_rotated_crop_affine`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_image_edit.py#L191)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_image_edit.py#L191)
 
 ```python
 def build_rotated_crop_affine(image_width, image_height, crop_state=None):
@@ -51,7 +51,7 @@ def build_rotated_crop_affine(image_width, image_height, crop_state=None):
 
 ### `apply_affine_to_point`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_image_edit.py#L205)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_image_edit.py#L205)
 
 ```python
 def apply_affine_to_point(matrix, x_value, y_value):
@@ -59,7 +59,7 @@ def apply_affine_to_point(matrix, x_value, y_value):
 
 ### `invert_affine_matrix`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_image_edit.py#L210)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_image_edit.py#L210)
 
 ```python
 def invert_affine_matrix(matrix):
@@ -67,7 +67,7 @@ def invert_affine_matrix(matrix):
 
 ### `apply_image_adjustments_to_uint8`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_image_edit.py#L315)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_image_edit.py#L315)
 
 ```python
 def apply_image_adjustments_to_uint8(image_array, exposure_stops=0.0, contrast_percent=0.0, crop_state=None, apply_crop=True):
@@ -75,7 +75,7 @@ def apply_image_adjustments_to_uint8(image_array, exposure_stops=0.0, contrast_p
 
 ### `apply_image_adjustments_to_qimage`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_image_edit.py#L332)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_image_edit.py#L332)
 
 ```python
 def apply_image_adjustments_to_qimage(q_image, exposure_stops=0.0, contrast_percent=0.0, crop_state=None, apply_crop=True):
@@ -83,7 +83,7 @@ def apply_image_adjustments_to_qimage(q_image, exposure_stops=0.0, contrast_perc
 
 ### `qimage_to_grayscale_array`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_image_edit.py#L360)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_image_edit.py#L360)
 
 ```python
 def qimage_to_grayscale_array(q_image):
@@ -91,7 +91,7 @@ def qimage_to_grayscale_array(q_image):
 
 ### `compute_histogram_bins`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_image_edit.py#L376)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_image_edit.py#L376)
 
 ```python
 def compute_histogram_bins(image_gray, bin_count=IMAGE_EDIT_HISTOGRAM_BIN_COUNT):

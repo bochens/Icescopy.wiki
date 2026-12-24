@@ -3,7 +3,7 @@
 
 Undo/redo command for image ordering and linked session state.
 
-[Module](API-Module-icescopy-session) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_session.py#L89) | [API index](API-Reference)
+[Module](API-Module-icescopy-session) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_session.py#L89) | [API index](API-Reference)
 
 **Bases:** `QUndoCommand`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_session.py#L90)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_session.py#L90)
 
 ```python
 def __init__(self, main_window, text, before_state, after_state):
@@ -23,7 +23,7 @@ def __init__(self, main_window, text, before_state, after_state):
 
 ### `undo`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_session.py#L97)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_session.py#L97)
 
 ```python
 def undo(self):
@@ -31,7 +31,7 @@ def undo(self):
 
 ### `redo`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_session.py#L100)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_session.py#L100)
 
 ```python
 def redo(self):

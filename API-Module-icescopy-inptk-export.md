@@ -3,7 +3,7 @@
 
 Arranges toolkit concentration and frozen-fraction tables for Icescopy CSV exports.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_export.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_export.py) | [API index](API-Reference)
 
 Concentration exports use the returned cumulative tables without resampling, with temperature rows and concentration plus lower/upper bounds for each curve. Missing values become empty cells. Frozen-fraction export can follow the toolkit's selected observations. File writing refuses to overwrite an existing path.
 
@@ -11,7 +11,7 @@ Concentration exports use the returned cumulative tables without resampling, wit
 
 ### `concentration_csv`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_export.py#L14)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_export.py#L14)
 
 ```python
 def concentration_csv(tables, curves):
@@ -19,7 +19,7 @@ def concentration_csv(tables, curves):
 
 ### `frozen_fraction_csv`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_export.py#L60)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_export.py#L60)
 
 ```python
 def frozen_fraction_csv(table, choices, selected=None):
@@ -27,7 +27,7 @@ def frozen_fraction_csv(table, choices, selected=None):
 
 ### `write_csv`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_export.py#L96)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_export.py#L96)
 
 ```python
 def write_csv(path, headers, rows):

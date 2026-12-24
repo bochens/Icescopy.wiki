@@ -3,7 +3,7 @@
 
 Connects neural droplet detection to the toolbar, frame state, and cell history.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_tools.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_tools.py) | [API index](API-Reference)
 
 Copies original frame pixels and circle geometry before starting a worker. When detection finishes, checks that the source and cell state still match the snapshot, filters proposed circles, and inserts the accepted cells as one undoable edit.
 
@@ -19,7 +19,7 @@ Copies original frame pixels and circle geometry before starting a worker. When 
 
 ### `qimage_to_rgb`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_tools.py#L15)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_tools.py#L15)
 
 ```python
 def qimage_to_rgb(image):

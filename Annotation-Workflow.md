@@ -99,7 +99,7 @@ Use Grid Tool for a regular array of wells or droplets. A grid uses the layout y
 6. Inspect circles at the edges and center. Click **Apply** or press **Enter** only when the layout fits.
 7. Press **A** and check the resulting numbered cells.
 
-![Pinned grid preview over wells with placement controls and Apply button](https://raw.githubusercontent.com/bochens/Icescopy/628b9684c31135de15de4c135197e2e4dec6927f/resources/readme/2026-10-01-workflow/grid-annotation.png)
+![Pinned grid preview over wells with placement controls and Apply button](https://raw.githubusercontent.com/bochens/Icescopy/f62347e537c79f96da3c4cd4f4591243f64e2efb/resources/readme/2026-10-01-workflow/grid-annotation.png)
 
 *Colorado State University Ice Spectrometer. Red circles have already been placed. The blue grid previews the next group of wells.*
 
@@ -214,9 +214,9 @@ After analysis:
 3. Go to its freeze frame and use **Show Two Images** for the previous/current pair, or **Show Three Images** for previous/current/next.
 4. Compare the solid brightness line with the images. The dashed curve shows the selected method’s detection signal. Drag the yellow marker to inspect a different frame.
 
-![Cell 36 across three linked frames with the Freeze Finding plot and difference thumbnails](https://raw.githubusercontent.com/bochens/Icescopy/628b9684c31135de15de4c135197e2e4dec6927f/resources/readme/2026-12-18-freeze-finding/linked-frames.png)
+![Cell 36 across three linked frames with the Freeze Finding plot and difference thumbnails](https://raw.githubusercontent.com/bochens/Icescopy/f62347e537c79f96da3c4cd4f4591243f64e2efb/resources/readme/2026-12-18-freeze-finding/linked-frames.png)
 
-*In this [NC State example](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/resources/readme/2026-12-18-freeze-finding/README.md), the blue outline identifies the selected cell in the Current pane. The yellow number below the thumbnails identifies the displayed frame.*
+*In this [NC State example](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/resources/readme/2026-12-18-freeze-finding/README.md), the blue outline identifies the selected cell in the Current pane. The yellow number below the thumbnails identifies the displayed frame.*
 
 Use **Show One Image** to return to a single frame. Selection and editing stay on the current image. For navigation and the **Freeze frame only** list filter, see [Loading and Reviewing Frames](Loading-and-Reviewing-Frames).
 

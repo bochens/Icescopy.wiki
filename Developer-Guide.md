@@ -4,7 +4,7 @@ Use this guide to set up a checkout, find the code for a change, and choose chec
 
 ## Set up and run
 
-[pyproject.toml](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/pyproject.toml) requires Python 3.11 or newer. The conda file creates a Python 3.11 environment and installs the project in editable mode, so source edits are used without reinstalling each time:
+[pyproject.toml](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/pyproject.toml) requires Python 3.11 or newer. The conda file creates a Python 3.11 environment and installs the project in editable mode, so source edits are used without reinstalling each time:
 
 ```sh
 conda env create -f environment.yml
@@ -80,16 +80,16 @@ In PowerShell, set `$env:QT_QPA_PLATFORM = 'offscreen'` first and run the `pytho
 
 | Area | Useful tests |
 | --- | --- |
-| Sources, clip mapping, timing/ranges | [test_frame_source.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tests/test_frame_source.py) |
-| Circular measurement and worker failure | [test_roi_mean.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tests/test_roi_mean.py) |
-| Freeze detection and refinement | [test_freeze_finder_padding.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tests/test_freeze_finder_padding.py), [test_optical_onset.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tests/test_optical_onset.py) |
-| Preview, selected reruns and session history | [test_preferences_dialog.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tests/test_preferences_dialog.py), [test_session_changes.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tests/test_session_changes.py) |
-| Temperature/count logic | [test_freeze_count_timeseries_logic.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tests/test_freeze_count_timeseries_logic.py), [test_session_io.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tests/test_session_io.py) |
-| Cell interaction/timeline | [test_cell_controller.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tests/test_cell_controller.py), [test_frame_slider.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tests/test_frame_slider.py) |
-| Plot and tool/view synchronization | [test_grayscale_plot_widget.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tests/test_grayscale_plot_widget.py), [test_toolbar_modes.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tests/test_toolbar_modes.py) |
-| Sample schema/catalog | [test_sample_metadata.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tests/test_sample_metadata.py) |
-| Save/restore/recovery | [test_session_io.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tests/test_session_io.py), [test_save_access_integration.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tests/test_save_access_integration.py) |
-| Preferences | [test_preferences_loading.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tests/test_preferences_loading.py), [test_preferences_dialog.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tests/test_preferences_dialog.py), [test_preferences_application.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tests/test_preferences_application.py), [test_paths.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tests/test_paths.py) |
+| Sources, clip mapping, timing/ranges | [test_frame_source.py](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/tests/test_frame_source.py) |
+| Circular measurement and worker failure | [test_roi_mean.py](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/tests/test_roi_mean.py) |
+| Freeze detection and refinement | [test_freeze_finder_padding.py](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/tests/test_freeze_finder_padding.py), [test_optical_onset.py](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/tests/test_optical_onset.py) |
+| Preview, selected reruns and session history | [test_preferences_dialog.py](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/tests/test_preferences_dialog.py), [test_session_changes.py](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/tests/test_session_changes.py) |
+| Temperature/count logic | [test_freeze_count_timeseries_logic.py](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/tests/test_freeze_count_timeseries_logic.py), [test_session_io.py](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/tests/test_session_io.py) |
+| Cell interaction/timeline | [test_cell_controller.py](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/tests/test_cell_controller.py), [test_frame_slider.py](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/tests/test_frame_slider.py) |
+| Plot and tool/view synchronization | [test_grayscale_plot_widget.py](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/tests/test_grayscale_plot_widget.py), [test_toolbar_modes.py](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/tests/test_toolbar_modes.py) |
+| Sample schema/catalog | [test_sample_metadata.py](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/tests/test_sample_metadata.py) |
+| Save/restore/recovery | [test_session_io.py](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/tests/test_session_io.py), [test_save_access_integration.py](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/tests/test_save_access_integration.py) |
+| Preferences | [test_preferences_loading.py](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/tests/test_preferences_loading.py), [test_preferences_dialog.py](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/tests/test_preferences_dialog.py), [test_preferences_application.py](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/tests/test_preferences_application.py), [test_paths.py](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/tests/test_paths.py) |
 
 Broaden to the full suite for changes across these boundaries or release preparation:
 
@@ -102,7 +102,7 @@ The dependency check confirms PyAV can import; it does not exercise seeking, tim
 
 ## Maintain the documentation
 
-API explanations and selected entry points are curated in [tools/api_reference.json](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/tools/api_reference.json). The updater reads Python syntax for current declarations and source locations without importing Qt or inventing descriptions from attribute names.
+API explanations and selected entry points are curated in [tools/api_reference.json](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/tools/api_reference.json). The updater reads Python syntax for current declarations and source locations without importing Qt or inventing descriptions from attribute names.
 
 ```sh
 python tools/update_api_reference.py
@@ -114,12 +114,12 @@ python tools/wiki_docs.py check
 
 ## Build a release artifact
 
-Build the intended commit in a separate source snapshot or checkout to preserve older `build/` and `dist/` outputs. [icescopy_version.py](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_version.py) supplies the Python package and macOS bundle version. The Windows installer receives its version separately and must use the intended matching value.
+Build the intended commit in a separate source snapshot or checkout to preserve older `build/` and `dist/` outputs. [icescopy_version.py](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_version.py) supplies the Python package and macOS bundle version. The Windows installer receives its version separately and must use the intended matching value.
 
 | Platform | Build inputs | Instructions |
 | --- | --- | --- |
-| macOS Apple Silicon | [Icescopy.spec](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/Icescopy.spec) | [macOS packaging](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/packaging/macos/README.md) |
-| Windows x64 | [Icescopy.windows.spec](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/Icescopy.windows.spec), [Inno Setup script](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/packaging/windows/Icescopy.iss) | [Windows packaging](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/packaging/windows/README.md) |
+| macOS Apple Silicon | [Icescopy.spec](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/Icescopy.spec) | [macOS packaging](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/packaging/macos/README.md) |
+| Windows x64 | [Icescopy.windows.spec](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/Icescopy.windows.spec), [Inno Setup script](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/packaging/windows/Icescopy.iss) | [Windows packaging](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/packaging/windows/README.md) |
 
 Inside that isolated checkout/environment:
 

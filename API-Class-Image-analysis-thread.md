@@ -3,7 +3,7 @@
 
 Measures per-frame circular regions and builds grayscale and freeze-event tables in a Qt worker thread.
 
-[Module](API-Module-icescopy-aux) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_aux.py#L380) | [API index](API-Reference)
+[Module](API-Module-icescopy-aux) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_aux.py#L382) | [API index](API-Reference)
 
 **Bases:** `QThread`.
 
@@ -15,15 +15,15 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_aux.py#L385)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_aux.py#L387)
 
 ```python
-def __init__(self, filePath, imagePaths, imageNames, list_of_cell_items, image_edit_exposure=0.0, image_edit_contrast=0.0, image_edit_uniform_exposure_offsets=None, image_edit_crop_state=None, freeze_finder_width=DEFAULT_FREEZE_FINDER_WIDTH, freeze_finder_prominence=DEFAULT_FREEZE_FINDER_PROMINENCE, freeze_finder_head_extend_points=DEFAULT_FREEZE_FINDER_HEAD_EXTEND_POINTS, freeze_finder_tail_extend_points=DEFAULT_FREEZE_FINDER_TAIL_EXTEND_POINTS, convolution_half_window_points=DEFAULT_CONVOLUTION_HALF_WINDOW_POINTS, convolution_ramp_points=DEFAULT_CONVOLUTION_RAMP_POINTS, freeze_finder_detect_brightening=DEFAULT_FREEZE_FINDER_DETECT_BRIGHTENING, video_grayscale_mode=DEFAULT_VIDEO_GRAYSCALE_MODE, frame_source=None, analysis_frame_ranges=None, optical_settings=None, onset_mode=DEFAULT_ONSET_MODE, onset_percent=DEFAULT_ONSET_PERCENT):
+def __init__(self, filePath, imagePaths, imageNames, list_of_cell_items, image_edit_exposure=0.0, image_edit_contrast=0.0, image_edit_uniform_exposure_offsets=None, image_edit_crop_state=None, freeze_finder_width=DEFAULT_FREEZE_FINDER_WIDTH, freeze_finder_prominence=DEFAULT_FREEZE_FINDER_PROMINENCE, freeze_finder_head_extend_points=DEFAULT_FREEZE_FINDER_HEAD_EXTEND_POINTS, freeze_finder_tail_extend_points=DEFAULT_FREEZE_FINDER_TAIL_EXTEND_POINTS, convolution_half_window_points=DEFAULT_CONVOLUTION_HALF_WINDOW_POINTS, convolution_ramp_points=DEFAULT_CONVOLUTION_RAMP_POINTS, freeze_finder_detect_brightening=DEFAULT_FREEZE_FINDER_DETECT_BRIGHTENING, video_grayscale_mode=DEFAULT_VIDEO_GRAYSCALE_MODE, frame_source=None, analysis_frame_ranges=None, optical_settings=None, onset_mode=DEFAULT_ONSET_MODE, onset_percent=DEFAULT_ONSET_PERCENT, acquisition_times=None, cycle_ids=None, baseline_start_frames=DEFAULT_BASELINE_START_FRAMES, baseline_end_frames=DEFAULT_BASELINE_END_FRAMES):
 ```
 
 ### `run`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_aux.py#L451)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_aux.py#L462)
 
 ```python
 def run(self):
@@ -31,7 +31,7 @@ def run(self):
 
 ### `gray_scale_mean_from_array`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_aux.py#L722)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_aux.py#L740)
 
 ```python
 def gray_scale_mean_from_array(self, frame_index, image_gray, circle_pixel_positions, circle_sizes, trackers=None, score_row=None):

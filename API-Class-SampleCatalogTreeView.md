@@ -3,7 +3,7 @@
 
 Customizes the catalog tree’s branch drawing.
 
-[Module](API-Module-icescopy-sample-catalog) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_catalog.py#L498) | [API index](API-Reference)
+[Module](API-Module-icescopy-sample-catalog) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_sample_catalog.py#L498) | [API index](API-Reference)
 
 **Bases:** `QTreeView`.
 
@@ -13,7 +13,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `drawBranches`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_sample_catalog.py#L499)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_sample_catalog.py#L499)
 
 ```python
 def drawBranches(self, painter, rect, index):

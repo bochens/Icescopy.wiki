@@ -3,7 +3,7 @@
 
 Identifies one saved annotated frame and its circles.
 
-[Module](API-Module-icescopy-droplet-training-io) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_training_io.py#L34) | [API index](API-Reference)
+[Module](API-Module-icescopy-droplet-training-io) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_training_io.py#L34) | [API index](API-Reference)
 
 **Bases:** `object`.
 
@@ -25,7 +25,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `label`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_training_io.py#L40)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_training_io.py#L40)
 
 ```python
 @property

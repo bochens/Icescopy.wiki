@@ -36,7 +36,7 @@ To create an empty catalog entry first, open **Edit → Sample Catalog Manager**
 4. Set **Sample type** to `air`, `soil`, `other`, or `water blank` as appropriate. This controls which type-specific fields are editable.
 5. Save the session and inspect the metadata rows in a fresh freeze-count export.
 
-![Six color-coded sample groups and an expanded Sample Catalog entry](https://raw.githubusercontent.com/bochens/Icescopy/628b9684c31135de15de4c135197e2e4dec6927f/resources/readme/2026-10-01-workflow/sample-assignment.png)
+![Six color-coded sample groups and an expanded Sample Catalog entry](https://raw.githubusercontent.com/bochens/Icescopy/f62347e537c79f96da3c4cd4f4591243f64e2efb/resources/readme/2026-10-01-workflow/sample-assignment.png)
 
 *Colorado State University Ice Spectrometer. The cell labels identify sample groups. The sample metadata shown here is illustrative.*
 

@@ -3,7 +3,7 @@
 
 Separate previous, current, and next frame panes with synchronized pan and zoom.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py) | [API index](API-Reference)
 
 The current pane retains the application's annotation scene. Neighboring panes own separate scenes for rendered frame images, read-only cells at each frame's stored or interpolated positions, and shared image-edit overlays. All panes use image-local coordinates and the same view transform and center. The Cells list also reports completed user selections so optional frame navigation and centering wait until the interaction ends. The window supplies rendered pixmaps and coordinates image edits; this module does not decode frames or own a second session state.
 

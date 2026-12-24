@@ -3,7 +3,7 @@
 
 Manages the analysis window and its current inputs, choices, and results.
 
-[Module](API-Module-icescopy-inptk-panel) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_panel.py#L113) | [API index](API-Reference)
+[Module](API-Module-icescopy-inptk-panel) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_panel.py#L113) | [API index](API-Reference)
 
 **Bases:** `QWidget`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `show_analysis`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_panel.py#L195)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_panel.py#L195)
 
 ```python
 def show_analysis(self):
@@ -23,7 +23,7 @@ def show_analysis(self):
 
 ### `refresh_preview`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_panel.py#L1757)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_panel.py#L1757)
 
 ```python
 def refresh_preview(self, _checked=False, after=None):
@@ -31,7 +31,7 @@ def refresh_preview(self, _checked=False, after=None):
 
 ### `recalculate`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_panel.py#L1853)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_panel.py#L1853)
 
 ```python
 def recalculate(self):
@@ -39,7 +39,7 @@ def recalculate(self):
 
 ### `suggest_ranges`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_panel.py#L1865)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_panel.py#L1865)
 
 ```python
 def suggest_ranges(self):
@@ -47,7 +47,7 @@ def suggest_ranges(self):
 
 ### `draw`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_panel.py#L2375)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_panel.py#L2375)
 
 ```python
 def draw(self, *_):
@@ -55,7 +55,7 @@ def draw(self, *_):
 
 ### `prepare_session_save`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_panel.py#L2598)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_panel.py#L2598)
 
 ```python
 def prepare_session_save(self, *, require_native=False):
@@ -63,7 +63,7 @@ def prepare_session_save(self, *, require_native=False):
 
 ### `session_state`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_panel.py#L2847)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_panel.py#L2847)
 
 ```python
 def session_state(self):
@@ -71,7 +71,7 @@ def session_state(self):
 
 ### `restore_session`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_panel.py#L2853)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_panel.py#L2853)
 
 ```python
 def restore_session(self, state):
@@ -79,7 +79,7 @@ def restore_session(self, state):
 
 ### `export_result`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_panel.py#L2658)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_panel.py#L2658)
 
 ```python
 def export_result(self):
@@ -87,7 +87,7 @@ def export_result(self):
 
 ### `export_csv`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_panel.py#L2733)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_panel.py#L2733)
 
 ```python
 def export_csv(self, kind='cumulative'):
@@ -95,7 +95,7 @@ def export_csv(self, kind='cumulative'):
 
 ### `shutdown`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_panel.py#L2885)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_panel.py#L2885)
 
 ```python
 def shutdown(self):

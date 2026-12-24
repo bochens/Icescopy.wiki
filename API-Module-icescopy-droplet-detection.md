@@ -3,7 +3,7 @@
 
 Trains and runs a random-forest detector from marked droplet circles.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_detection.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_detection.py) | [API index](API-Reference)
 
 Builds image features and training labels from complete circle annotations, augments images and circles together, and trains with scikit-learn. The detector reads validated numeric trees from JSON and predicts new circles with NumPy and OpenCV. This model format is separate from the neural detector's ONNX bundles.
 
@@ -19,7 +19,7 @@ Builds image features and training labels from complete circle annotations, augm
 
 ### `preprocess_image`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_detection.py#L74)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_detection.py#L74)
 
 ```python
 def preprocess_image(raw, color_order='RGB'):
@@ -27,7 +27,7 @@ def preprocess_image(raw, color_order='RGB'):
 
 ### `feature_field`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_detection.py#L109)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_detection.py#L109)
 
 ```python
 def feature_field(image, radius):
@@ -35,7 +35,7 @@ def feature_field(image, radius):
 
 ### `transform_circles`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_detection.py#L130)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_detection.py#L130)
 
 ```python
 def transform_circles(circles, matrix):
@@ -43,7 +43,7 @@ def transform_circles(circles, matrix):
 
 ### `training_labels`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_detection.py#L135)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_detection.py#L135)
 
 ```python
 def training_labels(circles, valid):
@@ -51,7 +51,7 @@ def training_labels(circles, valid):
 
 ### `fit_model`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_detection.py#L225)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_detection.py#L225)
 
 ```python
 def fit_model(scenes, progress=None, cancelled=None):
@@ -59,7 +59,7 @@ def fit_model(scenes, progress=None, cancelled=None):
 
 ### `validate_model`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_detection.py#L330)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_detection.py#L330)
 
 ```python
 def validate_model(model):
@@ -67,7 +67,7 @@ def validate_model(model):
 
 ### `save_model`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_detection.py#L367)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_detection.py#L367)
 
 ```python
 def save_model(model, path, overwrite=False):
@@ -75,7 +75,7 @@ def save_model(model, path, overwrite=False):
 
 ### `load_model`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_detection.py#L396)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_detection.py#L396)
 
 ```python
 def load_model(path):

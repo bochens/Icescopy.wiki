@@ -3,7 +3,7 @@
 
 Maps the method menu to the keys used in sessions and preferences.
 
-[Module](API-Module-icescopy-finder-panel) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_finder_panel.py#L47) | [API index](API-Reference)
+[Module](API-Module-icescopy-finder-panel) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_finder_panel.py#L47) | [API index](API-Reference)
 
 **Bases:** `QComboBox`.
 
@@ -13,7 +13,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `set_method`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_finder_panel.py#L58)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_finder_panel.py#L58)
 
 ```python
 def set_method(self, method):

@@ -3,7 +3,7 @@
 
 Reports completed Cells-list mouse and keyboard selections for optional frame navigation and centering.
 
-[Module](API-Module-icescopy-viewer) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L27) | [API index](API-Reference)
+[Module](API-Module-icescopy-viewer) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L27) | [API index](API-Reference)
 
 **Bases:** `QTreeWidget`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L30)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L30)
 
 ```python
 def __init__(self, main_window, parent=None):
@@ -23,7 +23,7 @@ def __init__(self, main_window, parent=None):
 
 ### `cancel_pending_selection_center`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L41)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L41)
 
 ```python
 def cancel_pending_selection_center(self):
@@ -31,7 +31,7 @@ def cancel_pending_selection_center(self):
 
 ### `moveCursor`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L44)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L44)
 
 ```python
 def moveCursor(self, action, modifiers):
@@ -39,7 +39,7 @@ def moveCursor(self, action, modifiers):
 
 ### `mousePressEvent`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L57)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L57)
 
 ```python
 def mousePressEvent(self, event):
@@ -47,7 +47,7 @@ def mousePressEvent(self, event):
 
 ### `mouseReleaseEvent`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L64)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L64)
 
 ```python
 def mouseReleaseEvent(self, event):
@@ -55,7 +55,7 @@ def mouseReleaseEvent(self, event):
 
 ### `keyPressEvent`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L74)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L74)
 
 ```python
 def keyPressEvent(self, event):
@@ -63,7 +63,7 @@ def keyPressEvent(self, event):
 
 ### `focusOutEvent`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L82)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L82)
 
 ```python
 def focusOutEvent(self, event):

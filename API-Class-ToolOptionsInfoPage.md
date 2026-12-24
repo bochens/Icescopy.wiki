@@ -3,7 +3,7 @@
 
 Displays a short tool-options message.
 
-[Module](API-Module-icescopy-tool-options) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_tool_options.py#L58) | [API index](API-Reference)
+[Module](API-Module-icescopy-tool-options) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_tool_options.py#L58) | [API index](API-Reference)
 
 **Bases:** `QWidget`.
 
@@ -13,7 +13,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_tool_options.py#L59)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_tool_options.py#L59)
 
 ```python
 def __init__(self, parent=None, content_width=TOOL_OPTIONS_CONTENT_WIDTH):
@@ -21,7 +21,7 @@ def __init__(self, parent=None, content_width=TOOL_OPTIONS_CONTENT_WIDTH):
 
 ### `set_message`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_tool_options.py#L94)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_tool_options.py#L94)
 
 ```python
 def set_message(self, text):

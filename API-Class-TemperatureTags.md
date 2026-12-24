@@ -3,7 +3,7 @@
 
 Draws and drags the active sample's temperature tags below the plot.
 
-[Module](API-Module-icescopy-inptk-plot) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_plot.py#L67) | [API index](API-Reference)
+[Module](API-Module-icescopy-inptk-plot) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_plot.py#L67) | [API index](API-Reference)
 
 **Bases:** `QWidget`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `set_entries`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_plot.py#L93)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_plot.py#L93)
 
 ```python
 def set_entries(self, entries, *, locked=()):
@@ -23,7 +23,7 @@ def set_entries(self, entries, *, locked=()):
 
 ### `plot_x`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_plot.py#L100)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_plot.py#L100)
 
 ```python
 def plot_x(self, temperature):
@@ -31,7 +31,7 @@ def plot_x(self, temperature):
 
 ### `temperature_at`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_plot.py#L105)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_plot.py#L105)
 
 ```python
 def temperature_at(self, x):

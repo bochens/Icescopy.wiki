@@ -28,7 +28,7 @@ The module inventory follows `pyproject.toml`. Explanations are curated; declara
 | [`icescopy_frameslider`](API-Module-icescopy-frameslider) | Timeline navigation, zoom, and marker drawing. |
 | [`icescopy_freeze_count_timeseries`](API-Module-icescopy-freeze-count-timeseries) | Build sample-group freeze counts matched to temperature records. |
 | [`icescopy_freeze_cycles`](API-Module-icescopy-freeze-cycles) | Preserve and validate imported cooling-cycle assignments for freeze-event review. |
-| [`icescopy_freezfinder`](API-Module-icescopy-freezfinder) | Mean grayscale convolution, peak detection and optional onset refinement. |
+| [`icescopy_freezfinder`](API-Module-icescopy-freezfinder) | Mean grayscale convolution, peak timing and confirmed brightness crossings. |
 | [`icescopy_image_edit`](API-Module-icescopy-image-edit) | Shared image adjustments, rotated-crop geometry, and editing overlays. |
 | [`icescopy_optical_onset`](API-Module-icescopy-optical-onset) | Frame differencing and event detection from the spatial standard deviation of pixel changes. |
 | [`icescopy_paths`](API-Module-icescopy-paths) | Find and atomically save per-user preference files. |

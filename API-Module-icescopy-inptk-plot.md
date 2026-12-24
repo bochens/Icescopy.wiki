@@ -3,7 +3,7 @@
 
 Supplies axes, legends, and draggable temperature controls for INP plots.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_plot.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_plot.py) | [API index](API-Reference)
 
 Keeps plot geometry and mouse handling separate from the analysis window. Temperature tags map between screen positions and the plot axis and emit edits for the panel to apply. Axis limits depend on the displayed quantity and finite values; these helpers do not calculate concentrations.
 
@@ -21,7 +21,7 @@ Keeps plot geometry and mouse handling separate from the analysis window. Temper
 
 ### `axis_limits`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_plot.py#L222)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_plot.py#L222)
 
 ```python
 def axis_limits(quantity, x_values, y_values, totals=(), *, logarithmic=False):

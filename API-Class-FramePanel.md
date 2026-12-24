@@ -3,7 +3,7 @@
 
 Combines one frame's label, view, image, cell outlines, and image-edit overlays.
 
-[Module](API-Module-icescopy-viewer) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L278) | [API index](API-Reference)
+[Module](API-Module-icescopy-viewer) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L278) | [API index](API-Reference)
 
 **Bases:** `QWidget`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `__init__`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L281)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L281)
 
 ```python
 def __init__(self, role, view, *, current=False):
@@ -23,7 +23,7 @@ def __init__(self, role, view, *, current=False):
 
 ### `show_reference`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L311)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L311)
 
 ```python
 def show_reference(self, frame_index, pixmap, bounds, *, preview=False):
@@ -31,7 +31,7 @@ def show_reference(self, frame_index, pixmap, bounds, *, preview=False):
 
 ### `refresh_cells`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L342)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L342)
 
 ```python
 def refresh_cells(self, main_window):
@@ -39,7 +39,7 @@ def refresh_cells(self, main_window):
 
 ### `clear_cells`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L336)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L336)
 
 ```python
 def clear_cells(self):
@@ -47,7 +47,7 @@ def clear_cells(self):
 
 ### `clear`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_viewer.py#L377)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_viewer.py#L377)
 
 ```python
 def clear(self):

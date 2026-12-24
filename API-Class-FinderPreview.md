@@ -3,7 +3,7 @@
 
 Shows the selected histories, compares proposed and recorded events, and links the plot and thumbnails to the viewer.
 
-[Module](API-Module-icescopy-finder-preview) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_finder_preview.py#L126) | [API index](API-Reference)
+[Module](API-Module-icescopy-finder-preview) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_finder_preview.py#L126) | [API index](API-Reference)
 
 **Bases:** `QWidget`.
 
@@ -13,7 +13,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `refresh_cells`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_finder_preview.py#L298)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_finder_preview.py#L303)
 
 ```python
 def refresh_cells(self, window):
@@ -21,7 +21,7 @@ def refresh_cells(self, window):
 
 ### `show_signal`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_finder_preview.py#L458)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_finder_preview.py#L472)
 
 ```python
 def show_signal(self, window, *, optical, grayscale, mixed):
@@ -29,7 +29,7 @@ def show_signal(self, window, *, optical, grayscale, mixed):
 
 ### `request_frame`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_finder_preview.py#L328)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_finder_preview.py#L336)
 
 ```python
 def request_frame(self, index):
@@ -37,7 +37,7 @@ def request_frame(self, index):
 
 ### `update_strip`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_finder_preview.py#L273)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_finder_preview.py#L278)
 
 ```python
 def update_strip(self):

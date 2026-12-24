@@ -3,7 +3,7 @@
 
 Reads annotated frames and linked images from Icescopy sessions for detector training.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_training_io.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_training_io.py) | [API index](API-Reference)
 
 Reads bounded session JSON from the session archive and exposes saved current-frame and keyframe annotations. Resolves linked media relative to the session or a supplied relink folder, validates requested frames, and loads raw RGB pixels with their circles. Does not restore result CSV tables or modify the saved session.
 
@@ -19,7 +19,7 @@ Reads bounded session JSON from the session archive and exposes saved current-fr
 
 ### `load_training_session`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_training_io.py#L134)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_training_io.py#L134)
 
 ```python
 def load_training_session(path, *, max_state_bytes=MAX_SESSION_STATE_BYTES):
@@ -27,7 +27,7 @@ def load_training_session(path, *, max_state_bytes=MAX_SESSION_STATE_BYTES):
 
 ### `resolved_source_payload`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_training_io.py#L193)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_training_io.py#L193)
 
 ```python
 def resolved_source_payload(session):
@@ -35,7 +35,7 @@ def resolved_source_payload(session):
 
 ### `validate_training_sources`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_training_io.py#L203)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_training_io.py#L203)
 
 ```python
 def validate_training_sources(session, frame_indexes):
@@ -43,7 +43,7 @@ def validate_training_sources(session, frame_indexes):
 
 ### `load_training_scenes`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_droplet_training_io.py#L238)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_droplet_training_io.py#L238)
 
 ```python
 def load_training_scenes(session, frame_indexes, *, progress=None, cancelled=None):

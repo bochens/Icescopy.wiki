@@ -3,7 +3,7 @@
 
 Convert start/end markers into inclusive frame ranges.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_analysis_windows.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_analysis_windows.py) | [API index](API-Reference)
 
 Indexes are zero-based. With no markers, analysis covers the source. A leading end uses the first frame, a trailing start uses the last, consecutive starts keep the latest, and extra ends after a closed range are ignored. These ranges control both frame measurement and separate freeze searches.
 
@@ -11,7 +11,7 @@ Indexes are zero-based. With no markers, analysis covers the source. A leading e
 
 ### `normalize_analysis_marker_ranges`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_analysis_windows.py#L4)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_analysis_windows.py#L4)
 
 ```python
 def normalize_analysis_marker_ranges(start_frames, end_frames, frame_count):
@@ -19,7 +19,7 @@ def normalize_analysis_marker_ranges(start_frames, end_frames, frame_count):
 
 ### `frame_count_from_ranges`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_analysis_windows.py#L58)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_analysis_windows.py#L58)
 
 ```python
 def frame_count_from_ranges(frame_ranges):

@@ -3,7 +3,7 @@
 
 Handles operating-system file-open events and defers session opening until the main window is available.
 
-[Module](API-Module-Icescopy) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L181) | [API index](API-Reference)
+[Module](API-Module-Icescopy) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/Icescopy.py#L181) | [API index](API-Reference)
 
 **Bases:** `QApplication`.
 
@@ -13,7 +13,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `set_main_window`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L190)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/Icescopy.py#L190)
 
 ```python
 def set_main_window(self, main_window):
@@ -21,7 +21,7 @@ def set_main_window(self, main_window):
 
 ### `open_session_path`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L212)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/Icescopy.py#L212)
 
 ```python
 def open_session_path(self, file_path):
@@ -29,7 +29,7 @@ def open_session_path(self, file_path):
 
 ### `open_pending_session_paths`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L229)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/Icescopy.py#L229)
 
 ```python
 def open_pending_session_paths(self):

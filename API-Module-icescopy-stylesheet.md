@@ -3,6 +3,6 @@
 
 Shared Qt stylesheet strings for the application interface.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_stylesheet.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_stylesheet.py) | [API index](API-Reference)
 
 This module defines presentation values rather than callable services. Window code chooses the appropriate styles and refreshes affected controls; keep state-changing behavior out of stylesheet definitions.

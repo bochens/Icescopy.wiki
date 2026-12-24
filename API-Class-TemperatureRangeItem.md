@@ -3,7 +3,7 @@
 
 Allows temperature-boundary dragging while leaving the region interior available for plot navigation.
 
-[Module](API-Module-icescopy-inptk-plot) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_plot.py#L209) | [API index](API-Reference)
+[Module](API-Module-icescopy-inptk-plot) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_plot.py#L209) | [API index](API-Reference)
 
 **Bases:** `pg.LinearRegionItem`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `mouseDragEvent`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_plot.py#L212)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_plot.py#L212)
 
 ```python
 def mouseDragEvent(self, event):
@@ -23,7 +23,7 @@ def mouseDragEvent(self, event):
 
 ### `mouseClickEvent`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_plot.py#L215)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_plot.py#L215)
 
 ```python
 def mouseClickEvent(self, event):

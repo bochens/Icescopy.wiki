@@ -3,7 +3,7 @@
 
 Formats concentration ticks on a logarithmic plot axis.
 
-[Module](API-Module-icescopy-inptk-plot) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_plot.py#L189) | [API index](API-Reference)
+[Module](API-Module-icescopy-inptk-plot) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_plot.py#L189) | [API index](API-Reference)
 
 **Bases:** `pg.AxisItem`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `logTickValues`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_plot.py#L196)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_plot.py#L196)
 
 ```python
 def logTickValues(self, minVal, maxVal, size, stdTicks):
@@ -23,7 +23,7 @@ def logTickValues(self, minVal, maxVal, size, stdTicks):
 
 ### `logTickStrings`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_plot.py#L192)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_plot.py#L192)
 
 ```python
 def logTickStrings(self, values, scale, spacing):

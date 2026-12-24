@@ -3,7 +3,7 @@
 
 Default settings, method labels and validation of preference values.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_preferences.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_preferences.py) | [API index](API-Reference)
 
 The bundled preferences.xml supplies defaults. The keys in `FINDER_METHODS` and `ONSET_MODES` are stored independently of the labels shown in the menus.
 
@@ -11,7 +11,7 @@ The bundled preferences.xml supplies defaults. The keys in `FINDER_METHODS` and 
 
 ### `read_preference_values`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_preferences.py#L25)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_preferences.py#L24)
 
 ```python
 def read_preference_values(path):

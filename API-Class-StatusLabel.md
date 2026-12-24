@@ -3,6 +3,6 @@
 
 Shortens a Windows status label to fit the available width and shows its full text on hover.
 
-[Module](API-Module-Icescopy) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L159) | [API index](API-Reference)
+[Module](API-Module-Icescopy) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/Icescopy.py#L159) | [API index](API-Reference)
 
 **Bases:** `QLabel`.

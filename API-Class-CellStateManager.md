@@ -3,7 +3,7 @@
 
 Keeps cell IDs, saved records, keyframes, and result-table labels consistent.
 
-[Module](API-Module-icescopy-cell) | [Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell.py#L128) | [API index](API-Reference)
+[Module](API-Module-icescopy-cell) | [Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_cell.py#L132) | [API index](API-Reference)
 
 **Bases:** `object`.
 
@@ -15,7 +15,7 @@ Declarations include `self` or `cls` as written in the source. Qt event handlers
 
 ### `allocate_cell_id`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell.py#L237)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_cell.py#L241)
 
 ```python
 def allocate_cell_id(self):
@@ -23,7 +23,7 @@ def allocate_cell_id(self):
 
 ### `rename_cell_id`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell.py#L276)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_cell.py#L280)
 
 ```python
 def rename_cell_id(self, old_cell_id, new_cell_id):
@@ -31,7 +31,7 @@ def rename_cell_id(self, old_cell_id, new_cell_id):
 
 ### `serialize_cell_records`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell.py#L153)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_cell.py#L157)
 
 ```python
 def serialize_cell_records(self):
@@ -39,7 +39,7 @@ def serialize_cell_records(self):
 
 ### `deserialize_cell_records`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell.py#L160)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_cell.py#L164)
 
 ```python
 def deserialize_cell_records(self, payload):
@@ -47,7 +47,7 @@ def deserialize_cell_records(self, payload):
 
 ### `sync_cell_analysis_from_results`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell.py#L374)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_cell.py#L378)
 
 ```python
 def sync_cell_analysis_from_results(self):
@@ -55,7 +55,7 @@ def sync_cell_analysis_from_results(self):
 
 ### `prune_analysis_results_for_deleted_cells`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_cell.py#L430)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_cell.py#L434)
 
 ```python
 def prune_analysis_results_for_deleted_cells(self, deleted_cell_ids):

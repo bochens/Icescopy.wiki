@@ -3,7 +3,7 @@
 
 Decode video previews outside the GUI thread.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_video_preview.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_video_preview.py) | [API index](API-Reference)
 
 The controller owns a Qt thread; the worker creates its own frame source from a preview payload. Decode results include frame identity and a source token so the window can reject stale results. Call the controller’s `close()` before replacing its source or disposing the window. Blocking shutdown is not a hard one-second guarantee: its queued close must wait for an in-progress decode.
 

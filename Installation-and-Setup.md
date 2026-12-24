@@ -8,8 +8,8 @@ Use the release for your platform. All releases and their notes are on [GitHub R
 
 | Computer | Download | Version |
 | --- | --- | --- |
-| Windows 10 version 1809 or later, or Windows 11; 64-bit x64 | [Icescopy-windows-installer.exe](https://github.com/bochens/Icescopy/releases/download/v2.7.0/Icescopy-windows-installer.exe) | 2.7.0 |
-| Mac with Apple Silicon (M-series) | [Icescopy-macos-arm64.zip](https://github.com/bochens/Icescopy/releases/download/v2.7.0/Icescopy-macos-arm64.zip) | 2.7.0 |
+| Windows 10 version 1809 or later, or Windows 11; 64-bit x64 | [Icescopy-windows-installer.exe](https://github.com/bochens/Icescopy/releases/download/v2.7.1/Icescopy-windows-installer.exe) | 2.7.1 |
+| Mac with Apple Silicon (M-series) | [Icescopy-macos-arm64.zip](https://github.com/bochens/Icescopy/releases/download/v2.7.1/Icescopy-macos-arm64.zip) | 2.7.1 |
 
 These releases do not include an Intel Mac or Linux app. Windows x64 means 64-bit Intel/AMD Windows. The Mac arm64 download targets Apple Silicon. GitHub's **Source code** ZIP/TAR downloads contain program source, not an installer.
 
@@ -25,7 +25,7 @@ For [INP analysis](INP-Analysis), install [INP-toolkit 0.4.6](https://github.com
 
 The default destination is `%LOCALAPPDATA%\Programs\Icescopy`. Keep session files and exports in your own writable analysis folders, outside the application directory.
 
-For the installation layout and maintainer build steps, see [Windows packaging](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/packaging/windows/README.md). This release does not support 32-bit Windows.
+For the installation layout and maintainer build steps, see [Windows packaging](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/packaging/windows/README.md). This release does not support 32-bit Windows.
 
 ## Install on macOS
 
@@ -37,7 +37,7 @@ For the installation layout and maintainer build steps, see [Windows packaging](
 
 The Mac build is signed locally for bundle integrity. It does not have an Apple Developer ID signature or Apple notarization. macOS may therefore require extra approval on first launch. If you trust the downloaded copy, try opening it, then use **System Settings → Privacy & Security → Open Anyway** when offered. Follow [Apple's downloaded-app instructions](https://support.apple.com/en-us/102445).
 
-Do not use the Apple Silicon app on an Intel Mac. See [macOS release notes](https://github.com/bochens/Icescopy/releases/tag/v2.7.0) and [packaging details](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/packaging/macos/README.md).
+Do not use the Apple Silicon app on an Intel Mac. See [macOS release notes](https://github.com/bochens/Icescopy/releases/tag/v2.7.1) and [packaging details](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/packaging/macos/README.md).
 
 ## Upgrade without losing earlier analyses
 
@@ -106,7 +106,7 @@ See [Developer Guide](Developer-Guide) for automated checks and targeted native-
 
 ## Build a packaged app
 
-Build on the target operating system. Follow [Windows packaging](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/packaging/windows/README.md) or [macOS packaging](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/packaging/macos/README.md), including the final signing and archive checks. Keep new build outputs separate from older releases.
+Build on the target operating system. Follow [Windows packaging](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/packaging/windows/README.md) or [macOS packaging](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/packaging/macos/README.md), including the final signing and archive checks. Keep new build outputs separate from older releases.
 
 ## Developer preference isolation
 

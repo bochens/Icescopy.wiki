@@ -3,7 +3,7 @@
 
 Preserve and validate imported cooling-cycle assignments for freeze-event review.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_freeze_cycles.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_freeze_cycles.py) | [API index](API-Reference)
 
 Cycle metadata stores ordered frame identities, zero-based cycle IDs or unknown values, and the configured reset temperature. It records the temperature importer's assignments rather than redetecting cycles from event order. Frame identities must match the current source exactly before assignments are returned. Metadata is separate from frozen counts and annotations so event corrections need not remove known cycle labels. Legacy recovery accepts only explicit cycle columns with a configured reset threshold and unambiguous frame matching; uncertain assignments remain unknown.
 
@@ -11,7 +11,7 @@ Cycle metadata stores ordered frame identities, zero-based cycle IDs or unknown 
 
 ### `finite_reset_temperature`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_freeze_cycles.py#L14)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_freeze_cycles.py#L14)
 
 ```python
 def finite_reset_temperature(value):
@@ -19,7 +19,7 @@ def finite_reset_temperature(value):
 
 ### `normalize_cycle_metadata`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_freeze_cycles.py#L24)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_freeze_cycles.py#L24)
 
 ```python
 def normalize_cycle_metadata(metadata):
@@ -27,7 +27,7 @@ def normalize_cycle_metadata(metadata):
 
 ### `capture_cycle_metadata`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_freeze_cycles.py#L57)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_freeze_cycles.py#L57)
 
 ```python
 def capture_cycle_metadata(window, cycle_ids, reset_temperature, *, require_unique_names=False):
@@ -35,7 +35,7 @@ def capture_cycle_metadata(window, cycle_ids, reset_temperature, *, require_uniq
 
 ### `cycle_metadata_from_legacy_results`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_freeze_cycles.py#L77)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_freeze_cycles.py#L77)
 
 ```python
 def cycle_metadata_from_legacy_results(window, headers, rows, summary):
@@ -43,7 +43,7 @@ def cycle_metadata_from_legacy_results(window, headers, rows, summary):
 
 ### `set_cycle_metadata`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_freeze_cycles.py#L134)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_freeze_cycles.py#L134)
 
 ```python
 def set_cycle_metadata(window, metadata):
@@ -51,7 +51,7 @@ def set_cycle_metadata(window, metadata):
 
 ### `restore_cycle_metadata`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_freeze_cycles.py#L140)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_freeze_cycles.py#L140)
 
 ```python
 def restore_cycle_metadata(window, state):
@@ -59,7 +59,7 @@ def restore_cycle_metadata(window, state):
 
 ### `cycle_ids_for_window`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_freeze_cycles.py#L155)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_freeze_cycles.py#L155)
 
 ```python
 def cycle_ids_for_window(window):

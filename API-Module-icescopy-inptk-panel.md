@@ -3,7 +3,7 @@
 
 Provides the INP analysis window, its preferences widget, and analysis history.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_panel.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_panel.py) | [API index](API-Reference)
 
 Coordinates sample groups, blank selection, temperature limits, count previews, toolkit requests, plots, and exports. Combined calculations and direct individual concentrations are requested from the external toolkit. The window keeps separate undo/redo history and saves analysis choices and results with the Icescopy session.
 
@@ -20,7 +20,7 @@ Coordinates sample groups, blank selection, temperature limits, count previews, 
 
 ### `concentration_unit`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_inptk_panel.py#L36)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_inptk_panel.py#L36)
 
 ```python
 def concentration_unit(unit):

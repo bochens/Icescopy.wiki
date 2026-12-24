@@ -3,7 +3,7 @@
 
 Reusable widgets for tool-option forms and information pages.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/icescopy_tool_options.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/icescopy_tool_options.py) | [API index](API-Reference)
 
 These helpers keep control sizes and layouts consistent across tool panels. Form construction belongs here; cell manipulation, image adjustments, and history remain in their corresponding controllers/window methods.
 

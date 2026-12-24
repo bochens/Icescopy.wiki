@@ -3,7 +3,7 @@
 
 Application startup, main window, and coordination of session state and tools.
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py) | [API index](API-Reference)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/Icescopy.py) | [API index](API-Reference)
 
 The `IceScopy` window connects frame sources, cell records, graphics, result tables, history, and import/export actions. Many public-looking methods depend on initialized widgets and window state; they are not independent batch APIs. See [Architecture Overview](Architecture-Overview) before changing a workflow.
 
@@ -19,7 +19,7 @@ The `IceScopy` window connects frame sources, cell records, graphics, result tab
 
 ### `main`
 
-[Source](https://github.com/bochens/Icescopy/blob/628b9684c31135de15de4c135197e2e4dec6927f/src/Icescopy.py#L11499)
+[Source](https://github.com/bochens/Icescopy/blob/f62347e537c79f96da3c4cd4f4591243f64e2efb/src/Icescopy.py#L11516)
 
 ```python
 def main(argv=None):
